@@ -110,9 +110,9 @@
       "#ffffff"
     ],
     "aliases": [
-      "Estudiantes",
       "Estudiantes (LP)",
-      "Estudiantes LP"
+      "Estudiantes LP",
+      "Estudiantes de La Plata"
     ]
   },
   {
@@ -128,7 +128,8 @@
       "Gimnasia (LP)",
       "Gimnasia LP",
       "Gimnasia La Plata",
-      "Gimnasia y Esgrima de La Plata"
+      "Gimnasia y Esgrima de La Plata",
+      "Gimnasia y Esgrima La Plata"
     ]
   },
   {
@@ -311,6 +312,145 @@
     "aliases": [
       "Defensa",
       "CSyD Defensa y Justicia"
+    ]
+  },
+  {
+    "id": "aldosivi",
+    "name": "Aldosivi",
+    "short": "Aldosivi",
+    "city": "Mar del Plata",
+    "colors": [
+      "#00843d",
+      "#ffd100"
+    ],
+    "aliases": [
+      "CA Aldosivi"
+    ]
+  },
+  {
+    "id": "atletico-tucuman",
+    "name": "Atlético Tucumán",
+    "short": "Atl. Tucumán",
+    "city": "San Miguel de Tucumán",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Atletico Tucuman",
+      "CA Tucumán"
+    ]
+  },
+  {
+    "id": "barracas-central",
+    "name": "Barracas Central",
+    "short": "Barracas",
+    "city": "Buenos Aires",
+    "colors": [
+      "#e30613",
+      "#ffffff"
+    ],
+    "aliases": [
+      "CA Barracas Central"
+    ]
+  },
+  {
+    "id": "central-cordoba-sde",
+    "name": "Central Córdoba (Santiago del Estero)",
+    "short": "Central Córdoba",
+    "city": "Santiago del Estero",
+    "colors": [
+      "#000000",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Central Córdoba (SdE)",
+      "Central Cordoba SdE"
+    ]
+  },
+  {
+    "id": "deportivo-riestra",
+    "name": "Deportivo Riestra",
+    "short": "Riestra",
+    "city": "Buenos Aires",
+    "colors": [
+      "#000000",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Riestra",
+      "CSyD Riestra"
+    ]
+  },
+  {
+    "id": "estudiantes-rio-cuarto",
+    "name": "Estudiantes de Río Cuarto",
+    "short": "Estudiantes (RC)",
+    "city": "Río Cuarto",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Estudiantes (RC)",
+      "Estudiantes Rio Cuarto"
+    ]
+  },
+  {
+    "id": "gimnasia-mendoza",
+    "name": "Gimnasia y Esgrima de Mendoza",
+    "short": "Gimnasia (M)",
+    "city": "Mendoza",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
+    "aliases": [
+      "Gimnasia (M)",
+      "Gimnasia Mendoza",
+      "Gimnasia de Mendoza"
+    ]
+  },
+  {
+    "id": "independiente-rivadavia",
+    "name": "Independiente Rivadavia",
+    "short": "Ind. Rivadavia",
+    "city": "Mendoza",
+    "colors": [
+      "#003a70",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Independiente Rivadavia (M)"
+    ]
+  },
+  {
+    "id": "instituto",
+    "name": "Instituto",
+    "short": "Instituto",
+    "city": "Córdoba",
+    "colors": [
+      "#e30613",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Instituto (C)",
+      "Instituto AC Córdoba",
+      "Instituto de Córdoba"
+    ]
+  },
+  {
+    "id": "sarmiento-junin",
+    "name": "Sarmiento (Junín)",
+    "short": "Sarmiento",
+    "city": "Junín",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Sarmiento (J)",
+      "Sarmiento de Junín"
     ]
   }
 ]

@@ -10,3 +10,5 @@ next-env.d.ts
 !.env.example
 /data/ar/*.db
 /data/ar/*.db-*
+# Datos derivados de Promiedos: no se versionan (sin licencia declarada)
+/data/ar/matches/promiedos-*.csv
