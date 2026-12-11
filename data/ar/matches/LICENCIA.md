@@ -10,6 +10,8 @@
   por Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés y Gurgen Mahari. RSSSF permite copiarlas
   «provided that proper acknowledgement is given to the author»: los autores se citan aquí y en la
   atribución del sitio. Al combinarse con los datos CC BY-SA, se publican bajo la misma licencia.
+- `wikipedia-copa-*.csv`: convertidos desde el wikitexto de cada edición en Wikipedia en español
+  (autores en el historial de cada artículo, URL en `source_ref`), con dos finales completadas desde RSSSF.
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
   misma licencia CC BY-SA 4.0.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.

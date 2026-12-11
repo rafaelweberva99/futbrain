@@ -1,0 +1,81 @@
+date,season,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,home_country,away_country,is_final,source_ref
+1992-08-05,1992,copa-conmebol,Copa Conmebol 1992,Octavos de final (ida),O'Higgins,Gimnasia y Esgrima La Plata,0,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-05,1992,copa-conmebol,Copa Conmebol 1992,Octavos de final (ida),Vélez Sarsfield,Deportivo Español,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-12,1992,copa-conmebol,Copa Conmebol 1992,Octavos de final (vuelta),Deportivo Español,Vélez Sarsfield,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-12,1992,copa-conmebol,Copa Conmebol 1992,Octavos de final (vuelta),Gimnasia y Esgrima La Plata,O'Higgins,2,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-19,1992,copa-conmebol,Copa Conmebol 1992,Cuartos de final (ida),Olimpia,Deportivo Español,0,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-19,1992,copa-conmebol,Copa Conmebol 1992,Cuartos de final (ida),Peñarol,Gimnasia y Esgrima La Plata,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-26,1992,copa-conmebol,Copa Conmebol 1992,Cuartos de final (vuelta),Deportivo Español,Olimpia,0,0,3,4,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-08-26,1992,copa-conmebol,Copa Conmebol 1992,Cuartos de final (vuelta),Gimnasia y Esgrima La Plata,Peñarol,3,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-09-02,1992,copa-conmebol,Copa Conmebol 1992,Semifinales (ida),Olimpia,Gimnasia y Esgrima La Plata,0,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1992-09-09,1992,copa-conmebol,Copa Conmebol 1992,Semifinales (vuelta),Gimnasia y Esgrima La Plata,Olimpia,0,0,0,3,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1992
+1993-08-11,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (ida),Peñarol,Huracán,1,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-11,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (ida),Sportivo Luqueño,Deportivo Español,1,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-12,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (ida),Danubio,San Lorenzo,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-18,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (vuelta),Deportivo Español,Sportivo Luqueño,1,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-19,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (vuelta),San Lorenzo,Danubio,2,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-20,1993,copa-conmebol,Copa Conmebol 1993,Octavos de final (vuelta),Huracán,Peñarol,1,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-08-25,1993,copa-conmebol,Copa Conmebol 1993,Cuartos de final (ida),Sportivo Luqueño,San Lorenzo,3,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-09-02,1993,copa-conmebol,Copa Conmebol 1993,Cuartos de final (vuelta),San Lorenzo,Sportivo Luqueño,4,1,4,2,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-09-09,1993,copa-conmebol,Copa Conmebol 1993,Semifinales (ida),San Lorenzo,Peñarol,0,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1993-09-15,1993,copa-conmebol,Copa Conmebol 1993,Semifinales (vuelta),Peñarol,San Lorenzo,1,2,4,2,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1993
+1994-11-02,1994,copa-conmebol,Copa Conmebol 1994,Octavos de final (ida),Huracán,Cerro Corá,1,4,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1994-11-02,1994,copa-conmebol,Copa Conmebol 1994,Octavos de final (ida),Lanús,San Lorenzo,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1994-11-09,1994,copa-conmebol,Copa Conmebol 1994,Octavos de final (vuelta),Cerro Corá,Huracán,1,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1994-11-10,1994,copa-conmebol,Copa Conmebol 1994,Octavos de final (vuelta),San Lorenzo,Lanús,2,2,4,2,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1994-11-15,1994,copa-conmebol,Copa Conmebol 1994,Cuartos de final (ida),San Lorenzo,Universidad de Chile,1,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1994-11-22,1994,copa-conmebol,Copa Conmebol 1994,Cuartos de final (vuelta),Universidad de Chile,San Lorenzo,3,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1994
+1995-10-24,1995,copa-conmebol,Copa Conmebol 1995,Octavos de final (ida),Gimnasia y Esgrima La Plata,Sud América,1,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-10-26,1995,copa-conmebol,Copa Conmebol 1995,Octavos de final (ida),Defensor Sporting,Rosario Central,1,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-10-31,1995,copa-conmebol,Copa Conmebol 1995,Octavos de final (vuelta),Sud América,Gimnasia y Esgrima La Plata,4,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-11-01,1995,copa-conmebol,Copa Conmebol 1995,Octavos de final (vuelta),Rosario Central,Defensor Sporting,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-11-09,1995,copa-conmebol,Copa Conmebol 1995,Cuartos de final (ida),Rosario Central,Cobreloa,2,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-11-22,1995,copa-conmebol,Copa Conmebol 1995,Cuartos de final (vuelta),Cobreloa,Rosario Central,1,3,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-11-30,1995,copa-conmebol,Copa Conmebol 1995,Semifinales (ida),Atlético Colegiales,Rosario Central,0,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-12-07,1995,copa-conmebol,Copa Conmebol 1995,Semifinales (vuelta),Rosario Central,Atlético Colegiales,3,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-12-12,1995,copa-conmebol,Copa Conmebol 1995,Final (ida),Atlético Mineiro,Rosario Central,4,0,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1995-12-19,1995,copa-conmebol,Copa Conmebol 1995,Final (vuelta),Rosario Central,Atlético Mineiro,4,0,4,3,,BRA,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1995
+1996-09-11,1996,copa-conmebol,Copa Conmebol 1996,Octavos de final (ida),Bolívar,Lanús,1,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-09-11,1996,copa-conmebol,Copa Conmebol 1996,Octavos de final (ida),Cobreloa,Rosario Central,3,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-09-18,1996,copa-conmebol,Copa Conmebol 1996,Octavos de final (vuelta),Lanús,Bolívar,4,1,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-09-18,1996,copa-conmebol,Copa Conmebol 1996,Octavos de final (vuelta),Rosario Central,Cobreloa,4,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-10-07,1996,copa-conmebol,Copa Conmebol 1996,Cuartos de final (ida),Rosario Central,River Plate,4,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-10-16,1996,copa-conmebol,Copa Conmebol 1996,Cuartos de final (ida),Guaraní,Lanús,0,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-10-17,1996,copa-conmebol,Copa Conmebol 1996,Cuartos de final (vuelta),River Plate,Rosario Central,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-10-23,1996,copa-conmebol,Copa Conmebol 1996,Cuartos de final (vuelta),Lanús,Guaraní,6,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-10-30,1996,copa-conmebol,Copa Conmebol 1996,Semifinales (ida),Lanús,Rosario Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-11-13,1996,copa-conmebol,Copa Conmebol 1996,Semifinales (vuelta),Rosario Central,Lanús,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-11-20,1996,copa-conmebol,Copa Conmebol 1996,Final (ida),Lanús,Independiente Santa Fe,2,0,,,,COL,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1996-12-04,1996,copa-conmebol,Copa Conmebol 1996,Final (vuelta),Independiente Santa Fe,Lanús,1,0,,,COL,,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1996
+1997-08-27,1997,copa-conmebol,Copa Conmebol 1997,Octavos de final (ida),Real Santa Cruz,Lanús,1,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-08-27,1997,copa-conmebol,Copa Conmebol 1997,Octavos de final (ida),Universidad de Chile,Colón,2,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-09-03,1997,copa-conmebol,Copa Conmebol 1997,Octavos de final (vuelta),Colón,Universidad de Chile,2,1,3,2,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-09-03,1997,copa-conmebol,Copa Conmebol 1997,Octavos de final (vuelta),Lanús,Real Santa Cruz,5,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-09-24,1997,copa-conmebol,Copa Conmebol 1997,Cuartos de final (ida),Colón,Danubio,1,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-09-24,1997,copa-conmebol,Copa Conmebol 1997,Cuartos de final (ida),Vitória,Lanús,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-10-15,1997,copa-conmebol,Copa Conmebol 1997,Cuartos de final (vuelta),Danubio,Colón,1,1,2,3,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-10-15,1997,copa-conmebol,Copa Conmebol 1997,Cuartos de final (vuelta),Lanús,Vitória,3,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-10-22,1997,copa-conmebol,Copa Conmebol 1997,Semifinales (ida),Colón,Lanús,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-10-29,1997,copa-conmebol,Copa Conmebol 1997,Semifinales (vuelta),Lanús,Colón,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-11-06,1997,copa-conmebol,Copa Conmebol 1997,Final (ida),Lanús,Atlético Mineiro,1,4,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1997-12-17,1997,copa-conmebol,Copa Conmebol 1997,Final (vuelta),Atlético Mineiro,Lanús,1,1,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1997
+1998-07-15,1998,copa-conmebol,Copa Conmebol 1998,Octavos de final (ida),Jorge Wilstermann,Gimnasia y Esgrima La Plata,0,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-07-21,1998,copa-conmebol,Copa Conmebol 1998,Octavos de final (vuelta),Gimnasia y Esgrima La Plata,Jorge Wilstermann,1,1,2,4,,BOL,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-07-22,1998,copa-conmebol,Copa Conmebol 1998,Octavos de final (ida),Rosario Central,Audax Italiano,2,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-07-29,1998,copa-conmebol,Copa Conmebol 1998,Octavos de final (vuelta),Audax Italiano,Rosario Central,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-08-05,1998,copa-conmebol,Copa Conmebol 1998,Cuartos de final (ida),Huracán Buceo,Rosario Central,2,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-08-11,1998,copa-conmebol,Copa Conmebol 1998,Cuartos de final (vuelta),Rosario Central,Huracán Buceo,2,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-09-09,1998,copa-conmebol,Copa Conmebol 1998,Semifinales (ida),Rosario Central,Atlético Mineiro,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-09-23,1998,copa-conmebol,Copa Conmebol 1998,Semifinales (vuelta),Atlético Mineiro,Rosario Central,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-10-07,1998,copa-conmebol,Copa Conmebol 1998,Final (ida),Santos,Rosario Central,1,0,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1998-10-21,1998,copa-conmebol,Copa Conmebol 1998,Final (vuelta),Rosario Central,Santos,0,0,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1998
+1999-10-12,1999,copa-conmebol,Copa Conmebol 1999,Octavos de final (ida),Rosario Central,Deportes Concepción,2,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-10-13,1999,copa-conmebol,Copa Conmebol 1999,Octavos de final (ida),Independiente Petrolero,Talleres,4,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-10-20,1999,copa-conmebol,Copa Conmebol 1999,Octavos de final (vuelta),Deportes Concepción,Rosario Central,2,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-10-20,1999,copa-conmebol,Copa Conmebol 1999,Octavos de final (vuelta),Talleres,Independiente Petrolero,3,0,5,4,,BOL,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-11-03,1999,copa-conmebol,Copa Conmebol 1999,Cuartos de final (ida),Talleres,Paraná,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-11-09,1999,copa-conmebol,Copa Conmebol 1999,Cuartos de final (vuelta),Paraná,Talleres,1,0,1,3,BRA,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-11-17,1999,copa-conmebol,Copa Conmebol 1999,Semifinales (ida),Talleres,Deportes Concepción,2,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-11-24,1999,copa-conmebol,Copa Conmebol 1999,Semifinales (vuelta),Deportes Concepción,Talleres,1,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-12-01,1999,copa-conmebol,Copa Conmebol 1999,Final (ida),Sportivo Alagoano,Talleres,4,2,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1999
+1999-12-08,1999,copa-conmebol,Copa Conmebol 1999,Final (vuelta),Talleres,Sportivo Alagoano,3,0,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Conmebol_1999

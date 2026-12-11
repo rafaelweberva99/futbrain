@@ -143,11 +143,10 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 | Copa de la Liga 2019-2024 | rhinoah | RSSSF, Wikipedia | wfb no las tiene |
 | Copa Argentina 2011-12 → 2026 | rhinoah | wfb `ar.cup` (hasta 2024), RSSSF | es.wiki 2018-19 con errores en 32avos |
 | Supercopas, Trofeo, Copa Centenario, Copa Campeonato, Bicentenario | Wikipedia / RSSSF (pocos partidos, a mano) | | `investigacion/02`, `03`, `04`, `06` |
-| Libertadores 1990-2007 | RSSSF `copaYY` (grupos) + es.wiki (eliminatorias con estadio) | wfb `copa.l` | `investigacion/10` |
-| Libertadores 2008-2024 | wfb `copa.l` | es.wiki, RSSSF | Corregir River (URU) 2016 y Talleres–Palestino 2019 |
-| Libertadores 2025-2026 | es.wiki | ESPN (validación) | `investigacion/14` |
-| Sudamericana 2002-2026 | openfootball/south-america (CC0, 2012-2024) + RSSSF/en.wiki (2002-2011) + es.wiki (2025-26) | ESPN | openfootball rotula mal a River argentino como URU en 2013-14 |
-| Conmebol, Supercopa, Mercosur, Máster, Copa de Oro | RSSSF (`sacups/`) | es/en.wiki | Varias solo con rango de fechas por ronda → `investigacion/13` |
+| Libertadores 1990-2026 | es.wiki por edición (**cargado**) | RSSSF `copaYY` (1990-2007), ESPN (2008-2026, solo validación) | `investigacion/10`, `14` |
+| Sudamericana 2002-2026 | es.wiki por edición (**cargado**) | RSSSF `sudamcupYY` (2002-2004), ESPN (2005-2026, solo validación) | |
+| Copa Conmebol 1992-1999, Mercosur 1998-2001 | es.wiki por edición (**cargado**) | RSSSF `sacups/` | |
+| Supercopa 1990-1997, Máster, Copa de Oro | RSSSF (`sacups/`, páginas «full details») | en.wiki | es.wiki no tiene páginas por edición → `investigacion/13` |
 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga | `investigacion/08-intercontinentales.csv` (62 partidos, ya en formato casi canónico) | | |
 
 Reglas de normalización comunes:
@@ -174,6 +173,10 @@ Reglas de normalización comunes:
 Base: `rhinoah/futbol-argentino-data` (CC BY-SA 4.0, ver [`matches/LICENCIA.md`](matches/LICENCIA.md)).
 Conversión: `scripts/ar/rhinoah_to_csv.py` (`python3 -I scripts/ar/rhinoah_to_csv.py <clon de rhinoah> data/ar/matches`) (nombres de torneo, temporada, ida/vuelta,
 promociones Primera–B Nacional y finales según §2 y §3).
+Copas Conmebol (Libertadores, Sudamericana, Conmebol, Mercosur): wikitexto de cada edición en es.wiki
+(`Copa_Libertadores_AAAA`, etc., con `action=raw`) convertido con `scripts/ar/eswiki_copa_to_csv.py`
+(`python3 -I scripts/ar/eswiki_copa_to_csv.py <competición> <dir con PREF_AAAA.wiki> <salida.csv> <PREF_>`, prefijos
+`CL_`, `CS_`, `CC_`, `CM_`). Solo se guardan los partidos con un club argentino.
 B Nacional 1990-91 → 2006-07: páginas `arg2-YY` de RSSSF guardadas como texto, convertidas con
 `scripts/ar/rsssf_bnacional_to_csv.py` (`python3 -I scripts/ar/rsssf_bnacional_to_csv.py <dir con arg2-91.txt … arg2-07.txt> data/ar/matches`;
 el lector de las páginas está en `scripts/ar/rsssf_b.py`).
@@ -186,9 +189,16 @@ el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 | `rhinoah-copa-de-la-liga.csv` | 921 | Copa Diego Maradona 2020, Copa de la Liga 2021-2024 |
 | `rsssf-primera-nacional-1990-2007.csv` | 8 286 | Nacional B 1990-91 → Primera B Nacional 2006-07: fase regular, zonas, Reducidos, finales por el ascenso, desempates, reclasificatorios y promociones con la 3.ª; promociones con Primera 2000-2005 (24, en `primera-division`) |
 | `wikipedia-especiales.csv` | 58 | Final 1990-91, liguillas y desempates, promociones 2006/2007/2009, River–Belgrano 2011 (vuelta), Superfinal 2013, Transición 2016 (final), Copa de la Superliga 2019 (final), Copa Centenario, Copa Campeonato, Bicentenario, Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional |
+| `wikipedia-copa-libertadores.csv` | 1 430 | Libertadores 1990-2026, partidos de clubes argentinos (fases previas, grupos y eliminatorias, con penales) |
+| `wikipedia-copa-sudamericana.csv` | 754 | Sudamericana 2002-2026, ídem |
+| `wikipedia-copa-conmebol.csv` | 80 | Copa Conmebol 1992-1999 |
+| `wikipedia-copa-mercosur.csv` | 166 | Copa Mercosur 1998-2001 (la final 2001 se jugó en enero de 2002) |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
 
-Total en la base: 33 391 partidos, 0 errores. La B 1990-2007 se validó por torneo (todos los clubes con
+Total en la base: 35 821 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
+Sudamericana 2005-2026, partido a partido contra ESPN (mismo número de partidos por año; las únicas diferencias
+son errores de ESPN y resultados administrativos, anotados en `source_ref`), y los años anteriores, Conmebol y Mercosur
+contra RSSSF (llave por llave, penales incluidos). La B 1990-2007 se validó por torneo (todos los clubes con
 el mismo número de partidos salvo los huecos de abajo) y con los campeones conocidos de cada temporada. Validación: los 508 partidos jugados de Primera 2026
 coinciden en fecha y marcador con Promiedos.
 
@@ -204,7 +214,12 @@ coinciden en fecha y marcador con Promiedos.
 - 2 partidos de liga: Boca–San Lorenzo (Apertura 1990) y Huracán–San Lorenzo (Apertura 1997).
 - Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
 - Penales de Primera anteriores a 2025 en series que no son finales.
-- Libertadores, Sudamericana, Conmebol, Supercopa y Mercosur (datos ya investigados en `investigacion/`, falta convertirlos).
+- Supercopa 1990-1997, Copas Máster y Copa de Oro (falta convertirlas desde RSSSF).
+- River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la
+  Recopa 1998: la base guarda cada partido una sola vez, como Recopa, así que en la tabla de ese grupo
+  faltan esos dos partidos.
+- Copa Sudamericana 2025: la vuelta Independiente–Universidad de Chile (20-08) se suspendió y no tiene
+  resultado; queda solo la ida, con nota.
 - Final del Clausura 2026 (12-12) y final del Reducido 2026 (13 y 19-12).
 - Los 62 clubes de categorías menores que aparecen en la Copa Argentina se crean automáticamente,
   sin ciudad ni colores.

@@ -1,0 +1,755 @@
+date,season,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,home_country,away_country,is_final,source_ref
+2002-09-04,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (ida),Racing Club,River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-09-11,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (ida),Gimnasia y Esgrima La Plata,Boca Juniors,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-09-18,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (vuelta),Boca Juniors,Gimnasia y Esgrima La Plata,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-09-19,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (ida),Monagas,San Lorenzo,0,3,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-09-25,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (vuelta),River Plate,Racing Club,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-09-26,2002,copa-sudamericana,Copa Sudamericana 2002,Primera fase (vuelta),San Lorenzo,Monagas,5,1,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-10-02,2002,copa-sudamericana,Copa Sudamericana 2002,Cuartos de final (ida),San Lorenzo,Racing Club,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-10-09,2002,copa-sudamericana,Copa Sudamericana 2002,Cuartos de final (ida),Bolívar,Gimnasia y Esgrima La Plata,4,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-10-23,2002,copa-sudamericana,Copa Sudamericana 2002,Cuartos de final (vuelta),Racing Club,San Lorenzo,2,0,3,4,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-10-30,2002,copa-sudamericana,Copa Sudamericana 2002,Cuartos de final (vuelta),Gimnasia y Esgrima La Plata,Bolívar,2,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-11-05,2002,copa-sudamericana,Copa Sudamericana 2002,Semifinales (ida),Bolívar,San Lorenzo,2,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-11-13,2002,copa-sudamericana,Copa Sudamericana 2002,Semifinales (vuelta),San Lorenzo,Bolívar,4,2,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-11-27,2002,copa-sudamericana,Copa Sudamericana 2002,Final (ida),Atlético Nacional,San Lorenzo,0,4,,,COL,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2002-12-11,2002,copa-sudamericana,Copa Sudamericana 2002,Final (vuelta),San Lorenzo,Atlético Nacional,0,0,,,,COL,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2002
+2003-08-06,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (ida),Independiente,Rosario Central,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-08-12,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (ida),Colón,Vélez Sarsfield,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-08-14,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (ida),Deportivo Italchacao,San Lorenzo,1,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-08-20,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (vuelta),San Lorenzo,Deportivo Italchacao,6,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-08-28,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (vuelta),Vélez Sarsfield,Colón,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-09-04,2003,copa-sudamericana,Copa Sudamericana 2003,Primera fase (vuelta),Rosario Central,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-09-16,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (ida),The Strongest,San Lorenzo,2,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-09-17,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (ida),Independiente,River Plate,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-09-24,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (ida),Colón,Boca Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-10-07,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (vuelta),San Lorenzo,The Strongest,2,1,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-10-08,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (vuelta),River Plate,Independiente,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-10-09,2003,copa-sudamericana,Copa Sudamericana 2003,Segunda fase (vuelta),Boca Juniors,Colón,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-10-22,2003,copa-sudamericana,Copa Sudamericana 2003,Cuartos de final (ida),Boca Juniors,Atlético Nacional,0,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-10-23,2003,copa-sudamericana,Copa Sudamericana 2003,Cuartos de final (ida),River Plate,Libertad,2,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-11-05,2003,copa-sudamericana,Copa Sudamericana 2003,Cuartos de final (vuelta),Atlético Nacional,Boca Juniors,4,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-11-05,2003,copa-sudamericana,Copa Sudamericana 2003,Cuartos de final (vuelta),Libertad,River Plate,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-11-26,2003,copa-sudamericana,Copa Sudamericana 2003,Semifinales (ida),River Plate,São Paulo,3,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-12-03,2003,copa-sudamericana,Copa Sudamericana 2003,Semifinales (vuelta),São Paulo,River Plate,2,0,2,4,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-12-10,2003,copa-sudamericana,Copa Sudamericana 2003,Final (ida),River Plate,Cienciano,3,3,,,,PER,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2003-12-19,2003,copa-sudamericana,Copa Sudamericana 2003,Final (vuelta),Cienciano,River Plate,1,0,,,PER,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2003
+2004-08-10,2004,copa-sudamericana,Copa Sudamericana 2004,Segunda fase (ida),Arsenal de Sarandí,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-08-18,2004,copa-sudamericana,Copa Sudamericana 2004,Segunda fase (ida),Quilmes,San Lorenzo,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-01,2004,copa-sudamericana,Copa Sudamericana 2004,Segunda fase (vuelta),San Lorenzo,Quilmes,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-02,2004,copa-sudamericana,Copa Sudamericana 2004,Segunda fase (vuelta),Banfield,Arsenal de Sarandí,3,4,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-07,2004,copa-sudamericana,Copa Sudamericana 2004,Octavos de final (ida),Arsenal de Sarandí,River Plate,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-16,2004,copa-sudamericana,Copa Sudamericana 2004,Octavos de final (ida),San Lorenzo,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-29,2004,copa-sudamericana,Copa Sudamericana 2004,Octavos de final (vuelta),Boca Juniors,San Lorenzo,2,1,4,1,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-09-30,2004,copa-sudamericana,Copa Sudamericana 2004,Octavos de final (vuelta),River Plate,Arsenal de Sarandí,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-10-27,2004,copa-sudamericana,Copa Sudamericana 2004,Cuartos de final (ida),Boca Juniors,Cerro Porteño,1,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-10-28,2004,copa-sudamericana,Copa Sudamericana 2004,Cuartos de final (ida),Arsenal de Sarandí,Bolívar,1,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-11-04,2004,copa-sudamericana,Copa Sudamericana 2004,Cuartos de final (vuelta),Bolívar,Arsenal de Sarandí,3,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-11-10,2004,copa-sudamericana,Copa Sudamericana 2004,Cuartos de final (vuelta),Cerro Porteño,Boca Juniors,0,0,7,8,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-11-24,2004,copa-sudamericana,Copa Sudamericana 2004,Semifinales (ida),Boca Juniors,Internacional,4,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-12-01,2004,copa-sudamericana,Copa Sudamericana 2004,Semifinales (vuelta),Internacional,Boca Juniors,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-12-08,2004,copa-sudamericana,Copa Sudamericana 2004,Final (ida),Bolívar,Boca Juniors,1,0,,,BOL,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2004-12-17,2004,copa-sudamericana,Copa Sudamericana 2004,Final (vuelta),Boca Juniors,Bolívar,2,0,,,,BOL,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2004
+2005-08-10,2005,copa-sudamericana,Copa Sudamericana 2005,Primera fase (ida),Banfield,Estudiantes de La Plata,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-08-18,2005,copa-sudamericana,Copa Sudamericana 2005,Primera fase (ida),Newell's Old Boys,Rosario Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-08-25,2005,copa-sudamericana,Copa Sudamericana 2005,Primera fase (vuelta),Estudiantes de La Plata,Banfield,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-08-29,2005,copa-sudamericana,Copa Sudamericana 2005,Primera fase (vuelta),Rosario Central,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-14,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (ida),Corinthians,River Plate,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-14,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (ida),Fluminense,Banfield,3,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-14,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (ida),Vélez Sarsfield,Cruzeiro,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-15,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (ida),Rosario Central,Internacional,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-21,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (ida),Cerro Porteño,Boca Juniors,2,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-28,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (vuelta),Banfield,Fluminense,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-28,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (vuelta),Cruzeiro,Vélez Sarsfield,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-28,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (vuelta),River Plate,Corinthians,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-29,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (vuelta),Boca Juniors,Cerro Porteño,5,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-09-29,2005,copa-sudamericana,Copa Sudamericana 2005,Octavos de final (vuelta),Internacional,Rosario Central,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-10-19,2005,copa-sudamericana,Copa Sudamericana 2005,Cuartos de final (ida),Internacional,Boca Juniors,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-10-26,2005,copa-sudamericana,Copa Sudamericana 2005,Cuartos de final (ida),América,Vélez Sarsfield,0,2,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-11-02,2005,copa-sudamericana,Copa Sudamericana 2005,Cuartos de final (vuelta),Vélez Sarsfield,América,2,0,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-11-10,2005,copa-sudamericana,Copa Sudamericana 2005,Cuartos de final (vuelta),Boca Juniors,Internacional,4,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-11-23,2005,copa-sudamericana,Copa Sudamericana 2005,Semifinales (ida),Boca Juniors,Universidad Católica,2,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-11-23,2005,copa-sudamericana,Copa Sudamericana 2005,Semifinales (ida),Vélez Sarsfield,Pumas UNAM,0,0,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-11-30,2005,copa-sudamericana,Copa Sudamericana 2005,Semifinales (vuelta),Pumas UNAM,Vélez Sarsfield,4,0,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-12-01,2005,copa-sudamericana,Copa Sudamericana 2005,Semifinales (vuelta),Universidad Católica,Boca Juniors,0,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-12-06,2005,copa-sudamericana,Copa Sudamericana 2005,Final (ida),Pumas UNAM,Boca Juniors,1,1,,,MEX,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2005-12-18,2005,copa-sudamericana,Copa Sudamericana 2005,Final (vuelta),Boca Juniors,Pumas UNAM,1,1,4,3,,MEX,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2005
+2006-08-22,2006,copa-sudamericana,Copa Sudamericana 2006,Primera fase (ida),San Lorenzo,Banfield,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-08-30,2006,copa-sudamericana,Copa Sudamericana 2006,Primera fase (ida),Lanús,Vélez Sarsfield,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-12,2006,copa-sudamericana,Copa Sudamericana 2006,Primera fase (vuelta),Banfield,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-20,2006,copa-sudamericana,Copa Sudamericana 2006,Primera fase (vuelta),Vélez Sarsfield,Lanús,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-27,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (ida),Corinthians,Lanús,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-27,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (ida),River Plate,Athletico Paranaense,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-27,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (ida),San Lorenzo,Santos,3,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-28,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (ida),Fluminense,Gimnasia y Esgrima La Plata,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-09-28,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (ida),Nacional,Boca Juniors,2,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-11,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (vuelta),Gimnasia y Esgrima La Plata,Fluminense,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-11,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (vuelta),Lanús,Corinthians,4,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-11,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (vuelta),Santos,San Lorenzo,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-12,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (vuelta),Athletico Paranaense,River Plate,2,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-12,2006,copa-sudamericana,Copa Sudamericana 2006,Octavos de final (vuelta),Boca Juniors,Nacional,2,1,1,3,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-18,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (ida),Lanús,Pachuca,0,3,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-19,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (ida),Colo-Colo,Gimnasia y Esgrima La Plata,4,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-25,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (ida),San Lorenzo,Toluca,3,1,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-26,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (vuelta),Gimnasia y Esgrima La Plata,Colo-Colo,0,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-31,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (vuelta),Pachuca,Lanús,2,2,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-11-01,2006,copa-sudamericana,Copa Sudamericana 2006,Cuartos de final (vuelta),Toluca,San Lorenzo,2,0,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2007-08-08,2007,copa-sudamericana,Copa Sudamericana 2007,Primera fase (ida),Lanús,Estudiantes de La Plata,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-08-14,2007,copa-sudamericana,Copa Sudamericana 2007,Primera fase (ida),Arsenal de Sarandí,San Lorenzo,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-05,2007,copa-sudamericana,Copa Sudamericana 2007,Primera fase (vuelta),Estudiantes de La Plata,Lanús,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-06,2007,copa-sudamericana,Copa Sudamericana 2007,Primera fase (vuelta),San Lorenzo,Arsenal de Sarandí,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-19,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (ida),Boca Juniors,São Paulo,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-19,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (ida),Botafogo,River Plate,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-19,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (ida),Goiás,Arsenal de Sarandí,2,3,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-19,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (ida),Lanús,Vasco da Gama,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-26,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (vuelta),Arsenal de Sarandí,Goiás,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-26,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (vuelta),São Paulo,Boca Juniors,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-26,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (vuelta),Vasco da Gama,Lanús,3,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-09-27,2007,copa-sudamericana,Copa Sudamericana 2007,Octavos de final (vuelta),River Plate,Botafogo,4,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-10-10,2007,copa-sudamericana,Copa Sudamericana 2007,Cuartos de final (ida),Arsenal de Sarandí,Guadalajara,0,0,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-10-25,2007,copa-sudamericana,Copa Sudamericana 2007,Cuartos de final (ida),Defensor Sporting,River Plate,2,2,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-10-25,2007,copa-sudamericana,Copa Sudamericana 2007,Cuartos de final (vuelta),Guadalajara,Arsenal de Sarandí,1,3,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-10-30,2007,copa-sudamericana,Copa Sudamericana 2007,Cuartos de final (vuelta),River Plate,Defensor Sporting,0,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-11-08,2007,copa-sudamericana,Copa Sudamericana 2007,Semifinales (ida),Arsenal de Sarandí,River Plate,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-11-14,2007,copa-sudamericana,Copa Sudamericana 2007,Semifinales (vuelta),River Plate,Arsenal de Sarandí,0,0,2,4,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-11-30,2007,copa-sudamericana,Copa Sudamericana 2007,Final (ida),América,Arsenal de Sarandí,2,3,,,MEX,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2007-12-05,2007,copa-sudamericana,Copa Sudamericana 2007,Final (vuelta),Arsenal de Sarandí,América,1,2,,,,MEX,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2007
+2008-08-05,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (ida),Independiente,Estudiantes de La Plata,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-08-06,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (ida),Argentinos Juniors,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-08-19,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (ida),Arsenal de Sarandí,Motagua,4,0,,,,HON,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-08-20,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (vuelta),Estudiantes de La Plata,Independiente,2,1,5,3,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-08-21,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (vuelta),San Lorenzo,Argentinos Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-09-04,2008,copa-sudamericana,Copa Sudamericana 2008,Primera fase (vuelta),Motagua,Arsenal de Sarandí,1,2,,,HON,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-09-23,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (ida),Boca Juniors,Liga de Quito,4,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-09-23,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (ida),Estudiantes de La Plata,Arsenal de Sarandí,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-09-24,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (ida),San Luis,Argentinos Juniors,2,1,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-09-25,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (ida),Defensor Sporting,River Plate,1,2,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-01,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (vuelta),Argentinos Juniors,San Luis,2,0,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-01,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (vuelta),Liga de Quito,Boca Juniors,1,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-02,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (vuelta),Arsenal de Sarandí,Estudiantes de La Plata,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-02,2008,copa-sudamericana,Copa Sudamericana 2008,Octavos de final (vuelta),River Plate,Defensor Sporting,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-21,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (ida),Estudiantes de La Plata,Botafogo,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-22,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (ida),Internacional,Boca Juniors,2,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-22,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (ida),Palmeiras,Argentinos Juniors,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-22,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (ida),River Plate,Guadalajara,1,2,,,,MEX,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-05,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (vuelta),Argentinos Juniors,Palmeiras,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-05,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (vuelta),Botafogo,Estudiantes de La Plata,2,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-06,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (vuelta),Boca Juniors,Internacional,1,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-06,2008,copa-sudamericana,Copa Sudamericana 2008,Cuartos de final (vuelta),Guadalajara,River Plate,2,2,,,MEX,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-13,2008,copa-sudamericana,Copa Sudamericana 2008,Semifinales (ida),Argentinos Juniors,Estudiantes de La Plata,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-20,2008,copa-sudamericana,Copa Sudamericana 2008,Semifinales (vuelta),Estudiantes de La Plata,Argentinos Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-26,2008,copa-sudamericana,Copa Sudamericana 2008,Final (ida),Estudiantes de La Plata,Internacional,0,1,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-12-03,2008,copa-sudamericana,Copa Sudamericana 2008,Final (vuelta),Internacional,Estudiantes de La Plata,1,1,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2009-08-18,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (ida),Tigre,San Lorenzo,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-08-19,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (ida),River Plate,Lanús,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-08-20,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (ida),Boca Juniors,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-15,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (vuelta),San Lorenzo,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-16,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (vuelta),Vélez Sarsfield,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-17,2009,copa-sudamericana,Copa Sudamericana 2009,Primera fase (vuelta),Lanús,River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-23,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (ida),Vélez Sarsfield,Unión Española,3,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-24,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (ida),Liga de Quito,Lanús,4,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-24,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (ida),San Lorenzo,Cienciano,3,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-09-30,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (vuelta),Cienciano,San Lorenzo,0,2,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-10-01,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (vuelta),Lanús,Liga de Quito,1,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-10-01,2009,copa-sudamericana,Copa Sudamericana 2009,Octavos de final (vuelta),Unión Española,Vélez Sarsfield,2,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-10-20,2009,copa-sudamericana,Copa Sudamericana 2009,Cuartos de final (ida),Vélez Sarsfield,Liga de Quito,1,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-10-21,2009,copa-sudamericana,Copa Sudamericana 2009,Cuartos de final (ida),River Plate,San Lorenzo,0,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-11-04,2009,copa-sudamericana,Copa Sudamericana 2009,Cuartos de final (vuelta),San Lorenzo,River Plate,0,1,6,7,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2009-11-05,2009,copa-sudamericana,Copa Sudamericana 2009,Cuartos de final (vuelta),Liga de Quito,Vélez Sarsfield,2,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
+2010-08-26,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (ida),Independiente,Argentinos Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-02,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (ida),Vélez Sarsfield,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-09,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (vuelta),Argentinos Juniors,Independiente,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-15,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (vuelta),Banfield,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-16,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (ida),Newell's Old Boys,Estudiantes de La Plata,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-22,2010,copa-sudamericana,Copa Sudamericana 2010,Segunda fase (vuelta),Estudiantes de La Plata,Newell's Old Boys,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-28,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (ida),Defensor Sporting,Independiente,1,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-09-29,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (ida),Banfield,Deportes Tolima,2,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-10-06,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (ida),Newell's Old Boys,San José,6,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-10-12,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (vuelta),Deportes Tolima,Banfield,3,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-10-19,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (vuelta),Independiente,Defensor Sporting,4,2,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-10-21,2010,copa-sudamericana,Copa Sudamericana 2010,Octavos de final (vuelta),San José,Newell's Old Boys,2,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-02,2010,copa-sudamericana,Copa Sudamericana 2010,Cuartos de final (ida),Newell's Old Boys,Liga de Quito,0,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-03,2010,copa-sudamericana,Copa Sudamericana 2010,Cuartos de final (ida),Deportes Tolima,Independiente,2,2,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-10,2010,copa-sudamericana,Copa Sudamericana 2010,Cuartos de final (vuelta),Liga de Quito,Newell's Old Boys,1,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-11,2010,copa-sudamericana,Copa Sudamericana 2010,Cuartos de final (vuelta),Independiente,Deportes Tolima,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-18,2010,copa-sudamericana,Copa Sudamericana 2010,Semifinales (ida),Liga de Quito,Independiente,3,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-11-25,2010,copa-sudamericana,Copa Sudamericana 2010,Semifinales (vuelta),Independiente,Liga de Quito,2,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-12-01,2010,copa-sudamericana,Copa Sudamericana 2010,Final (ida),Goiás,Independiente,2,0,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2010-12-08,2010,copa-sudamericana,Copa Sudamericana 2010,Final (vuelta),Independiente,Goiás,3,1,5,3,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2010
+2011-08-30,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (ida),Arsenal de Sarandí,Estudiantes de La Plata,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-08-31,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (ida),Lanús,Godoy Cruz,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-01,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (ida),Argentinos Juniors,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-06,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (vuelta),Estudiantes de La Plata,Arsenal de Sarandí,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-07,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (vuelta),Godoy Cruz,Lanús,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-08,2011,copa-sudamericana,Copa Sudamericana 2011,Segunda fase (vuelta),Vélez Sarsfield,Argentinos Juniors,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-28,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (ida),Liga de Quito,Independiente,2,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-29,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (ida),Godoy Cruz,Universitario,1,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-09-29,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (ida),Olimpia,Arsenal de Sarandí,0,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-10-05,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (ida),Universidad Católica,Vélez Sarsfield,0,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-10-12,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (vuelta),Independiente,Liga de Quito,1,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-10-19,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (vuelta),Arsenal de Sarandí,Olimpia,3,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-10-20,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (vuelta),Universitario,Godoy Cruz,1,1,3,2,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-10-20,2011,copa-sudamericana,Copa Sudamericana 2011,Octavos de final (vuelta),Vélez Sarsfield,Universidad Católica,1,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-01,2011,copa-sudamericana,Copa Sudamericana 2011,Cuartos de final (ida),Independiente Santa Fe,Vélez Sarsfield,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-03,2011,copa-sudamericana,Copa Sudamericana 2011,Cuartos de final (ida),Arsenal de Sarandí,Universidad de Chile,1,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-10,2011,copa-sudamericana,Copa Sudamericana 2011,Cuartos de final (vuelta),Vélez Sarsfield,Independiente Santa Fe,3,2,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-17,2011,copa-sudamericana,Copa Sudamericana 2011,Cuartos de final (vuelta),Universidad de Chile,Arsenal de Sarandí,3,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-24,2011,copa-sudamericana,Copa Sudamericana 2011,Semifinales (ida),Liga de Quito,Vélez Sarsfield,2,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2011-11-29,2011,copa-sudamericana,Copa Sudamericana 2011,Semifinales (vuelta),Vélez Sarsfield,Liga de Quito,0,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2011
+2012-08-16,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (ida),Argentinos Juniors,Tigre,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-08-22,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (ida),Boca Juniors,Independiente,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-08-23,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (ida),Colón,Racing Club,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-08-29,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (vuelta),Independiente,Boca Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-08-30,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (vuelta),Racing Club,Colón,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-08-30,2012,copa-sudamericana,Copa Sudamericana 2012,Segunda fase (vuelta),Tigre,Argentinos Juniors,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-09-25,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (ida),Deportivo Quito,Tigre,2,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-09-25,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (ida),Independiente,Liverpool,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-09-27,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (ida),Colón,Cerro Porteño,1,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-10-23,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (vuelta),Cerro Porteño,Colón,2,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-10-24,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (vuelta),Liverpool,Independiente,1,2,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-10-25,2012,copa-sudamericana,Copa Sudamericana 2012,Octavos de final (vuelta),Tigre,Deportivo Quito,4,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-01,2012,copa-sudamericana,Copa Sudamericana 2012,Cuartos de final (ida),Cerro Porteño,Tigre,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-01,2012,copa-sudamericana,Copa Sudamericana 2012,Cuartos de final (ida),Independiente,Universidad Católica,2,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-08,2012,copa-sudamericana,Copa Sudamericana 2012,Cuartos de final (vuelta),Tigre,Cerro Porteño,4,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-08,2012,copa-sudamericana,Copa Sudamericana 2012,Cuartos de final (vuelta),Universidad Católica,Independiente,2,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-22,2012,copa-sudamericana,Copa Sudamericana 2012,Semifinales (ida),Tigre,Millonarios,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-11-29,2012,copa-sudamericana,Copa Sudamericana 2012,Semifinales (vuelta),Millonarios,Tigre,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-12-05,2012,copa-sudamericana,Copa Sudamericana 2012,Final (ida),Tigre,São Paulo,0,0,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2012-12-12,2012,copa-sudamericana,Copa Sudamericana 2012,Final (vuelta),São Paulo,Tigre,2,0,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2012
+2013-08-13,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (ida),Belgrano,Vélez Sarsfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-08-14,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (ida),Racing Club,Lanús,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-08-22,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (ida),San Lorenzo,River Plate,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-08-28,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (vuelta),Lanús,Racing Club,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-08-29,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (vuelta),Vélez Sarsfield,Belgrano,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-05,2013,copa-sudamericana,Copa Sudamericana 2013,Segunda fase (vuelta),River Plate,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-18,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (ida),La Equidad,Vélez Sarsfield,1,2,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-18,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (ida),Lanús,Universidad de Chile,4,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-19,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (ida),Liga de Loja,River Plate,2,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-25,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (vuelta),Universidad de Chile,Lanús,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-09-26,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (vuelta),River Plate,Liga de Loja,2,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-10-02,2013,copa-sudamericana,Copa Sudamericana 2013,Octavos de final (vuelta),Vélez Sarsfield,La Equidad,2,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-10-29,2013,copa-sudamericana,Copa Sudamericana 2013,Cuartos de final (ida),Lanús,River Plate,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-10-31,2013,copa-sudamericana,Copa Sudamericana 2013,Cuartos de final (ida),Ponte Preta,Vélez Sarsfield,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-11-06,2013,copa-sudamericana,Copa Sudamericana 2013,Cuartos de final (vuelta),River Plate,Lanús,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-11-07,2013,copa-sudamericana,Copa Sudamericana 2013,Cuartos de final (vuelta),Vélez Sarsfield,Ponte Preta,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-11-21,2013,copa-sudamericana,Copa Sudamericana 2013,Semifinales (ida),Libertad,Lanús,1,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-11-28,2013,copa-sudamericana,Copa Sudamericana 2013,Semifinales (vuelta),Lanús,Libertad,2,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-12-04,2013,copa-sudamericana,Copa Sudamericana 2013,Final (ida),Ponte Preta,Lanús,1,1,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2013-12-11,2013,copa-sudamericana,Copa Sudamericana 2013,Final (vuelta),Lanús,Ponte Preta,2,0,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2013
+2014-09-03,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (ida),Gimnasia y Esgrima La Plata,Estudiantes de La Plata,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-09-03,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (ida),Godoy Cruz,River Plate,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-09-04,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (ida),Rosario Central,Boca Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-09-16,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (vuelta),Estudiantes de La Plata,Gimnasia y Esgrima La Plata,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-09-17,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (vuelta),River Plate,Godoy Cruz,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-09-18,2014,copa-sudamericana,Copa Sudamericana 2014,Segunda fase (vuelta),Boca Juniors,Rosario Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-14,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (ida),Cerro Porteño,Lanús,2,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-14,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (ida),Estudiantes de La Plata,Peñarol,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-15,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (ida),Boca Juniors,Deportivo Capiatá,0,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-16,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (ida),Libertad,River Plate,1,3,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-21,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (vuelta),Lanús,Cerro Porteño,1,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-22,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (vuelta),Peñarol,Estudiantes de La Plata,2,1,1,3,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-22,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (vuelta),River Plate,Libertad,2,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-23,2014,copa-sudamericana,Copa Sudamericana 2014,Octavos de final (vuelta),Deportivo Capiatá,Boca Juniors,0,1,3,4,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-29,2014,copa-sudamericana,Copa Sudamericana 2014,Cuartos de final (ida),Estudiantes de La Plata,River Plate,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-10-30,2014,copa-sudamericana,Copa Sudamericana 2014,Cuartos de final (ida),Boca Juniors,Cerro Porteño,1,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-11-06,2014,copa-sudamericana,Copa Sudamericana 2014,Cuartos de final (vuelta),Cerro Porteño,Boca Juniors,1,4,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-11-06,2014,copa-sudamericana,Copa Sudamericana 2014,Cuartos de final (vuelta),River Plate,Estudiantes de La Plata,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-11-20,2014,copa-sudamericana,Copa Sudamericana 2014,Semifinales (ida),Boca Juniors,River Plate,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-11-27,2014,copa-sudamericana,Copa Sudamericana 2014,Semifinales (vuelta),River Plate,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-12-03,2014,copa-sudamericana,Copa Sudamericana 2014,Final (ida),Atlético Nacional,River Plate,1,1,,,COL,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2014-12-10,2014,copa-sudamericana,Copa Sudamericana 2014,Final (vuelta),River Plate,Atlético Nacional,2,0,,,,COL,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2014
+2015-08-26,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (ida),Arsenal de Sarandí,Independiente,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-08-26,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (ida),Tigre,Huracán,2,5,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-08-27,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (ida),Belgrano,Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-16,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (vuelta),Huracán,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-16,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (vuelta),Independiente,Arsenal de Sarandí,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-17,2015,copa-sudamericana,Copa Sudamericana 2015,Segunda fase (vuelta),Lanús,Belgrano,5,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-23,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (ida),Independiente,Olimpia,1,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-23,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (ida),River Plate,Liga de Quito,2,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-23,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (ida),Sport Recife,Huracán,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-24,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (ida),Lanús,Defensor Sporting,0,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-30,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (vuelta),Huracán,Sport Recife,3,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-30,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (vuelta),Liga de Quito,River Plate,1,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-09-30,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (vuelta),Olimpia,Independiente,0,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-01,2015,copa-sudamericana,Copa Sudamericana 2015,Octavos de final (vuelta),Defensor Sporting,Lanús,0,0,5,3,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-20,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (ida),Huracán,Defensor Sporting,1,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-21,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (ida),River Plate,Chapecoense,3,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-22,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (ida),Independiente,Independiente Santa Fe,0,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-27,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (vuelta),Defensor Sporting,Huracán,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-28,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (vuelta),Chapecoense,River Plate,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-10-29,2015,copa-sudamericana,Copa Sudamericana 2015,Cuartos de final (vuelta),Independiente Santa Fe,Independiente,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-11-05,2015,copa-sudamericana,Copa Sudamericana 2015,Semifinales (ida),River Plate,Huracán,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-11-26,2015,copa-sudamericana,Copa Sudamericana 2015,Semifinales (vuelta),Huracán,River Plate,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-12-02,2015,copa-sudamericana,Copa Sudamericana 2015,Final (ida),Huracán,Independiente Santa Fe,0,0,,,,COL,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2015-12-09,2015,copa-sudamericana,Copa Sudamericana 2015,Final (vuelta),Independiente Santa Fe,Huracán,0,0,3,1,COL,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
+2016-08-23,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (ida),Banfield,San Lorenzo,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-08-24,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (ida),Estudiantes de La Plata,Belgrano,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-08-25,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (ida),Lanús,Independiente,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-13,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (vuelta),San Lorenzo,Banfield,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-14,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (vuelta),Independiente,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-15,2016,copa-sudamericana,Copa Sudamericana 2016,Segunda fase (vuelta),Belgrano,Estudiantes de La Plata,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-21,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (ida),Coritiba,Belgrano,1,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-21,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (ida),Independiente,Chapecoense,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-22,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (ida),San Lorenzo,Deportivo La Guaira,2,1,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-28,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (vuelta),Belgrano,Coritiba,1,2,3,4,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-28,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (vuelta),Chapecoense,Independiente,0,0,5,4,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-09-29,2016,copa-sudamericana,Copa Sudamericana 2016,Octavos de final (vuelta),Deportivo La Guaira,San Lorenzo,0,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-10-20,2016,copa-sudamericana,Copa Sudamericana 2016,Cuartos de final (ida),San Lorenzo,Palestino,2,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-10-27,2016,copa-sudamericana,Copa Sudamericana 2016,Cuartos de final (vuelta),Palestino,San Lorenzo,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-11-02,2016,copa-sudamericana,Copa Sudamericana 2016,Semifinales (ida),San Lorenzo,Chapecoense,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2016-11-23,2016,copa-sudamericana,Copa Sudamericana 2016,Semifinales (vuelta),Chapecoense,San Lorenzo,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2016
+2017-03-01,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Deportivo Anzoátegui,Huracán,3,0,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-03-01,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Racing Club,Rionegro Águilas,1,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-03-02,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Juan Aurich,Arsenal de Sarandí,0,2,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-04-04,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Independiente,Alianza Lima,0,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-04-05,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Defensa y Justicia,São Paulo,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-04-05,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (ida),Ponte Preta,Gimnasia y Esgrima La Plata,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-05-09,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),Gimnasia y Esgrima La Plata,Ponte Preta,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-05-11,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),Arsenal de Sarandí,Juan Aurich,6,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-05-11,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),São Paulo,Defensa y Justicia,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-05-31,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),Alianza Lima,Independiente,0,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-05-31,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),Huracán,Deportivo Anzoátegui,4,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-06-01,2017,copa-sudamericana,Copa Sudamericana 2017,Primera fase (vuelta),Rionegro Águilas,Racing Club,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-06-28,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Defensa y Justicia,Chapecoense,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-06-29,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Racing Club,Independiente Medellín,3,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-06,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Sport Recife,Arsenal de Sarandí,2,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-11,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Huracán,Libertad,1,5,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-11,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Oriente Petrolero,Atlético Tucumán,2,3,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-12,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Independiente,Deportes Iquique,4,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-13,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (ida),Nacional Potosí,Estudiantes de La Plata,0,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-25,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Chapecoense,Defensa y Justicia,1,0,4,2,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-27,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Arsenal de Sarandí,Sport Recife,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-07-27,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Independiente Medellín,Racing Club,2,3,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-01,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Atlético Tucumán,Oriente Petrolero,3,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-01,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Libertad,Huracán,2,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-02,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Deportes Iquique,Independiente,1,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-03,2017,copa-sudamericana,Copa Sudamericana 2017,Segunda fase (vuelta),Estudiantes de La Plata,Nacional Potosí,2,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-22,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (ida),Atlético Tucumán,Independiente,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-08-23,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (ida),Nacional,Estudiantes de La Plata,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-09-12,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (vuelta),Independiente,Atlético Tucumán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-09-13,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (ida),Corinthians,Racing Club,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-09-19,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (vuelta),Estudiantes de La Plata,Nacional,0,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-09-20,2017,copa-sudamericana,Copa Sudamericana 2017,Octavos de final (vuelta),Racing Club,Corinthians,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-10-24,2017,copa-sudamericana,Copa Sudamericana 2017,Cuartos de final (ida),Libertad,Racing Club,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-10-25,2017,copa-sudamericana,Copa Sudamericana 2017,Cuartos de final (ida),Nacional,Independiente,1,4,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-11-01,2017,copa-sudamericana,Copa Sudamericana 2017,Cuartos de final (vuelta),Racing Club,Libertad,0,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-11-02,2017,copa-sudamericana,Copa Sudamericana 2017,Cuartos de final (vuelta),Independiente,Nacional,2,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-11-21,2017,copa-sudamericana,Copa Sudamericana 2017,Semifinales (ida),Libertad,Independiente,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-11-28,2017,copa-sudamericana,Copa Sudamericana 2017,Semifinales (vuelta),Independiente,Libertad,3,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-12-06,2017,copa-sudamericana,Copa Sudamericana 2017,Final (ida),Independiente,Flamengo,2,1,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2017-12-13,2017,copa-sudamericana,Copa Sudamericana 2017,Final (vuelta),Flamengo,Independiente,1,1,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2017
+2018-02-13,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),Zamora,Colón,0,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-02-15,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),Defensa y Justicia,América de Cali,0,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-02-21,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),Lanús,Sporting Cristal,4,2,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-03-06,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),Colón,Zamora,1,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-03-07,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),Sporting Cristal,Lanús,2,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-03-08,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),América de Cali,Defensa y Justicia,0,3,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-04-11,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),San Lorenzo,Atlético Mineiro,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-04-12,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),Athletico Paranaense,Newell's Old Boys,3,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-04-12,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (ida),Rosario Central,São Paulo,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-05-08,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),Atlético Mineiro,San Lorenzo,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-05-09,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),São Paulo,Rosario Central,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-05-10,2018,copa-sudamericana,Copa Sudamericana 2018,Primera fase (vuelta),Newell's Old Boys,Athletico Paranaense,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-07-17,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (ida),Lanús,Junior,1,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-07-18,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (ida),Defensa y Justicia,El Nacional,2,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-07-24,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (vuelta),Junior,Lanús,1,0,3,2,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-07-25,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (ida),Boston River,Banfield,1,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-07-26,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (ida),San Lorenzo,Deportes Temuco,3,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018 (resultado administrativo: en cancha 0-0 (mala inclusión de Deportes Temuco))
+2018-07-31,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (vuelta),El Nacional,Defensa y Justicia,1,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-01,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (vuelta),Banfield,Boston River,2,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-02,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (ida),São Paulo,Colón,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-15,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (vuelta),Deportes Temuco,San Lorenzo,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-16,2018,copa-sudamericana,Copa Sudamericana 2018,Segunda fase (vuelta),Colón,São Paulo,0,1,5,3,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-21,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (ida),Defensa y Justicia,Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-08-22,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (ida),San Lorenzo,Nacional,3,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-09-25,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (vuelta),Nacional,San Lorenzo,2,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-09-26,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (ida),Junior,Colón,1,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-09-27,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (vuelta),Banfield,Defensa y Justicia,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-10-04,2018,copa-sudamericana,Copa Sudamericana 2018,Octavos de final (vuelta),Colón,Junior,1,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-10-25,2018,copa-sudamericana,Copa Sudamericana 2018,Cuartos de final (ida),Junior,Defensa y Justicia,2,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-11-01,2018,copa-sudamericana,Copa Sudamericana 2018,Cuartos de final (vuelta),Defensa y Justicia,Junior,3,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2019-02-06,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Botafogo,Defensa y Justicia,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-02-14,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Corinthians,Racing Club,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-02-20,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Defensa y Justicia,Botafogo,0,3,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-02-27,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Racing Club,Corinthians,1,1,4,5,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-03-19,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Deportivo Municipal,Colón,0,3,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-03-20,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Unión,Independiente del Valle,2,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-04-03,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Independiente,Deportivo Binacional,4,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-04-04,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (ida),Argentinos Juniors,Estudiantes de Mérida,2,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-04-16,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Colón,Deportivo Municipal,2,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-04-17,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Independiente del Valle,Unión,2,0,4,2,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-01,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Deportivo Binacional,Independiente,1,2,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-08,2019,copa-sudamericana,Copa Sudamericana 2019,Primera fase (vuelta),Estudiantes de Mérida,Argentinos Juniors,1,0,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-21,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (ida),Rionegro Águilas,Independiente,3,2,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-21,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (ida),River Plate,Colón,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-23,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (ida),Argentinos Juniors,Deportes Tolima,1,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-28,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (vuelta),Colón,River Plate,3,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-28,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (vuelta),Independiente,Rionegro Águilas,2,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-05-30,2019,copa-sudamericana,Copa Sudamericana 2019,Segunda fase (vuelta),Deportes Tolima,Argentinos Juniors,0,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-07-11,2019,copa-sudamericana,Copa Sudamericana 2019,Octavos de final (ida),Colón,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-07-18,2019,copa-sudamericana,Copa Sudamericana 2019,Octavos de final (vuelta),Argentinos Juniors,Colón,0,1,3,4,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-07-25,2019,copa-sudamericana,Copa Sudamericana 2019,Octavos de final (ida),Independiente,Universidad Católica,1,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-08-01,2019,copa-sudamericana,Copa Sudamericana 2019,Octavos de final (vuelta),Universidad Católica,Independiente,3,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-08-06,2019,copa-sudamericana,Copa Sudamericana 2019,Cuartos de final (ida),Independiente,Independiente del Valle,2,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-08-08,2019,copa-sudamericana,Copa Sudamericana 2019,Cuartos de final (ida),Zulia,Colón,1,0,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-08-13,2019,copa-sudamericana,Copa Sudamericana 2019,Cuartos de final (vuelta),Independiente del Valle,Independiente,1,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-08-15,2019,copa-sudamericana,Copa Sudamericana 2019,Cuartos de final (vuelta),Colón,Zulia,4,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-09-19,2019,copa-sudamericana,Copa Sudamericana 2019,Semifinales (ida),Colón,Atlético Mineiro,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-09-26,2019,copa-sudamericana,Copa Sudamericana 2019,Semifinales (vuelta),Atlético Mineiro,Colón,2,1,3,4,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2019-11-09,2019,copa-sudamericana,Copa Sudamericana 2019,Final,Independiente del Valle,Colón,3,1,,,ECU,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2019
+2020-02-04,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Vélez Sarsfield,Aucas,1,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-05,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Atlético Nacional,Huracán,3,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-06,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Unión,Atlético Mineiro,3,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-11,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Argentinos Juniors,Sport Huancayo,1,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-12,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Lanús,Universidad Católica,3,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-13,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (ida),Independiente,Fortaleza,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-18,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Aucas,Vélez Sarsfield,2,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-19,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Huracán,Atlético Nacional,1,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-20,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Atlético Mineiro,Unión,2,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-25,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Sport Huancayo,Argentinos Juniors,0,0,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-26,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Universidad Católica,Lanús,2,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-02-27,2020,copa-sudamericana,Copa Sudamericana 2020,Primera fase (vuelta),Fortaleza,Independiente,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-10-28,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (ida),Lanús,São Paulo,3,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-10-28,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (ida),Sportivo Luqueño,Defensa y Justicia,1,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-10-28,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (ida),Vélez Sarsfield,Peñarol,0,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-10-29,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (ida),Independiente,Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-10-29,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (ida),Unión,Emelec,0,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-04,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (vuelta),Defensa y Justicia,Sportivo Luqueño,1,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-04,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (vuelta),Peñarol,Vélez Sarsfield,1,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-04,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (vuelta),São Paulo,Lanús,4,3,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-05,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (vuelta),Atlético Tucumán,Independiente,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-05,2020,copa-sudamericana,Copa Sudamericana 2020,Segunda fase (vuelta),Emelec,Unión,1,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-24,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (ida),Bahia,Unión,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-24,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (ida),Vélez Sarsfield,Deportivo Cali,2,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-25,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (ida),Bolívar,Lanús,2,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-25,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (ida),Fénix,Independiente,1,4,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-11-26,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (ida),Defensa y Justicia,Vasco da Gama,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-01,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (vuelta),Deportivo Cali,Vélez Sarsfield,1,5,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-01,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (vuelta),Unión,Bahia,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-02,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (vuelta),Independiente,Fénix,1,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-02,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (vuelta),Lanús,Bolívar,6,2,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-03,2020,copa-sudamericana,Copa Sudamericana 2020,Octavos de final (vuelta),Vasco da Gama,Defensa y Justicia,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-08,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (ida),Vélez Sarsfield,Universidad Católica,1,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-09,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (ida),Bahia,Defensa y Justicia,2,3,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-10,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (ida),Lanús,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-15,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (vuelta),Universidad Católica,Vélez Sarsfield,1,3,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-16,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (vuelta),Defensa y Justicia,Bahia,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2020-12-17,2020,copa-sudamericana,Copa Sudamericana 2020,Cuartos de final (vuelta),Independiente,Lanús,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-01-06,2020,copa-sudamericana,Copa Sudamericana 2020,Semifinales (ida),Vélez Sarsfield,Lanús,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-01-12,2020,copa-sudamericana,Copa Sudamericana 2020,Semifinales (ida),Coquimbo Unido,Defensa y Justicia,0,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-01-13,2020,copa-sudamericana,Copa Sudamericana 2020,Semifinales (vuelta),Lanús,Vélez Sarsfield,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-01-16,2020,copa-sudamericana,Copa Sudamericana 2020,Semifinales (vuelta),Defensa y Justicia,Coquimbo Unido,4,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-01-23,2020,copa-sudamericana,Copa Sudamericana 2020,Final,Lanús,Defensa y Justicia,0,3,,,,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2020
+2021-04-20,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,12 de Octubre,Rosario Central,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-20,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Atlético Goianiense,Newell's Old Boys,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-21,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Guabirá,Independiente,1,3,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-21,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,San Lorenzo,Huachipato,0,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-22,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,Aragua,Lanús,0,1,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-22,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Bolívar,Arsenal de Sarandí,2,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-22,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Talleres,Emelec,1,2,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-27,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Arsenal de Sarandí,Ceará,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-28,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Deportes Tolima,Talleres,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-28,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Independiente,Montevideo City Torque,3,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-28,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,Rosario Central,San Lorenzo,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-29,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,Lanús,Grêmio,1,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-04-29,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Newell's Old Boys,Libertad,1,3,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-04,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Bahia,Independiente,2,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-04,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Palestino,Newell's Old Boys,0,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-05,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Bragantino,Talleres,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-05,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,Huachipato,Rosario Central,1,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-06,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Arsenal de Sarandí,Jorge Wilstermann,3,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-06,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,La Equidad,Lanús,0,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-06,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,San Lorenzo,12 de Octubre,1,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-11,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Montevideo City Torque,Independiente,1,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-11,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Talleres,Deportes Tolima,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-12,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Ceará,Arsenal de Sarandí,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-12,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,San Lorenzo,Rosario Central,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-13,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,Grêmio,Lanús,3,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-13,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Libertad,Newell's Old Boys,1,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-18,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Independiente,Bahia,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-18,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Talleres,Bragantino,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-19,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Jorge Wilstermann,Arsenal de Sarandí,1,2,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-19,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,Rosario Central,Huachipato,5,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-20,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,12 de Octubre,San Lorenzo,0,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-20,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,Lanús,La Equidad,4,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-20,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Newell's Old Boys,Palestino,3,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-25,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo G,Emelec,Talleres,1,4,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-25,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo F,Newell's Old Boys,Atlético Goianiense,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-26,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,Huachipato,San Lorenzo,0,3,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-26,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo B,Independiente,Guabirá,1,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-26,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo A,Rosario Central,12 de Octubre,0,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-27,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo C,Arsenal de Sarandí,Bolívar,3,1,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-05-27,2021,copa-sudamericana,Copa Sudamericana 2021,Grupo H,Lanús,Aragua,0,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-14,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (ida),Sporting Cristal,Arsenal de Sarandí,2,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-15,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (ida),Deportivo Táchira,Rosario Central,2,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-15,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (ida),Santos,Independiente,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-21,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (vuelta),Arsenal de Sarandí,Sporting Cristal,1,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-22,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (vuelta),Independiente,Santos,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-07-22,2021,copa-sudamericana,Copa Sudamericana 2021,Octavos de final (vuelta),Rosario Central,Deportivo Táchira,1,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-08-10,2021,copa-sudamericana,Copa Sudamericana 2021,Cuartos de final (ida),Rosario Central,Bragantino,3,4,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2021-08-17,2021,copa-sudamericana,Copa Sudamericana 2021,Cuartos de final (vuelta),Bragantino,Rosario Central,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2021
+2022-04-05,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Banfield,Santos,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-05,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,Ceará,Independiente,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-06,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Deportes Antofagasta,Defensa y Justicia,1,3,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-06,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Unión,Junior,1,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-07,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Metropolitanos,Lanús,0,0,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-07,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,River Plate,Racing Club,0,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-12,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Defensa y Justicia,Atlético Goianiense,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-12,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,Independiente,General Caballero,2,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-12,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Oriente Petrolero,Unión,1,3,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-13,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,Racing Club,Cuiabá,2,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-14,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Lanús,Barcelona,3,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-14,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Unión La Calera,Banfield,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-26,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,Deportivo La Guaira,Independiente,0,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-26,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Fluminense,Unión,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-27,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,Melgar,Racing Club,3,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-27,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Universidad Católica,Banfield,2,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-28,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Defensa y Justicia,Liga de Quito,1,2,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-04-28,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Montevideo Wanderers,Lanús,0,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-03,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,Cuiabá,Racing Club,1,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-03,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,General Caballero,Independiente,0,4,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-04,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Atlético Goianiense,Defensa y Justicia,3,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-04,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Barcelona,Lanús,1,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-05,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Banfield,Unión La Calera,0,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-05,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Unión,Oriente Petrolero,2,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-17,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Banfield,Universidad Católica,1,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-18,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Liga de Quito,Defensa y Justicia,2,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-18,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,Racing Club,Melgar,1,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-19,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,Independiente,Deportivo La Guaira,4,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-19,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Lanús,Montevideo Wanderers,1,2,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-19,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Unión,Fluminense,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-24,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo F,Defensa y Justicia,Deportes Antofagasta,0,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-24,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo C,Santos,Banfield,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-25,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo G,Independiente,Ceará,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-25,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo A,Lanús,Metropolitanos,1,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-26,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo H,Junior,Unión,0,4,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-05-26,2022,copa-sudamericana,Copa Sudamericana 2022,Grupo B,Racing Club,River Plate,0,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-06-28,2022,copa-sudamericana,Copa Sudamericana 2022,Octavos de final (ida),Nacional,Unión,2,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-06-30,2022,copa-sudamericana,Copa Sudamericana 2022,Octavos de final (ida),Independiente del Valle,Lanús,2,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-07-05,2022,copa-sudamericana,Copa Sudamericana 2022,Octavos de final (vuelta),Unión,Nacional,1,2,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2022-07-07,2022,copa-sudamericana,Copa Sudamericana 2022,Octavos de final (vuelta),Lanús,Independiente del Valle,0,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2022
+2023-04-04,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Audax Italiano,Newell's Old Boys,0,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-04,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,Estudiantes de Mérida,San Lorenzo,0,1,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-04,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,Millonarios,Defensa y Justicia,3,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-05,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Gimnasia y Esgrima La Plata,Universitario,0,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-05,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Oriente Petrolero,Estudiantes de La Plata,0,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-06,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Huracán,Guaraní,4,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-06,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,Tigre,São Paulo,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-18,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Estudiantes de La Plata,Tacuary,4,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-18,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Independiente Santa Fe,Gimnasia y Esgrima La Plata,2,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-18,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Newell's Old Boys,Blooming,3,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-19,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,Defensa y Justicia,América Mineiro,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-20,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,Deportes Tolima,Tigre,1,2,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-20,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Emelec,Huracán,1,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-04-20,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,San Lorenzo,Fortaleza,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-02,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Bragantino,Estudiantes de La Plata,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-02,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Huracán,Danubio,1,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-02,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Newell's Old Boys,Santos,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-03,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,Academia Puerto Cabello,Tigre,0,3,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-03,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,Palestino,San Lorenzo,0,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-04,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,Defensa y Justicia,Peñarol,4,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-04,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Gimnasia y Esgrima La Plata,Goiás,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-23,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,América Mineiro,Defensa y Justicia,2,3,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-23,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Gimnasia y Esgrima La Plata,Independiente Santa Fe,1,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-24,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Blooming,Newell's Old Boys,2,3,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-24,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,Fortaleza,San Lorenzo,3,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-24,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,Tigre,Deportes Tolima,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-25,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Huracán,Emelec,2,2,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-05-25,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Tacuary,Estudiantes de La Plata,0,4,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-06,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,Peñarol,Defensa y Justicia,0,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-06,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Santos,Newell's Old Boys,1,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-06,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,Tigre,Academia Puerto Cabello,2,1,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-07,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Estudiantes de La Plata,Bragantino,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-08,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Danubio,Huracán,1,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-08,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Goiás,Gimnasia y Esgrima La Plata,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-08,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,San Lorenzo,Palestino,0,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-27,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo H,San Lorenzo,Estudiantes de Mérida,4,1,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-27,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo D,São Paulo,Tigre,2,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-28,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo C,Estudiantes de La Plata,Oriente Petrolero,4,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-28,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo B,Guaraní,Huracán,2,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-28,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo G,Universitario,Gimnasia y Esgrima La Plata,1,0,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-29,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo F,Defensa y Justicia,Millonarios,3,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-06-29,2023,copa-sudamericana,Copa Sudamericana 2023,Grupo E,Newell's Old Boys,Audax Italiano,1,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-11,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (ida),Barcelona,Estudiantes de La Plata,2,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-12,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (ida),Independiente Medellín,San Lorenzo,0,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-12,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (ida),Patronato,Botafogo,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-13,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (ida),Libertad,Tigre,2,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-18,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (vuelta),Estudiantes de La Plata,Barcelona,4,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-19,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (vuelta),Botafogo,Patronato,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-19,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (vuelta),San Lorenzo,Independiente Medellín,2,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-07-20,2023,copa-sudamericana,Copa Sudamericana 2023,Playoffs de octavos de final (vuelta),Tigre,Libertad,0,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-01,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (ida),Corinthians,Newell's Old Boys,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-01,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (ida),Emelec,Defensa y Justicia,1,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-02,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (ida),Estudiantes de La Plata,Goiás,3,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-03,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (ida),San Lorenzo,São Paulo,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-08,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (vuelta),Defensa y Justicia,Emelec,1,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-08,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (vuelta),Newell's Old Boys,Corinthians,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-09,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (vuelta),Goiás,Estudiantes de La Plata,0,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-10,2023,copa-sudamericana,Copa Sudamericana 2023,Octavos de final (vuelta),São Paulo,San Lorenzo,2,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-22,2023,copa-sudamericana,Copa Sudamericana 2023,Cuartos de final (ida),Corinthians,Estudiantes de La Plata,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-23,2023,copa-sudamericana,Copa Sudamericana 2023,Cuartos de final (ida),Botafogo,Defensa y Justicia,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-29,2023,copa-sudamericana,Copa Sudamericana 2023,Cuartos de final (vuelta),Estudiantes de La Plata,Corinthians,1,0,2,3,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-08-30,2023,copa-sudamericana,Copa Sudamericana 2023,Cuartos de final (vuelta),Defensa y Justicia,Botafogo,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-09-27,2023,copa-sudamericana,Copa Sudamericana 2023,Semifinales (ida),Liga de Quito,Defensa y Justicia,3,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2023-10-04,2023,copa-sudamericana,Copa Sudamericana 2023,Semifinales (vuelta),Defensa y Justicia,Liga de Quito,0,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2023
+2024-04-02,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Belgrano,Internacional,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-02,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Nacional,Argentinos Juniors,2,3,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-02,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Universidad César Vallejo,Defensa y Justicia,0,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-03,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Cuiabá,Lanús,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-03,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Nacional Potosí,Boca Juniors,0,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-04,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Sportivo Luqueño,Racing Club,0,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-09,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Argentinos Juniors,Racing,0,3,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-09,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Boca Juniors,Sportivo Trinidense,1,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-10,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Defensa y Justicia,Always Ready,1,1,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-10,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Racing Club,Bragantino,3,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-11,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Delfín,Belgrano,1,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-11,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Lanús,Deportivo Garcilaso,2,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-23,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Argentinos Juniors,Corinthians,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-24,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Coquimbo Unido,Racing Club,1,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-24,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Real Tomayapo,Belgrano,0,2,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-25,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Fortaleza,Boca Juniors,4,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-25,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Independiente Medellín,Defensa y Justicia,2,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-04-25,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Metropolitanos,Lanús,0,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-07,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Always Ready,Defensa y Justicia,3,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-07,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Racing,Argentinos Juniors,2,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-08,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Sportivo Trinidense,Boca Juniors,1,2,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-09,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Belgrano,Delfín,1,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-09,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Bragantino,Racing Club,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-09,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Deportivo Garcilaso,Lanús,0,2,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-14,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Corinthians,Argentinos Juniors,4,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-14,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Defensa y Justicia,Independiente Medellín,1,1,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-15,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Belgrano,Real Tomayapo,1,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-15,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Boca Juniors,Fortaleza,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-15,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Lanús,Metropolitanos,5,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-16,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Racing Club,Coquimbo Unido,3,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-28,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo F,Argentinos Juniors,Nacional,2,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-28,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo C,Internacional,Belgrano,1,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-28,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo H,Racing Club,Sportivo Luqueño,3,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-29,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo D,Boca Juniors,Nacional Potosí,4,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-29,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo A,Defensa y Justicia,Universidad César Vallejo,0,1,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-05-29,2024,copa-sudamericana,Copa Sudamericana 2024,Grupo G,Lanús,Cuiabá,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-07-16,2024,copa-sudamericana,Copa Sudamericana 2024,Playoffs de octavos de final (ida),Rosario Central,Internacional,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-07-17,2024,copa-sudamericana,Copa Sudamericana 2024,Playoffs de octavos de final (ida),Independiente del Valle,Boca Juniors,0,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-07-23,2024,copa-sudamericana,Copa Sudamericana 2024,Playoffs de octavos de final (vuelta),Internacional,Rosario Central,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-07-24,2024,copa-sudamericana,Copa Sudamericana 2024,Playoffs de octavos de final (vuelta),Boca Juniors,Independiente del Valle,1,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-13,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (ida),Huachipato,Racing Club,0,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-14,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (ida),Liga de Quito,Lanús,1,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-14,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (ida),Rosario Central,Fortaleza,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-15,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (ida),Athletico Paranaense,Belgrano,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-15,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (ida),Boca Juniors,Cruzeiro,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-20,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (vuelta),Racing Club,Huachipato,6,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-21,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (vuelta),Fortaleza,Rosario Central,3,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-21,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (vuelta),Lanús,Liga de Quito,3,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-22,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (vuelta),Belgrano,Athletico Paranaense,0,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-08-22,2024,copa-sudamericana,Copa Sudamericana 2024,Octavos de final (vuelta),Cruzeiro,Boca Juniors,2,1,5,4,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-09-18,2024,copa-sudamericana,Copa Sudamericana 2024,Cuartos de final (ida),Lanús,Independiente Medellín,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-09-19,2024,copa-sudamericana,Copa Sudamericana 2024,Cuartos de final (ida),Athletico Paranaense,Racing Club,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-09-25,2024,copa-sudamericana,Copa Sudamericana 2024,Cuartos de final (vuelta),Independiente Medellín,Lanús,1,1,5,6,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-09-26,2024,copa-sudamericana,Copa Sudamericana 2024,Cuartos de final (vuelta),Racing Club,Athletico Paranaense,4,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-10-23,2024,copa-sudamericana,Copa Sudamericana 2024,Semifinales (ida),Cruzeiro,Lanús,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-10-24,2024,copa-sudamericana,Copa Sudamericana 2024,Semifinales (ida),Corinthians,Racing Club,2,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-10-30,2024,copa-sudamericana,Copa Sudamericana 2024,Semifinales (vuelta),Lanús,Cruzeiro,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-10-31,2024,copa-sudamericana,Copa Sudamericana 2024,Semifinales (vuelta),Racing Club,Corinthians,2,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2024-11-23,2024,copa-sudamericana,Copa Sudamericana 2024,Final,Racing Club,Cruzeiro,3,1,,,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2024
+2025-04-01,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Nacional Potosí,Independiente,2,0,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-01,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Unión,Cruzeiro,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-02,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Atlético Grau,Godoy Cruz,0,2,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-02,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,Corinthians,Huracán,1,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-03,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Academia Puerto Cabello,Lanús,2,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-03,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Cerro Largo,Defensa y Justicia,0,0,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-08,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Godoy Cruz,Sportivo Luqueño,2,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-08,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Independiente,Boston River,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-09,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,Huracán,Racing,5,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-09,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Lanús,Melgar,3,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-09,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Palestino,Unión,2,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-10,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Defensa y Justicia,Vitória,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-22,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Guaraní,Independiente,2,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-22,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Vasco da Gama,Lanús,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-23,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,Huracán,América de Cali,0,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-23,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Mushuc Runa,Unión,3,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-24,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Godoy Cruz,Grêmio,2,2,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-04-24,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Universidad Católica,Defensa y Justicia,3,1,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-06,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Boston River,Independiente,1,5,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-06,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Melgar,Lanús,0,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-06,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Sportivo Luqueño,Godoy Cruz,0,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-06,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Vitória,Defensa y Justicia,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-07,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Unión,Palestino,1,2,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-08,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,Racing,Huracán,1,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-13,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Grêmio,Godoy Cruz,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-13,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Lanús,Vasco da Gama,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-13,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Unión,Mushuc Runa,0,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-14,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,América de Cali,Huracán,0,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-14,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Defensa y Justicia,Universidad Católica,1,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-15,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Independiente,Guaraní,1,0,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-27,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo C,Huracán,Corinthians,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-27,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo G,Lanús,Academia Puerto Cabello,2,2,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-28,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo E,Cruzeiro,Unión,0,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-28,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo B,Defensa y Justicia,Cerro Largo,1,2,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-28,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo A,Independiente,Nacional Potosí,7,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-05-29,2025,copa-sudamericana,Copa Sudamericana 2025,Grupo D,Godoy Cruz,Atlético Grau,2,2,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-07-15,2025,copa-sudamericana,Copa Sudamericana 2025,Playoffs de octavos de final (ida),Central Córdoba (Santiago del Estero),Cerro Largo,0,0,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-07-22,2025,copa-sudamericana,Copa Sudamericana 2025,Playoffs de octavos de final (vuelta),Cerro Largo,Central Córdoba (Santiago del Estero),0,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-12,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (ida),Once Caldas,Huracán,1,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-13,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (ida),Universidad de Chile,Independiente,1,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025 (la vuelta (20-08-2025) se suspendió por incidentes con 1-1 y no se reanudó; Independiente descalificado)
+2025-08-14,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (ida),Atlético Mineiro,Godoy Cruz,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-14,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (ida),Central Córdoba (Santiago del Estero),Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-19,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (vuelta),Huracán,Once Caldas,1,3,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-21,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (vuelta),Godoy Cruz,Atlético Mineiro,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-08-21,2025,copa-sudamericana,Copa Sudamericana 2025,Octavos de final (vuelta),Lanús,Central Córdoba (Santiago del Estero),1,0,4,2,,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-09-16,2025,copa-sudamericana,Copa Sudamericana 2025,Cuartos de final (ida),Lanús,Fluminense,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-09-23,2025,copa-sudamericana,Copa Sudamericana 2025,Cuartos de final (vuelta),Fluminense,Lanús,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-10-23,2025,copa-sudamericana,Copa Sudamericana 2025,Semifinales (ida),Universidad de Chile,Lanús,2,2,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-10-30,2025,copa-sudamericana,Copa Sudamericana 2025,Semifinales (vuelta),Lanús,Universidad de Chile,1,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2025-11-22,2025,copa-sudamericana,Copa Sudamericana 2025,Final,Lanús,Atlético Mineiro,0,0,5,4,,BRA,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2025
+2026-04-07,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,Alianza Atlético,Tigre,1,1,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-07,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Barracas Central,Vasco da Gama,0,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-07,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Independiente Petrolero,Racing Club,1,3,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-08,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,Blooming,River Plate,1,1,,,BOL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-08,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Deportivo Riestra,Palestino,0,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-08,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,Recoleta,San Lorenzo,1,1,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-14,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Grêmio,Deportivo Riestra,1,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-15,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Olimpia,Barracas Central,0,0,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-15,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Racing Club,Botafogo,2,3,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-15,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,River Plate,Carabobo,1,0,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-16,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,San Lorenzo,Deportivo Cuenca,2,0,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-16,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,Tigre,Macará,0,1,,,,ECU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-28,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Barracas Central,Audax Italiano,1,1,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-28,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,San Lorenzo,Santos,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-29,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Caracas,Racing Club,1,1,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-29,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Deportivo Riestra,Montevideo City Torque,2,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-30,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,Bragantino,River Plate,0,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-04-30,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,Tigre,América de Cali,2,0,,,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-05,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,Deportivo Cuenca,San Lorenzo,0,0,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-05,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Deportivo Riestra,Grêmio,0,3,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-06,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Barracas Central,Olimpia,1,2,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-06,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Botafogo,Racing Club,2,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-06,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,Macará,Tigre,2,2,,,ECU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-07,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,Carabobo,River Plate,1,2,,,VEN,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-19,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,América de Cali,Tigre,1,1,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-19,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Audax Italiano,Barracas Central,2,0,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-19,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Montevideo City Torque,Deportivo Riestra,4,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-20,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,River Plate,Bragantino,1,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-20,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,Santos,San Lorenzo,2,2,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-21,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Racing Club,Caracas,2,2,,,,VEN,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-26,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo F,Palestino,Deportivo Riestra,1,1,,,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-26,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo D,San Lorenzo,Recoleta,0,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-27,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo E,Racing Club,Independiente Petrolero,2,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-27,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo H,River Plate,Blooming,3,0,,,,BOL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-27,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo G,Vasco da Gama,Barracas Central,3,0,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-05-28,2026,copa-sudamericana,Copa Sudamericana 2026,Grupo A,Tigre,Alianza Atlético,2,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-21,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (ida),Nacional,Tigre,0,3,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-22,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (ida),Lanús,Cienciano,2,0,,,,PER,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-23,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (ida),Boca Juniors,O'Higgins,1,0,,,,CHI,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-28,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (vuelta),Tigre,Nacional,1,2,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-29,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (vuelta),Cienciano,Lanús,4,0,,,PER,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-07-30,2026,copa-sudamericana,Copa Sudamericana 2026,Playoffs de octavos de final (vuelta),O'Higgins,Boca Juniors,1,0,3,4,CHI,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-11,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (ida),Boca Juniors,Recoleta,3,1,,,,PAR,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-12,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (ida),Tigre,Montevideo City Torque,0,1,,,,URU,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-18,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (vuelta),Recoleta,Boca Juniors,0,4,,,PAR,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-19,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (ida),Independiente Santa Fe,River Plate,0,0,,,COL,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-19,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (vuelta),Montevideo City Torque,Tigre,2,1,,,URU,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-08-26,2026,copa-sudamericana,Copa Sudamericana 2026,Octavos de final (vuelta),River Plate,Independiente Santa Fe,1,1,7,8,,COL,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-09-08,2026,copa-sudamericana,Copa Sudamericana 2026,Cuartos de final (ida),Boca Juniors,São Paulo,1,0,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-09-15,2026,copa-sudamericana,Copa Sudamericana 2026,Cuartos de final (vuelta),São Paulo,Boca Juniors,1,1,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-10-13,2026,copa-sudamericana,Copa Sudamericana 2026,Semifinales (ida),Boca Juniors,Vasco da Gama,0,1,,,,BRA,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-10-20,2026,copa-sudamericana,Copa Sudamericana 2026,Semifinales (vuelta),Vasco da Gama,Boca Juniors,1,3,,,BRA,,0,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
+2026-11-21,2026,copa-sudamericana,Copa Sudamericana 2026,Final,Atlético Mineiro,Boca Juniors,0,2,,,BRA,,1,https://es.wikipedia.org/wiki/Copa_Sudamericana_2026
