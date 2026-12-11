@@ -1,0 +1,22 @@
+date,season,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,home_country,away_country,is_final,source_ref
+1991-07-13,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (ida),Independiente,San Lorenzo,1,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-07-13,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (ida),River Plate,Deportivo Mandiyú,2,0,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-07-14,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (ida),Vélez Sarsfield,Racing Club,3,0,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-07-14,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (ida),Boca Juniors,Argentinos Juniors,0,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-07-20,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (vuelta),Argentinos Juniors,Boca Juniors,0,2,,,,,0,https://www.rsssf.org/tablesa/arg91.html (en Vélez)
+1991-07-21,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (vuelta),Deportivo Mandiyú,River Plate,0,2,,,,,0,https://www.rsssf.org/tablesa/arg91.html (en Huracán de Corrientes)
+1991-07-21,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (vuelta),Racing Club,Vélez Sarsfield,5,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html (tras alargue)
+1991-07-21,1990,primera-division,Liguilla Pre-Libertadores 1991,Cuartos de final (vuelta),San Lorenzo,Independiente,2,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html (en Vélez)
+1991-07-28,1990,primera-division,Liguilla Pre-Libertadores 1991,Semifinales (ida),Boca Juniors,Racing Club,1,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-07-28,1990,primera-division,Liguilla Pre-Libertadores 1991,Semifinales (ida),River Plate,San Lorenzo,0,0,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-08-04,1990,primera-division,Liguilla Pre-Libertadores 1991,Semifinales (vuelta),Racing Club,Boca Juniors,0,0,2,4,,,0,https://www.rsssf.org/tablesa/arg91.html
+1991-08-04,1990,primera-division,Liguilla Pre-Libertadores 1991,Semifinales (vuelta),San Lorenzo,River Plate,0,0,4,1,,,0,https://www.rsssf.org/tablesa/arg91.html (en Huracán)
+1992-07-12,1991,primera-division,Serie de campeones 1992,Serie (ida),Newell's Old Boys,River Plate,0,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Rosario Central)
+1992-07-19,1991,primera-division,Serie de campeones 1992,Serie (vuelta),River Plate,Newell's Old Boys,1,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html
+1992-07-26,1991,primera-division,Serie de campeones 1992,Serie (desempate),River Plate,Newell's Old Boys,3,2,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Córdoba; neutral)
+1992-07-10,1991,primera-division,Octogonal 1992,Cuartos de final,Deportivo Español,Racing Club,1,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Huracán)
+1992-07-12,1991,primera-division,Octogonal 1992,Cuartos de final,Boca Juniors,San Lorenzo,2,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Huracán; tras alargue)
+1992-07-12,1991,primera-division,Octogonal 1992,Cuartos de final,Platense,Gimnasia y Esgrima (LP),0,1,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Independiente)
+1992-07-12,1991,primera-division,Octogonal 1992,Cuartos de final,Vélez Sarsfield,Huracán,1,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Ferro)
+1992-07-18,1991,primera-division,Octogonal 1992,Semifinales,Boca Juniors,Gimnasia y Esgrima (LP),0,1,,,,,0,https://www.rsssf.org/tablesa/arg92.html (en Vélez)
+1992-07-19,1991,primera-division,Octogonal 1992,Semifinales,Vélez Sarsfield,Deportivo Español,1,1,4,2,,,0,https://www.rsssf.org/tablesa/arg92.html (en Ferro)

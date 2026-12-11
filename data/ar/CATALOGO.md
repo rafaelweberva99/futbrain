@@ -200,9 +200,10 @@ el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 | `rsssf-copas-master-oro.csv` | 10 | Máster de Supercopa 1992, Copa de Oro 1993 y 1996, Máster de Conmebol 1996 |
 | `rsssf-primera-division-huecos.csv` | 12 | Fecha 4 de la Superliga 2019-20, que no está en rhinoah ni en es.wiki (RSSSF `arg2020`) |
 | `wikipedia-copa-de-la-superliga-2019.csv` | 49 | Copa de la Superliga 2019 completa (convertida con `eswiki_copa_to_csv.py copa-de-la-liga`, prefijo `CSL_`) |
+| `rsssf-liguillas-1991-1992.csv` | 21 | Liguilla Pre-Libertadores 1991 (cuartos y semifinales), Serie de campeones 1992 River–Newell's (3 partidos) y Octogonal 1992 (cuartos y semifinales); las finales están en `wikipedia-especiales.csv` |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
 
-Total en la base: 36 059 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
+Total en la base: 36 080 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
 Sudamericana 2005-2026, partido a partido contra ESPN (mismo número de partidos por año; las únicas diferencias
 son errores de ESPN y resultados administrativos, anotados en `source_ref`), y los años anteriores, Conmebol y Mercosur
 contra RSSSF (llave por llave, penales incluidos). La Supercopa se revisó por orden de rondas y fechas de ida y vuelta. La B 1990-2007 se validó por torneo (todos los clubes con
@@ -220,7 +221,6 @@ coinciden en fecha y marcador con Promiedos.
 - 2 partidos de liga que el tribunal dio por perdidos a ambos equipos; por decisión (§6, punto 3) no se cargan:
   Boca–San Lorenzo (Apertura 1990, suspendido a los 45' con 0-1) y San Lorenzo–Huracán (Apertura 1997,
   suspendido a los 22' con 0-0). Fuente: RSSSF `arg91` y `arg98`.
-- Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
 - Penales de Primera anteriores a 2025 en series que no son finales.
 - River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la
   Recopa 1998: la base guarda cada partido una sola vez, como Recopa, así que en la tabla de ese grupo
