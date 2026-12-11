@@ -60,3 +60,5 @@ y se avisa.
 - Textos de la interfaz que hoy dicen "fútbol chileno" y el formato de números `es-CL`.
 - El README general describe la app como réplica de TribunaStats, que es un producto argentino:
   la versión argentina necesita nombre, diseño y textos propios.
+
+Ver también [CATALOGO.md](CATALOGO.md): competiciones, torneos por temporada 1990–2026, reglas de casos especiales y plan de carga por fuente.

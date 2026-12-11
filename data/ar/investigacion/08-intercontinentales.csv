@@ -1,0 +1,63 @@
+date,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,is_final,note,source_ref
+1990-03-17,recopa-sudamericana,Recopa 1990,Final,Atlético Nacional,Boca Juniors,0,1,,,1,Orange Bowl Miami neutral,https://en.wikipedia.org/wiki/1990_Recopa_Sudamericana
+1995-04-09,recopa-sudamericana,Recopa 1995,Final,Independiente,Vélez Sarsfield,1,0,,,1,Tokio neutral,https://en.wikipedia.org/wiki/1995_Recopa_Sudamericana
+1996-04-07,recopa-sudamericana,Recopa 1996,Final,Grêmio,Independiente,4,1,,,1,Kobe neutral,https://en.wikipedia.org/wiki/1996_Recopa_Sudamericana
+1997-04-13,recopa-sudamericana,Recopa 1997,Final,River Plate,Vélez Sarsfield,1,1,2,4,1,Kobe neutral (RSSSF dice Tokio),https://en.wikipedia.org/wiki/1997_Recopa_Sudamericana
+1999-08-03,recopa-sudamericana,Recopa 1998,Final (ida),Cruzeiro,River Plate,2,0,,,1,,https://en.wikipedia.org/wiki/1998_Recopa_Sudamericana
+1999-09-23,recopa-sudamericana,Recopa 1998,Final (vuelta),River Plate,Cruzeiro,0,3,,,1,en.wiki dice 26-09,https://en.wikipedia.org/wiki/1998_Recopa_Sudamericana
+2003-07-12,recopa-sudamericana,Recopa 2003,Final,Olimpia,San Lorenzo,2,0,,,1,Los Ángeles neutral,https://en.wikipedia.org/wiki/2003_Recopa_Sudamericana
+2004-09-07,recopa-sudamericana,Recopa 2004,Final,Cienciano,Boca Juniors,1,1,4,2,1,Fort Lauderdale neutral,https://en.wikipedia.org/wiki/2004_Recopa_Sudamericana
+2005-08-24,recopa-sudamericana,Recopa 2005,Final (ida),Boca Juniors,Once Caldas,3,1,,,1,,https://en.wikipedia.org/wiki/2005_Recopa_Sudamericana
+2005-08-31,recopa-sudamericana,Recopa 2005,Final (vuelta),Once Caldas,Boca Juniors,2,1,,,1,Boca campeón,https://en.wikipedia.org/wiki/2005_Recopa_Sudamericana
+2006-09-07,recopa-sudamericana,Recopa 2006,Final (ida),Boca Juniors,São Paulo,2,1,,,1,,https://en.wikipedia.org/wiki/2006_Recopa_Sudamericana
+2006-09-14,recopa-sudamericana,Recopa 2006,Final (vuelta),São Paulo,Boca Juniors,2,2,,,1,Boca campeón,https://en.wikipedia.org/wiki/2006_Recopa_Sudamericana
+2008-08-13,recopa-sudamericana,Recopa 2008,Final (ida),Arsenal,Boca Juniors,1,3,,,1,en El Cilindro,https://en.wikipedia.org/wiki/2008_Recopa_Sudamericana
+2008-08-27,recopa-sudamericana,Recopa 2008,Final (vuelta),Boca Juniors,Arsenal,2,2,,,1,Boca campeón,https://en.wikipedia.org/wiki/2008_Recopa_Sudamericana
+2010-08-25,recopa-sudamericana,Recopa 2010,Final (ida),LDU Quito,Estudiantes de La Plata,2,1,,,1,,https://en.wikipedia.org/wiki/2010_Recopa_Sudamericana
+2010-09-08,recopa-sudamericana,Recopa 2010,Final (vuelta),Estudiantes de La Plata,LDU Quito,0,0,,,1,en Quilmes,https://en.wikipedia.org/wiki/2010_Recopa_Sudamericana
+2011-08-10,recopa-sudamericana,Recopa 2011,Final (ida),Independiente,Internacional,2,1,,,1,,https://en.wikipedia.org/wiki/2011_Recopa_Sudamericana
+2011-08-24,recopa-sudamericana,Recopa 2011,Final (vuelta),Internacional,Independiente,3,1,,,1,,https://en.wikipedia.org/wiki/2011_Recopa_Sudamericana
+2014-07-16,recopa-sudamericana,Recopa 2014,Final (ida),Lanús,Atlético Mineiro,0,1,,,1,,https://en.wikipedia.org/wiki/2014_Recopa_Sudamericana
+2014-07-23,recopa-sudamericana,Recopa 2014,Final (vuelta),Atlético Mineiro,Lanús,4,3,,,1,3-2 a los 90' y 4-3 en alargue,https://en.wikipedia.org/wiki/2014_Recopa_Sudamericana
+2015-02-06,recopa-sudamericana,Recopa 2015,Final (ida),River Plate,San Lorenzo,1,0,,,1,,https://en.wikipedia.org/wiki/2015_Recopa_Sudamericana
+2015-02-11,recopa-sudamericana,Recopa 2015,Final (vuelta),San Lorenzo,River Plate,0,1,,,1,River campeón,https://en.wikipedia.org/wiki/2015_Recopa_Sudamericana
+2016-08-18,recopa-sudamericana,Recopa 2016,Final (ida),Independiente Santa Fe,River Plate,0,0,,,1,,https://en.wikipedia.org/wiki/2016_Recopa_Sudamericana
+2016-08-25,recopa-sudamericana,Recopa 2016,Final (vuelta),River Plate,Independiente Santa Fe,2,1,,,1,River campeón,https://en.wikipedia.org/wiki/2016_Recopa_Sudamericana
+2018-02-14,recopa-sudamericana,Recopa 2018,Final (ida),Independiente,Grêmio,1,1,,,1,,https://en.wikipedia.org/wiki/2018_Recopa_Sudamericana
+2018-02-21,recopa-sudamericana,Recopa 2018,Final (vuelta),Grêmio,Independiente,0,0,5,4,1,alargue 0-0,https://en.wikipedia.org/wiki/2018_Recopa_Sudamericana
+2019-05-22,recopa-sudamericana,Recopa 2019,Final (ida),Athletico Paranaense,River Plate,1,0,,,1,,https://en.wikipedia.org/wiki/2019_Recopa_Sudamericana
+2019-05-30,recopa-sudamericana,Recopa 2019,Final (vuelta),River Plate,Athletico Paranaense,3,0,,,1,River campeón,https://en.wikipedia.org/wiki/2019_Recopa_Sudamericana
+2021-04-07,recopa-sudamericana,Recopa 2021,Final (ida),Defensa y Justicia,Palmeiras,1,2,,,1,,https://en.wikipedia.org/wiki/2021_Recopa_Sudamericana
+2021-04-14,recopa-sudamericana,Recopa 2021,Final (vuelta),Palmeiras,Defensa y Justicia,1,2,3,4,1,global 3-3; Brasília,https://en.wikipedia.org/wiki/2021_Recopa_Sudamericana
+2025-02-20,recopa-sudamericana,Recopa 2025,Final (ida),Racing Club,Botafogo,2,0,,,1,,https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana
+2025-02-27,recopa-sudamericana,Recopa 2025,Final (vuelta),Botafogo,Racing Club,0,2,,,1,Racing campeón,https://en.wikipedia.org/wiki/2025_Recopa_Sudamericana
+2026-02-19,recopa-sudamericana,Recopa 2026,Final (ida),Lanús,Flamengo,1,0,,,1,,https://en.wikipedia.org/wiki/2026_Recopa_Sudamericana
+2026-02-26,recopa-sudamericana,Recopa 2026,Final (vuelta),Flamengo,Lanús,2,3,,,1,2-1 a los 90'; Lanús campeón en alargue,https://en.wikipedia.org/wiki/2026_Recopa_Sudamericana
+1994-12-01,copa-intercontinental,Intercontinental 1994,Final,Milan,Vélez Sarsfield,0,2,,,1,Tokio neutral,https://en.wikipedia.org/wiki/1994_Intercontinental_Cup
+1996-11-26,copa-intercontinental,Intercontinental 1996,Final,Juventus,River Plate,1,0,,,1,Tokio neutral,https://en.wikipedia.org/wiki/1996_Intercontinental_Cup
+2000-11-28,copa-intercontinental,Intercontinental 2000,Final,Real Madrid,Boca Juniors,1,2,,,1,Tokio neutral,https://en.wikipedia.org/wiki/2000_Intercontinental_Cup
+2001-11-27,copa-intercontinental,Intercontinental 2001,Final,Bayern Múnich,Boca Juniors,1,0,,,1,0-0 a los 90'; gol en alargue,https://en.wikipedia.org/wiki/2001_Intercontinental_Cup
+2003-12-14,copa-intercontinental,Intercontinental 2003,Final,Milan,Boca Juniors,1,1,1,3,1,Yokohama neutral,https://en.wikipedia.org/wiki/2003_Intercontinental_Cup
+2007-12-12,mundial-de-clubes,Mundial de Clubes 2007,Semifinales,Étoile du Sahel,Boca Juniors,0,1,,,0,Tokio,https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup
+2007-12-16,mundial-de-clubes,Mundial de Clubes 2007,Final,Boca Juniors,Milan,2,4,,,1,Yokohama,https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup
+2009-12-15,mundial-de-clubes,Mundial de Clubes 2009,Semifinales,Pohang Steelers,Estudiantes de La Plata,1,2,,,0,Abu Dabi,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-19,mundial-de-clubes,Mundial de Clubes 2009,Final,Estudiantes de La Plata,Barcelona,1,2,,,1,1-1 a los 90'; alargue,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2014-12-17,mundial-de-clubes,Mundial de Clubes 2014,Semifinales,San Lorenzo,Auckland City,2,1,,,0,1-1 a los 90'; Marrakech,https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup
+2014-12-20,mundial-de-clubes,Mundial de Clubes 2014,Final,Real Madrid,San Lorenzo,2,0,,,1,Marrakech,https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final
+2015-12-16,mundial-de-clubes,Mundial de Clubes 2015,Semifinales,Sanfrecce Hiroshima,River Plate,0,1,,,0,Osaka,https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup
+2015-12-20,mundial-de-clubes,Mundial de Clubes 2015,Final,River Plate,Barcelona,0,3,,,1,Yokohama,https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup_final
+2018-12-18,mundial-de-clubes,Mundial de Clubes 2018,Semifinales,River Plate,Al Ain,2,2,4,5,0,Al Ain,https://en.wikipedia.org/wiki/2018_FIFA_Club_World_Cup
+2018-12-22,mundial-de-clubes,Mundial de Clubes 2018,Tercer puesto,Kashima Antlers,River Plate,0,4,,,0,Abu Dabi,https://en.wikipedia.org/wiki/2018_FIFA_Club_World_Cup
+2025-06-16,mundial-de-clubes,Mundial de Clubes 2025,Grupo C,Boca Juniors,Benfica,2,2,,,0,Miami Gardens,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_C
+2025-06-20,mundial-de-clubes,Mundial de Clubes 2025,Grupo C,Bayern Múnich,Boca Juniors,2,1,,,0,Miami Gardens,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_C
+2025-06-24,mundial-de-clubes,Mundial de Clubes 2025,Grupo C,Auckland City,Boca Juniors,1,1,,,0,Nashville,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_C
+2025-06-17,mundial-de-clubes,Mundial de Clubes 2025,Grupo E,River Plate,Urawa Red Diamonds,3,1,,,0,Seattle,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_E
+2025-06-21,mundial-de-clubes,Mundial de Clubes 2025,Grupo E,River Plate,Monterrey,0,0,,,0,Pasadena,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_E
+2025-06-25,mundial-de-clubes,Mundial de Clubes 2025,Grupo E,Inter de Milán,River Plate,2,0,,,0,Seattle,https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_Group_E
+1996-02-17,copa-interamericana,Interamericana 1994,Final (ida),Cartaginés,Vélez Sarsfield,0,0,,,1,,https://en.wikipedia.org/wiki/1996_Copa_Interamericana
+1996-02-24,copa-interamericana,Interamericana 1994,Final (vuelta),Vélez Sarsfield,Cartaginés,2,0,,,1,Vélez campeón,https://en.wikipedia.org/wiki/1996_Copa_Interamericana
+2008-07-30,suruga-bank,Suruga Bank 2008,Final,Gamba Osaka,Arsenal,0,1,,,1,,https://en.wikipedia.org/wiki/2008_Suruga_Bank_Championship
+2011-08-03,suruga-bank,Suruga Bank 2011,Final,Júbilo Iwata,Independiente,2,2,4,2,1,,https://en.wikipedia.org/wiki/2011_Suruga_Bank_Championship
+2014-08-06,suruga-bank,Suruga Bank 2014,Final,Kashiwa Reysol,Lanús,2,1,,,1,,https://en.wikipedia.org/wiki/2014_Suruga_Bank_Championship
+2015-08-11,suruga-bank,Suruga Bank 2015,Final,Gamba Osaka,River Plate,0,3,,,1,,https://en.wikipedia.org/wiki/2015_Suruga_Bank_Championship
+2018-08-08,suruga-bank,Suruga Bank 2018,Final,Cerezo Osaka,Independiente,0,1,,,1,,https://en.wikipedia.org/wiki/2018_Suruga_Bank_Championship

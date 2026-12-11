@@ -1,0 +1,165 @@
+# Catálogo del fútbol argentino 1990–2026 (versión AR de GaleríaStats)
+
+Síntesis de la investigación guardada en [`investigacion/`](investigacion/) (un informe por tema, con
+fuentes y discrepancias). Este documento fija **cómo se modela** cada competición en el CSV canónico
+(`matches/*.csv`, ver [README](README.md)) y **de dónde se carga** cada tramo.
+
+Fecha de corte: 11-12-2026. Pendientes a esa fecha: final del Clausura 2026 (12-12, Rosario Central–River,
+La Plata) y final del Reducido de la Primera Nacional 2026 (13-12 y 19-12, Colón–Deportivo Madryn).
+
+## 1. Competiciones (`catalog/competitions.json`)
+
+| id | Período con clubes ARG | Qué entra |
+|---|---|---|
+| `primera-division` | 1990-91 → | Torneos cortos, ligas largas, finales/desempates por el título, liguillas pre-Libertadores/pre-Sudamericana, desempates por descenso y **promociones Primera–B Nacional (1999-00 a 2011-12)** |
+| `primera-nacional` | 1990-91 → | Nacional B (1986-96), Primera B Nacional (1996-2019), Primera Nacional (2019 →). Incluye Reducidos, finales por ascenso, desempates y promociones/reclasificatorios con la 3.ª categoría |
+| `copa-de-la-liga` | 2019–2024 | Copa de la Superliga 2019 y 2020 (cancelada), Copa Diego Maradona 2020, Copa de la Liga 2021–2024 |
+| `copa-argentina` | 2011-12 → | No se jugó entre 1971 y 2010. Ediciones 2011-12 a 2019-20 con nombre de temporada; desde 2022 por año (no hubo 2021) |
+| `copa-centenario-afa` | 1993-94 | Única copa nacional de los 90 (doble eliminación) |
+| `copa-campeonato` | 2014 | San Lorenzo 0-1 River (24-05-2014) |
+| `copa-bicentenario` | 2016 | Racing 0-1 Lanús (14-08-2016) |
+| `trofeo-de-campeones` | 2019 → | |
+| `supercopa-argentina` | 2012 → | Edición ≠ año de juego (usar `tournament` = edición) |
+| `supercopa-internacional` | 2022 → | Edición ≠ año de juego |
+| `copa-libertadores` | todos | |
+| `copa-sudamericana` | 2002 → | |
+| `recopa-sudamericana` | 1990 → | |
+| `copa-conmebol` | 1992–1999 | Finales definidas por puntos |
+| `supercopa-libertadores` | 1988–1997 | |
+| `copa-mercosur` | 1998–2001 | Finales por puntos con 3.er partido (1998, 2000) |
+| `copa-master-supercopa` | 1992 | (la de 1994/95 no tuvo argentinos) |
+| `copa-master-conmebol` | 1996 | Rosario Central semifinalista |
+| `copa-de-oro` | 1993, 1996 | |
+| `copa-intercontinental` | 1994–2003 | La Copa Intercontinental FIFA (2024 →) no tuvo argentinos |
+| `mundial-de-clubes` | 2007 → | Incluye el formato de 32 equipos de 2025 |
+| `copa-interamericana` | 1994 (jugada en 1996) | Vélez |
+| `suruga-bank` | 2008–2018 | |
+
+**Copa Merconorte (1998-2001): sin clubes argentinos, no se modela.**
+
+## 2. Reglas del CSV canónico para casos especiales
+
+- **`tournament` se asigna explícitamente**, nunca se deriva de la fecha: hay muchos partidos postergados
+  jugados fuera de la ventana del torneo (p. ej. fecha 19 del Apertura 2001 jugada en febrero de 2002;
+  Racing–San Lorenzo Ap06 jugado 21-02-2007; el Inicial 2012 terminó el 13-02-2013, ya empezado el Final).
+- **`season`**: año de inicio para temporadas europeas (`1990-91` → `1990`), año calendario desde 2014.
+  Las fuentes discrepan (ver §5): normalizar al cargar.
+- **`is_final = 1`** solo en partidos que deciden un título: finales, superfinal 2013, desempates por el
+  título (Ap06, triangular Ap08), finales de copas y supercopas, finales por el 1.er ascenso/título de la
+  Primera Nacional. **No** en: promociones, desempates por descenso o por cupos internacionales,
+  liguillas, finales del Reducido (sí van con `stage` = `Reducido – Final`).
+- **`stage`**: `Fecha N` en fase regular; `Final`, `Semifinales`, `Cuartos de final`, `Octavos de final`,
+  `Promoción`, `Desempate`, `Reducido – <ronda>`, `Liguilla Pre-Libertadores – <ronda>`, `Grupo X`,
+  `Fase 1/2/3`, `Primera fase`… Ida y vuelta: sufijo ` (ida)` / ` (vuelta)`.
+- **Goles**: el marcador final incluyendo alargue. Penales en `home_pens`/`away_pens`.
+  Alargue sin penales (p. ej. River 3-1 Boca, Madrid 2018): queda en el marcador; anotar `aet` en `source_ref` hasta que el esquema tenga columna propia.
+- **Resultados de tribunal**: se carga el marcador **oficial** y se documenta el de cancha en
+  `corrections.csv` / `source_ref`. Casos con resultado distinto por equipo (Colón–Unión Cl99,
+  Almagro–Boca Cl05) no caben en el esquema actual → **pendiente de decisión** (ver §6).
+  Partidos anulados (Boca–River Libertadores 2015, vuelta) se cargan sin resultado.
+- **Sede neutral**: no hay columna. Se mantiene la localía oficial de la fuente; ESPN invierte a veces la
+  localía en partidos neutrales (no usarla como referencia para eso).
+- **Puntos**: 2 por victoria en Primera hasta 1994-95 y en la B hasta su cambio equivalente; 3 después.
+  Es lógica de tabla, no del CSV.
+- **"Campeón de Liga" (2025 →)**: título por tabla anual, no es un partido; se registra aparte.
+- **Reducidos de la B 1990-96 con invitados** de la B Metro/zonales: los partidos van en
+  `primera-nacional`; los equipos invitados se crean igual (pueden ser clubes de 3.ª categoría).
+
+## 3. Primera División: torneos por temporada
+
+| Temporada | `tournament` (canónico) | Nombre oficial / patrocinio | Formato y partidos especiales | Campeón |
+|---|---|---|---|---|
+| 1990-91 | Apertura 1990 / Clausura 1991 | — | Final Ap–Cl 6 y 9-07-1991; Liguilla Pre-Libertadores 1991 | Newell's (Ap y final), Boca (Cl) |
+| 1991-92 | Apertura 1991 / Clausura 1992 | — | Serie Newell's–River por cupo, Octogonal 1992 | River / Newell's |
+| 1992-93 | Apertura 1992 / Clausura 1993 | — | | Boca / Vélez |
+| 1993-94 | Apertura 1993 / Clausura 1994 | — | | River / Independiente |
+| 1994-95 | Apertura 1994 / Clausura 1995 | — | Último con 2 puntos por victoria | River / San Lorenzo |
+| 1995-96 | Apertura 1995 / Clausura 1996 | — | Desempate subcampeones 22-08-1996 | Vélez / Vélez |
+| 1996-97 | Apertura 1996 / Clausura 1997 | — | Desempate subcampeones 03-12-1997 | River / River |
+| 1997-98 | Apertura 1997 / Clausura 1998 | — | | River / Vélez |
+| 1998-99 | Apertura 1998 / Clausura 1999 | — | Clasificatorio Libertadores 24-06-1999 | Boca / Boca |
+| 1999-00 | Apertura 1999 / Clausura 2000 | — | Desde aquí: promoción 17.º/18.º vs B Nacional | River / River |
+| 2000-01 | Apertura 2000 / Clausura 2001 | — | | Boca / San Lorenzo |
+| 2001-02 | Apertura 2001 / Clausura 2002 | — | Fecha 19 Ap01 jugada en feb-2002 | Racing / River |
+| 2002-03 | Apertura 2002 / Clausura 2003 | — | | Independiente / River |
+| 2003-04 | Apertura 2003 / Clausura 2004 | — | 4 descensos | Boca / River |
+| 2004-05 | Apertura 2004 / Clausura 2005 | — | | Newell's / Vélez |
+| 2005-06 | Apertura 2005 / Clausura 2006 | «Gillette Prestobarba Excel» | | Boca / Boca |
+| 2006-07 | Apertura 2006 / Clausura 2007 | «Gillette Prestobarba Excel» | Desempate Ap06 13-12-2006 (final) | Estudiantes / San Lorenzo |
+| 2007-08 | Apertura 2007 / Clausura 2008 | «Cablevisión» | | Lanús / River |
+| 2008-09 | Apertura 2008 / Clausura 2009 | «Cablevisión» | Triangular Ap08 (final) | Boca / Vélez |
+| 2009-10 | Apertura 2009 / Clausura 2010 | Ap09 ¿Cablevisión? (conflicto) / «Iveco del Bicentenario» | | Banfield / Argentinos |
+| 2010-11 | Apertura 2010 / Clausura 2011 | «Iveco del Bicentenario» / «Néstor Kirchner» – Copa Malvinas Argentinas | Desempate descenso 22-06-2011 | Estudiantes / Vélez |
+| 2011-12 | Apertura 2011 / Clausura 2012 | «Néstor Kirchner» – Copa René Favaloro / «Crucero General Belgrano» – Copa Gaucho Rivero | Última temporada con promoción | Boca / Arsenal |
+| 2012-13 | Inicial 2012 / Final 2013 | «Eva Perón» – Copa Evita Capitana / Copa Juana Azurduy | Superfinal 29-06-2013 (final, cuenta como liga) | Vélez / Newell's; Superfinal Vélez |
+| 2013-14 | Inicial 2013 / Final 2014 | «Nietos Recuperados» – Copa Miguel B. Sánchez / Copa Dr. Raúl R. Alfonsín | Desempate descenso 24-05-2014; Copa Campeonato aparte | San Lorenzo / River |
+| 2014 | Transición 2014 | «Dr. Ramón Carrillo» | Sin descensos | Racing |
+| 2015 | Primera División 2015 | «Julio H. Grondona» | 30 eq.; liguillas Pre-Libertadores y Pre-Sudamericana | Boca |
+| 2016 | Transición 2016 | Copa AXION Energy | 2 zonas; final 29-05-2016 | Lanús |
+| 2016-17 | Primera División 2016-17 | «Torneo de la Independencia», Copa AXION Energy | | Boca |
+| 2017-18 | Superliga 2017-18 | «Superliga Quilmes Clásica» | | Boca |
+| 2018-19 | Superliga 2018-19 | «Superliga Quilmes Clásica» | | Racing |
+| 2019-20 | Superliga 2019-20 | «Superliga Quilmes Clásica» | Descensos anulados | Boca |
+| 2021 | Liga Profesional 2021 | «Torneo Socios.com» | | River |
+| 2022 | Liga Profesional 2022 | «Torneo Binance» | | Boca |
+| 2023 | Liga Profesional 2023 | «Torneo Binance» | Desempate descenso 01-12-2023 | River |
+| 2024 | Liga Profesional 2024 | «Torneo Betano» | Descensos anulados | Vélez |
+| 2025 | Apertura 2025 / Clausura 2025 | «Betano» | 2 zonas + playoffs; Campeón de Liga: Rosario Central | Platense / Estudiantes |
+| 2026 | Apertura 2026 / Clausura 2026 | «Mercado Libre» | Campeón de Liga: Boca | Belgrano / (12-12) |
+
+Promociones Primera–B Nacional (en `primera-division`, `stage` = `Promoción (ida|vuelta)`): 2000–2012, detalle en
+`investigacion/06-primera-1990-2005.md` y `01-2005-2012.md`. Las de 2008-2012 están en ESPN `arg.1`, no en `arg.2`.
+
+## 4. Primera Nacional / B Nacional
+
+Detalle por temporada (formato, Reducido, finales, promociones, ascensos y descensos) en
+`investigacion/07-bnacional-1990-2005.md` y `investigacion/09-bnacional-2005-2026.md`.
+
+- `tournament`: `Nacional B 1990-91` … `Primera B Nacional 1996-97` … `Primera Nacional 2019-20`,
+  `Transición Primera Nacional 2020`, `Primera Nacional 2021` …; con Apertura/Clausura (1995-96, 2005-06,
+  2006-07) como torneos separados dentro de la temporada.
+- Nombres homenaje: «Osvaldo Guerra» 2014, «Malvinas Argentinas» 2022, «Campeones del Mundo» 2023,
+  «Carlos Timoteo Griguol» 2024. Patrocinio «La Nueva Seguros» (2005-07) y «Efectivo Sí» (2007-11).
+- 2019-20: cancelada en la fecha 21 (334 de 480 partidos), sin ascensos ni descensos.
+
+Grandes en la segunda (1990-2026): River 2011-12; Independiente 2013-14; Rosario Central 2010-13;
+Gimnasia LP 2011-13; Estudiantes LP 1994-95; Huracán; Talleres (también en el Argentino A/Federal A
+2009-2015, fuera del alcance); Belgrano; Instituto; Colón; Unión; Banfield; Lanús 1991-92; Argentinos;
+Platense; Ferro; Chacarita; Quilmes; Atlético Tucumán; San Martín (T); Godoy Cruz; Olimpo; Aldosivi.
+Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
+
+## 5. Plan de carga por fuente
+
+| Tramo | Fuente principal | Testigo / relleno | Notas |
+|---|---|---|---|
+| Primera 1990-91 → 2026 | `rhinoah/futbol-argentino-data` (CC BY-SA 4.0) **si se aprueba la licencia** | RSSSF `argNN` (1990-2010), `cache.wfb.txt` `ar.1` (1990-2024) | Falta Fecha 4 de 2019-20 y finales 2016 en rhinoah → rellenar con wfb. Sin penales antes de 2025 → completar desde RSSSF/Wikipedia |
+| Primera 2026 | Promiedos (ya cargado localmente, no versionado) + Wikipedia | rhinoah | |
+| B Nacional 1990-91 → 2001-02 | RSSSF `arg2-NN` (parser propio) | Wikipedia | 1998-99 y 1999-00 solo con rango de fechas por ronda → fecha aproximada |
+| B Nacional 2002 → 2007 | `cache.wfb.txt` `ar.2.nacional` | RSSSF | wfb agrupa 2003-06 por año calendario; 2005-07 solo trae promociones → RSSSF |
+| Primera Nacional 2007-08 → 2026 | rhinoah | RSSSF `argYYYY#second`, ESPN `arg.2` (solo validación) | |
+| Copa de la Liga 2019-2024 | rhinoah | RSSSF, Wikipedia | wfb no las tiene |
+| Copa Argentina 2011-12 → 2026 | rhinoah | wfb `ar.cup` (hasta 2024), RSSSF | es.wiki 2018-19 con errores en 32avos |
+| Supercopas, Trofeo, Copa Centenario, Copa Campeonato, Bicentenario | Wikipedia / RSSSF (pocos partidos, a mano) | | `investigacion/02`, `03`, `04`, `06` |
+| Libertadores 1990-2007 | RSSSF `copaYY` (grupos) + es.wiki (eliminatorias con estadio) | wfb `copa.l` | `investigacion/10` |
+| Libertadores 2008-2024 | wfb `copa.l` | es.wiki, RSSSF | Corregir River (URU) 2016 y Talleres–Palestino 2019 |
+| Libertadores 2025-2026 | es.wiki | ESPN (validación) | `investigacion/14` |
+| Sudamericana 2002-2026 | openfootball/south-america (CC0, 2012-2024) + RSSSF/en.wiki (2002-2011) + es.wiki (2025-26) | ESPN | openfootball rotula mal a River argentino como URU en 2013-14 |
+| Conmebol, Supercopa, Mercosur, Máster, Copa de Oro | RSSSF (`sacups/`) | es/en.wiki | Varias solo con rango de fechas por ronda → `investigacion/13` |
+| Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga | `investigacion/08-intercontinentales.csv` (62 partidos, ya en formato casi canónico) | | |
+
+Reglas de normalización comunes:
+- Fechas en hora local argentina (ESPN viene en UTC: convertir con `America/Argentina/Buenos_Aires`).
+- Año de las fechas sin año (wfb, RSSSF): inferir de forma monótona dentro del torneo, no por mes fijo.
+- Deduplicar por (fecha, local, visitante); las promociones aparecen en dos torneos en algunas fuentes.
+- ESPN no se redistribuye (sus términos no lo permiten): solo como testigo de calidad.
+- El Nine **no se usa** (robots.txt lo prohíbe para este agente).
+
+## 6. Decisiones pendientes
+
+1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
+2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
+3. **Resultados de tribunal distintos por equipo** (2 casos): ¿columna nueva o se carga uno solo con nota?
+4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
+5. **Catálogo de clubes**: hoy hay 32 en `catalog/teams.json`; la carga completa necesita ~150 clubes
+   con los homónimos de `investigacion/11-clubes-categorias.md` §3 (Gimnasia ×4, San Martín ×3,
+   Estudiantes ×4, Brown ×4, Talleres ×2, Central Córdoba ×2, Racing ×2…).
