@@ -117,8 +117,11 @@ Detalle por temporada (formato, Reducido, finales, promociones, ascensos y desce
 `investigacion/07-bnacional-1990-2005.md` y `investigacion/09-bnacional-2005-2026.md`.
 
 - `tournament`: `Nacional B 1990-91` … `Primera B Nacional 1996-97` … `Primera Nacional 2019-20`,
-  `Transición Primera Nacional 2020`, `Primera Nacional 2021` …; con Apertura/Clausura (1995-96, 2005-06,
-  2006-07) como torneos separados dentro de la temporada.
+  `Transición Primera Nacional 2020`, `Primera Nacional 2021` …. Las temporadas con Apertura y Clausura
+  (1995-96 y 2001-02 a 2006-07) separan la fase regular en torneos propios (`Nacional B Apertura 1995`,
+  `Primera B Nacional Clausura 2003`…); los partidos posteriores (finales, Reducido, promociones) van al
+  torneo de la temporada. En las temporadas con zonas (1996-97 a 2000-01, Clausura 2002) la zona va en
+  `stage`: `Zona Interior – Fecha 5`, `Grupo A – Fecha 3`, `Zona Permanencia Metropolitana – Fecha 2`.
 - Nombres homenaje: «Osvaldo Guerra» 2014, «Malvinas Argentinas» 2022, «Campeones del Mundo» 2023,
   «Carlos Timoteo Griguol» 2024. Patrocinio «La Nueva Seguros» (2005-07) y «Efectivo Sí» (2007-11).
 - 2019-20: cancelada en la fecha 21 (334 de 480 partidos), sin ascensos ni descensos.
@@ -135,8 +138,7 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 |---|---|---|---|
 | Primera 1990-91 → 2026 | `rhinoah/futbol-argentino-data` (CC BY-SA 4.0) **si se aprueba la licencia** | RSSSF `argNN` (1990-2010), `cache.wfb.txt` `ar.1` (1990-2024) | Falta Fecha 4 de 2019-20 y finales 2016 en rhinoah → rellenar con wfb. Sin penales antes de 2025 → completar desde RSSSF/Wikipedia |
 | Primera 2026 | Promiedos (ya cargado localmente, no versionado) + Wikipedia | rhinoah | |
-| B Nacional 1990-91 → 2001-02 | RSSSF `arg2-NN` (parser propio) | Wikipedia | 1998-99 y 1999-00 solo con rango de fechas por ronda → fecha aproximada |
-| B Nacional 2002 → 2007 | `cache.wfb.txt` `ar.2.nacional` | RSSSF | wfb agrupa 2003-06 por año calendario; 2005-07 solo trae promociones → RSSSF |
+| B Nacional 1990-91 → 2006-07 | RSSSF `arg2-NN` (parser propio, **cargado**) | Wikipedia, `cache.wfb.txt` `ar.2.nacional` | 1998-99 y 1999-00 solo con rango de fechas por ronda → fecha aproximada |
 | Primera Nacional 2007-08 → 2026 | rhinoah | RSSSF `argYYYY#second`, ESPN `arg.2` (solo validación) | |
 | Copa de la Liga 2019-2024 | rhinoah | RSSSF, Wikipedia | wfb no las tiene |
 | Copa Argentina 2011-12 → 2026 | rhinoah | wfb `ar.cup` (hasta 2024), RSSSF | es.wiki 2018-19 con errores en 32avos |
@@ -172,6 +174,9 @@ Reglas de normalización comunes:
 Base: `rhinoah/futbol-argentino-data` (CC BY-SA 4.0, ver [`matches/LICENCIA.md`](matches/LICENCIA.md)).
 Conversión: `scripts/ar/rhinoah_to_csv.py` (`python3 -I scripts/ar/rhinoah_to_csv.py <clon de rhinoah> data/ar/matches`) (nombres de torneo, temporada, ida/vuelta,
 promociones Primera–B Nacional y finales según §2 y §3).
+B Nacional 1990-91 → 2006-07: páginas `arg2-YY` de RSSSF guardadas como texto, convertidas con
+`scripts/ar/rsssf_bnacional_to_csv.py` (`python3 -I scripts/ar/rsssf_bnacional_to_csv.py <dir con arg2-91.txt … arg2-07.txt> data/ar/matches`;
+el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 
 | Archivo en `matches/` | Partidos | Contenido |
 |---|---|---|
@@ -179,15 +184,22 @@ promociones Primera–B Nacional y finales según §2 y §3).
 | `rhinoah-primera-nacional.csv` | 9 264 | Primera B Nacional 2007-08 → Primera Nacional 2026, con Reducidos y promociones con la 3.ª |
 | `rhinoah-copa-argentina.csv` | 871 | Copa Argentina 2011-12 → 2026 |
 | `rhinoah-copa-de-la-liga.csv` | 921 | Copa Diego Maradona 2020, Copa de la Liga 2021-2024 |
+| `rsssf-primera-nacional-1990-2007.csv` | 8 286 | Nacional B 1990-91 → Primera B Nacional 2006-07: fase regular, zonas, Reducidos, finales por el ascenso, desempates, reclasificatorios y promociones con la 3.ª; promociones con Primera 2000-2005 (24, en `primera-division`) |
 | `wikipedia-especiales.csv` | 58 | Final 1990-91, liguillas y desempates, promociones 2006/2007/2009, River–Belgrano 2011 (vuelta), Superfinal 2013, Transición 2016 (final), Copa de la Superliga 2019 (final), Copa Centenario, Copa Campeonato, Bicentenario, Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
 
-Total en la base: 25 105 partidos, 0 errores. Validación: los 508 partidos jugados de Primera 2026
+Total en la base: 33 391 partidos, 0 errores. La B 1990-2007 se validó por torneo (todos los clubes con
+el mismo número de partidos salvo los huecos de abajo) y con los campeones conocidos de cada temporada. Validación: los 508 partidos jugados de Primera 2026
 coinciden en fecha y marcador con Promiedos.
 
 **Huecos conocidos** (a completar desde RSSSF/Wikipedia o con el Excel de davooxeneize):
-- B Nacional 1990-91 a 2006-07 (rhinoah empieza en 2007-08).
-- Promociones Primera–B Nacional 2000 a 2005 y partidos anteriores al Reducido en la B 1990-2007.
+- B Nacional 1990-2007, 10 partidos sin resultado: 9 suspendidos sin resultado final en RSSSF
+  (Douglas Haig–Aldosivi 1998-11-26, All Boys–Nueva Chicago 1999-03-20, Quilmes–Nueva Chicago 1999-11-06,
+  Villa Mitre–Gimnasia (J) 2000-12-03, Platense–All Boys 2001-03-11, San Martín (M)–Platense 2001-04-29,
+  Tigre–San Martín (M) 2001-12-04, Olimpo–Ferro 2006-10-14, Tiro Federal–Huracán 2007-02-05) y
+  Gimnasia (J)–Tiro Federal del Apertura 2003, que RSSSF no trae.
+- B Nacional 1998-99 y 1999-00: RSSSF da un rango de días por fecha; se usa el primer día (755 partidos,
+  marcados con «fecha aproximada» en `source_ref`).
 - Copa de la Superliga 2019 (solo está la final) y la Fecha 4 de la Superliga 2019-20.
 - 2 partidos de liga: Boca–San Lorenzo (Apertura 1990) y Huracán–San Lorenzo (Apertura 1997).
 - Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
