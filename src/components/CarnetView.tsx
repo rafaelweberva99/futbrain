@@ -7,6 +7,7 @@ import { formatDate, pct, recordLine, scoreLine } from "./format.ts";
 import { MatchRow } from "./MatchRow.tsx";
 import { Mufometro } from "./Mufometro.tsx";
 import { RecordBar } from "./RecordBar.tsx";
+import { localVerdict, site } from "@/lib/site.ts";
 
 const OUTCOME_LABEL = { G: "Ganado", E: "Empate", P: "Perdido" } as const;
 
@@ -77,10 +78,12 @@ export function CarnetView({
 }) {
   const c = carnet;
   const impact = c.impact;
+  const { copy } = site();
+  const verdict = localVerdict(c.verdict);
   return (
     <div className="stack">
       <section className="card carnet-head">
-        <Mufometro value={c.effectiveness} verdict={c.verdict} />
+        <Mufometro value={c.effectiveness} verdict={verdict} />
         <div>
           <div className="row">
             <ClubBadge primary={club.colorPrimary} secondary={club.colorSecondary} />
@@ -92,10 +95,10 @@ export function CarnetView({
             </div>
           </div>
           <p className="verdict" style={{ margin: "12px 0 4px" }}>
-            {c.verdict.label}
+            {verdict.label}
           </p>
           <p className="muted" style={{ margin: 0 }}>
-            {c.verdict.description}
+            {verdict.description}
           </p>
         </div>
       </section>
@@ -103,7 +106,7 @@ export function CarnetView({
       <section className="grid grid-4">
         <div className="card stat">
           <span className="stat-value">{c.total}</span>
-          <span className="stat-label">partidos en la galería</span>
+          <span className="stat-label">{copy.standLabel}</span>
         </div>
         <div className="card stat">
           <span className="stat-value">{pct(c.effectiveness)}</span>
@@ -145,8 +148,8 @@ export function CarnetView({
           </h3>
           <p className="muted">
             {c.infiltrado.played
-              ? `${c.infiltrado.played} ${c.infiltrado.played === 1 ? "partido" : "partidos"} escondido en la galería rival · ${recordLine(c.infiltrado)}`
-              : "¿Fuiste escondido a la galería rival? También cuenta."}
+              ? `${copy.infiltradoDone(c.infiltrado.played)} · ${recordLine(c.infiltrado)}`
+              : copy.infiltradoEmpty}
           </p>
           <RecordBar record={c.infiltrado} />
         </div>
@@ -187,7 +190,7 @@ export function CarnetView({
         <div className="card">
           <h2>Finales</h2>
           {c.finals.length === 0 ? (
-            <p className="muted">Todavía no marcas ninguna final.</p>
+            <p className="muted">{copy.noFinals}</p>
           ) : (
             c.finals.map(({ match, outcome }) => (
               <div key={match.id} className="row" style={{ justifyContent: "space-between", padding: "6px 0" }}>

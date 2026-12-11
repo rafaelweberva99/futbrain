@@ -6,6 +6,7 @@ import { getTeam, listClubs } from "@/lib/repo/teams.ts";
 import { attendanceModes } from "@/lib/repo/users.ts";
 import { AttendanceToggle } from "@/components/AttendanceToggle.tsx";
 import { MatchRow } from "@/components/MatchRow.tsx";
+import { site } from "@/lib/site.ts";
 
 export const metadata = { title: "Marcar partidos · GaleríaStats" };
 
@@ -13,6 +14,8 @@ type Search = Promise<{ temporada?: string; competicion?: string; rival?: string
 
 export default async function MatchesPage({ searchParams }: { searchParams: Search }) {
   const user = await requireUser();
+  const { copy } = site();
+  const toggleTitles = { own: copy.attendOwn, infiltrado: copy.attendInfiltrado };
   const sp = await searchParams;
   const db = getDb();
   const club = getTeam(db, user.clubId)!;
@@ -31,7 +34,7 @@ export default async function MatchesPage({ searchParams }: { searchParams: Sear
   return (
     <div className="stack">
       <div>
-        <h1>Marca los partidos a los que fuiste</h1>
+        <h1>{site().copy.markHeading}</h1>
         <p className="muted">
           {club.name} · {modes.size} partidos marcados ·{" "}
           <Link href="/carnet">ver mi carnet</Link>
@@ -84,7 +87,7 @@ export default async function MatchesPage({ searchParams }: { searchParams: Sear
         ) : (
           matches.map((m) => (
             <MatchRow key={m.id} match={m} highlight={club.id}>
-              <AttendanceToggle matchId={m.id} initial={modes.get(m.id) ?? "ninguno"} />
+              <AttendanceToggle titles={toggleTitles} matchId={m.id} initial={modes.get(m.id) ?? "ninguno"} />
             </MatchRow>
           ))
         )}

@@ -3,6 +3,7 @@ import { requireUser } from "@/lib/auth.ts";
 import { loadCarnet } from "@/lib/carnet.ts";
 import { getDb } from "@/lib/db/client.ts";
 import { CarnetView } from "@/components/CarnetView.tsx";
+import { site } from "@/lib/site.ts";
 
 export const metadata = { title: "Mi carnet · GaleríaStats" };
 
@@ -13,7 +14,7 @@ export default async function MyCarnetPage() {
     <div className="stack">
       {user.isPublic && (
         <p className="muted small">
-          Tu carnet es público en <Link href={`/hincha/${user.username}`}>/hincha/{user.username}</Link>. Puedes
+          Tu carnet es público en <Link href={`/hincha/${user.username}`}>/hincha/{user.username}</Link>. {site().copy.canChange}{" "}
           cambiarlo en tu <Link href="/perfil">perfil</Link>.
         </p>
       )}

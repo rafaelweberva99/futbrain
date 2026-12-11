@@ -4,6 +4,7 @@ import { getDb } from "@/lib/db/client.ts";
 import { fansOfClub, topCabalas, type FanRanking } from "@/lib/repo/rankings.ts";
 import { getTeam } from "@/lib/repo/teams.ts";
 import { pct } from "@/components/format.ts";
+import { site } from "@/lib/site.ts";
 
 type Params = Promise<{ club: string }>;
 
@@ -62,9 +63,9 @@ export default async function ClubRankingPage({ params }: { params: Params }) {
           <FanTable rows={fans.slice(0, 50)} empty="Todavía no hay hinchas con partidos marcados." />
         </section>
         <section className="card">
-          <h2>Mayores cábalas</h2>
+          <h2>{site().copy.bestLabel}</h2>
           <FanTable rows={cabalas.slice(0, 10)} empty="Se necesitan hinchas con al menos 5 partidos." />
-          <h2 className="section">Mayores yetas</h2>
+          <h2 className="section">{site().copy.worstLabel}</h2>
           <FanTable rows={[...cabalas].reverse().slice(0, 10)} empty="Se necesitan hinchas con al menos 5 partidos." />
         </section>
       </div>

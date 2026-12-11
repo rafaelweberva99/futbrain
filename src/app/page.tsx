@@ -5,15 +5,6 @@ import { datasetSummary } from "@/lib/repo/matches.ts";
 import { clubsByFans } from "@/lib/repo/rankings.ts";
 import { site } from "@/lib/site.ts";
 
-const FEATURES = [
-  { title: "Mufómetro", text: "Tu efectividad (puntos ganados / en disputa) en los partidos que viste. Más de 60%: cábala. Menos de 40%: yeta." },
-  { title: "Clásicos", text: "Superclásico, Clásico Universitario, Porteño, de Colonias… cómo le va a tu club en los clásicos que viste." },
-  { title: "Finales", text: "Las finales a las que fuiste, con penales incluidos. ¿Viste dar la vuelta o llorar?" },
-  { title: "Modo Infiltrado", text: "¿Fuiste escondido a la galería rival? También cuenta, y lo separamos aparte." },
-  { title: "Impacto real", text: "Comparamos tu efectividad con la del club en esas mismas temporadas: ¿sumas o restas?" },
-  { title: "Rankings por club", text: "Los hinchas que más fueron a la cancha, club por club, y las mayores cábalas." },
-];
-
 export default async function Home() {
   const db = getDb();
   const [user, summary, clubs] = [await currentUser(), datasetSummary(db), clubsByFans(db).slice(0, 5)];
@@ -21,11 +12,13 @@ export default async function Home() {
   return (
     <>
       <section className="hero">
-        <h1>¿Eres cábala o yeta?</h1>
+        <h1>{cfg.copy.question}</h1>
         <p className="lead">
-          Marca los partidos de tu club a los que fuiste al estadio y descubre tu efectividad como hincha. Con datos
-          reales de {summary.matches.toLocaleString(cfg.locale)} partidos {cfg.footballOf}
-          {summary.firstSeason ? ` desde ${summary.firstSeason}` : ""}.
+          {cfg.copy.lead(
+            summary.matches.toLocaleString(cfg.locale),
+            cfg.footballOf,
+            summary.firstSeason ? ` desde ${summary.firstSeason}` : "",
+          )}
         </p>
         <div className="row">
           <Link className="btn" href={user ? "/partidos" : "/registro"}>
@@ -61,7 +54,7 @@ export default async function Home() {
       <section className="section">
         <h2>Cómo funciona</h2>
         <div className="grid grid-3">
-          {FEATURES.map((f) => (
+          {cfg.copy.features.map((f) => (
             <div key={f.title} className="card">
               <h3>{f.title}</h3>
               <p className="muted" style={{ margin: 0 }}>

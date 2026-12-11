@@ -4,7 +4,13 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { register } from "../actions.ts";
 
-export function RegisterForm({ clubs }: { clubs: { id: string; name: string }[] }) {
+export function RegisterForm({
+  clubs,
+  copy,
+}: {
+  clubs: { id: string; name: string }[];
+  copy: { placeholder: string; haveAccount: string; goLogin: string };
+}) {
   const [state, action, pending] = useActionState(register, {});
   return (
     <form action={action} className="form">
@@ -24,7 +30,7 @@ export function RegisterForm({ clubs }: { clubs: { id: string; name: string }[] 
         <label htmlFor="clubId">Tu club</label>
         <select id="clubId" name="clubId" required defaultValue="">
           <option value="" disabled>
-            Elige tu club…
+            {copy.placeholder}
           </option>
           {clubs.map((c) => (
             <option key={c.id} value={c.id}>
@@ -38,7 +44,7 @@ export function RegisterForm({ clubs }: { clubs: { id: string; name: string }[] 
         {pending ? "Creando…" : "Crear carnet"}
       </button>
       <p className="muted small">
-        ¿Ya tienes cuenta? <Link href="/ingresar">Ingresa</Link>
+        {copy.haveAccount} <Link href="/ingresar">{copy.goLogin}</Link>
       </p>
     </form>
   );

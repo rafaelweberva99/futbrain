@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
+import { site } from "@/lib/site.ts";
 import { endSession, requireUser, startSession } from "@/lib/auth.ts";
 import { getDb } from "@/lib/db/client.ts";
 import { getTeam } from "@/lib/repo/teams.ts";
@@ -27,7 +28,7 @@ const registerSchema = z.object({
     .regex(/^[a-zA-Z0-9_]{3,20}$/, "El usuario debe tener 3 a 20 caracteres: letras, números o _."),
   email: z.string().trim().email("Correo inválido."),
   password: z.string().min(8, "La contraseña debe tener al menos 8 caracteres."),
-  clubId: z.string().min(1, "Elige tu club."),
+  clubId: z.string().min(1, site().copy.chooseClub),
 });
 
 export async function register(_: FormState, form: FormData): Promise<FormState> {

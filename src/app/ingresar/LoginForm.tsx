@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { login } from "../actions.ts";
 
-export function LoginForm() {
+export function LoginForm({ copy }: { copy: { noCarnet: string; goRegister: string } }) {
   const [state, action, pending] = useActionState(login, {});
   return (
     <form action={action} className="form">
@@ -21,7 +21,7 @@ export function LoginForm() {
         {pending ? "Ingresando…" : "Ingresar"}
       </button>
       <p className="muted small">
-        ¿No tienes carnet? <Link href="/registro">Créalo</Link>
+        {copy.noCarnet} <Link href="/registro">{copy.goRegister}</Link>
       </p>
     </form>
   );

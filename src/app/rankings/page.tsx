@@ -3,6 +3,7 @@ import { getDb } from "@/lib/db/client.ts";
 import { clubsByFans } from "@/lib/repo/rankings.ts";
 import { listClubs } from "@/lib/repo/teams.ts";
 import { ClubBadge } from "@/components/ClubBadge.tsx";
+import { site } from "@/lib/site.ts";
 
 export const metadata = { title: "Rankings · GaleríaStats" };
 
@@ -14,7 +15,7 @@ export default function RankingsPage() {
     <div className="stack">
       <div>
         <h1>Rankings de hinchas por club</h1>
-        <p className="muted">Los hinchas que más fueron a la cancha, club por club, y las mayores cábalas y yetas.</p>
+        <p className="muted">{site().copy.rankingsLead}</p>
       </div>
       <div className="grid grid-3">
         {clubs.map((c) => (

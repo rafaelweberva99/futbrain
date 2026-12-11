@@ -41,7 +41,7 @@ export default function DataPage() {
               <a href={cfg.license.url} rel="license noreferrer">
                 {cfg.license.name}
               </a>
-              : puedes copiarlos y adaptarlos citando estas fuentes y compartiendo los cambios con la misma licencia.{" "}
+              : podés copiarlos y adaptarlos citando estas fuentes y compartiendo los cambios con la misma licencia.{" "}
               {summary.matches.toLocaleString(cfg.locale)} partidos; {pct(summary.verifiedPct, 1)} confirmados con una
               segunda fuente independiente.
             </p>

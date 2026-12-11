@@ -6,7 +6,7 @@ import { site } from "@/lib/site.ts";
 import "./globals.css";
 
 export function generateMetadata(): Metadata {
-  return { title: "GaleríaStats · ¿Eres cábala o yeta?", description: site().description };
+  return { title: `GaleríaStats · ${site().copy.question}`, description: site().description };
 }
 
 export const dynamic = "force-dynamic";
