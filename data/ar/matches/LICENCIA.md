@@ -19,7 +19,8 @@
   misma licencia CC BY-SA 4.0.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
 
-**Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"):
+**Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"). Ya está en el sitio: con
+`SITE_COUNTRY=ar` (o `DATA_DIR=data/ar`) el pie de página y `/datos` la muestran, desde `src/lib/site.ts`:
 
 > Datos de partidos: [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data),
 > Wikipedia en español y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo,

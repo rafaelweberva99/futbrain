@@ -2,20 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { logout } from "./actions.ts";
 import { currentUser } from "@/lib/auth.ts";
+import { site } from "@/lib/site.ts";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: "GaleríaStats · ¿Eres cábala o yeta?",
-  description:
-    "Tu carnet de hincha del fútbol chileno. Marca los partidos a los que fuiste al estadio y descubre si eres cábala o yeta.",
-};
+export function generateMetadata(): Metadata {
+  return { title: "GaleríaStats · ¿Eres cábala o yeta?", description: site().description };
+}
 
 export const dynamic = "force-dynamic";
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const user = await currentUser();
+  const cfg = site();
   return (
-    <html lang="es-CL">
+    <html lang={cfg.locale}>
       <body>
         <header className="site-header">
           <div className="container">
@@ -51,8 +51,30 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <main className="container">{children}</main>
         <footer className="site-footer">
           <div className="container">
-            Resultados históricos: <Link href="/datos">worldfootball.net vía yorobot/cache.wfb.txt</Link>, con
-            chequeos de calidad propios. GaleríaStats no está afiliado a la ANFP ni a ningún club.
+            {cfg.license ? (
+              <>
+                Datos de partidos:{" "}
+                {cfg.sources.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 && (i === cfg.sources.length - 1 ? " y " : ", ")}
+                    <a href={s.url} rel="noreferrer">
+                      {s.name}
+                    </a>
+                  </span>
+                ))}
+                , bajo licencia{" "}
+                <a href={cfg.license.url} rel="license noreferrer">
+                  {cfg.license.name}
+                </a>
+                . Autores y detalle en <Link href="/datos">Fuentes</Link>. GaleríaStats no está afiliado a la{" "}
+                {cfg.federation} ni a ningún club.
+              </>
+            ) : (
+              <>
+                Resultados históricos: <Link href="/datos">worldfootball.net vía yorobot/cache.wfb.txt</Link>, con
+                chequeos de calidad propios. GaleríaStats no está afiliado a la {cfg.federation} ni a ningún club.
+              </>
+            )}
           </div>
         </footer>
       </body>

@@ -2,6 +2,7 @@ import { getDb } from "@/lib/db/client.ts";
 import { runQualityChecks } from "@/lib/ingest/quality.ts";
 import { datasetSummary } from "@/lib/repo/matches.ts";
 import { pct } from "@/components/format.ts";
+import { site } from "@/lib/site.ts";
 
 export const metadata = { title: "Fuentes y calidad de datos · GaleríaStats" };
 
@@ -17,23 +18,51 @@ export default function DataPage() {
     )
     .all() as Row[];
   const issues = runQualityChecks(db);
+  const cfg = site();
   return (
     <div className="stack">
       <h1>Fuentes y calidad de datos</h1>
       <section className="card">
-        <h2>Fuente</h2>
-        <p>
-          Resultados históricos de{" "}
-          <a href="https://www.worldfootball.net" rel="noreferrer">
-            worldfootball.net
-          </a>
-          , obtenidos desde el espejo en formato Football.TXT{" "}
-          <a href="https://github.com/yorobot/cache.wfb.txt" rel="noreferrer">
-            yorobot/cache.wfb.txt
-          </a>
-          . {summary.matches.toLocaleString("es-CL")} partidos; {pct(summary.verifiedPct, 1)} confirmados con una
-          segunda fuente independiente.
-        </p>
+        {cfg.license ? (
+          <>
+            <h2>Fuentes</h2>
+            <ul>
+              {cfg.sources.map((src) => (
+                <li key={src.url}>
+                  <a href={src.url} rel="noreferrer">
+                    {src.name}
+                  </a>
+                  : {src.detail}
+                </li>
+              ))}
+            </ul>
+            <p>
+              Los datos de partidos se publican bajo licencia{" "}
+              <a href={cfg.license.url} rel="license noreferrer">
+                {cfg.license.name}
+              </a>
+              : puedes copiarlos y adaptarlos citando estas fuentes y compartiendo los cambios con la misma licencia.{" "}
+              {summary.matches.toLocaleString(cfg.locale)} partidos; {pct(summary.verifiedPct, 1)} confirmados con una
+              segunda fuente independiente.
+            </p>
+          </>
+        ) : (
+          <>
+            <h2>Fuente</h2>
+            <p>
+              Resultados históricos de{" "}
+              <a href="https://www.worldfootball.net" rel="noreferrer">
+                worldfootball.net
+              </a>
+              , obtenidos desde el espejo en formato Football.TXT{" "}
+              <a href="https://github.com/yorobot/cache.wfb.txt" rel="noreferrer">
+                yorobot/cache.wfb.txt
+              </a>
+              . {summary.matches.toLocaleString(cfg.locale)} partidos; {pct(summary.verifiedPct, 1)} confirmados con una
+              segunda fuente independiente.
+            </p>
+          </>
+        )}
         <div className="table-wrap">
           <table>
             <thead>

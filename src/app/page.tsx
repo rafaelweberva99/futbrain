@@ -3,6 +3,7 @@ import { currentUser } from "@/lib/auth.ts";
 import { getDb } from "@/lib/db/client.ts";
 import { datasetSummary } from "@/lib/repo/matches.ts";
 import { clubsByFans } from "@/lib/repo/rankings.ts";
+import { site } from "@/lib/site.ts";
 
 const FEATURES = [
   { title: "Mufómetro", text: "Tu efectividad (puntos ganados / en disputa) en los partidos que viste. Más de 60%: cábala. Menos de 40%: yeta." },
@@ -16,13 +17,14 @@ const FEATURES = [
 export default async function Home() {
   const db = getDb();
   const [user, summary, clubs] = [await currentUser(), datasetSummary(db), clubsByFans(db).slice(0, 5)];
+  const cfg = site();
   return (
     <>
       <section className="hero">
         <h1>¿Eres cábala o yeta?</h1>
         <p className="lead">
           Marca los partidos de tu club a los que fuiste al estadio y descubre tu efectividad como hincha. Con datos
-          reales de {summary.matches.toLocaleString("es-CL")} partidos del fútbol chileno
+          reales de {summary.matches.toLocaleString(cfg.locale)} partidos {cfg.footballOf}
           {summary.firstSeason ? ` desde ${summary.firstSeason}` : ""}.
         </p>
         <div className="row">
@@ -37,12 +39,12 @@ export default async function Home() {
 
       <section className="grid grid-4 section">
         <div className="card stat">
-          <span className="stat-value">{summary.matches.toLocaleString("es-CL")}</span>
+          <span className="stat-value">{summary.matches.toLocaleString(cfg.locale)}</span>
           <span className="stat-label">partidos históricos</span>
         </div>
         <div className="card stat">
           <span className="stat-value">{summary.teams}</span>
-          <span className="stat-label">clubes chilenos</span>
+          <span className="stat-label">{cfg.clubsLabel}</span>
         </div>
         <div className="card stat">
           <span className="stat-value">{summary.competitions}</span>
