@@ -10,6 +10,9 @@
   por Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés y Gurgen Mahari. RSSSF permite copiarlas
   «provided that proper acknowledgement is given to the author»: los autores se citan aquí y en la
   atribución del sitio. Al combinarse con los datos CC BY-SA, se publican bajo la misma licencia.
+- `rsssf-supercopa-libertadores.csv` y `rsssf-copas-master-oro.csv`: páginas `sacups/` de RSSSF, preparadas por
+  Julio Bovi Diogo, Pablo Ciullini, Juan Pablo Andrés, Miguel Alvim Gonzalez, José Luis Pierrend, Erik Garin y
+  Osvaldo José Gorgazzi (URL en `source_ref`). Mismas condiciones que las demás páginas de RSSSF.
 - `wikipedia-copa-*.csv`: convertidos desde el wikitexto de cada edición en Wikipedia en español
   (autores en el historial de cada artículo, URL en `source_ref`), con dos finales completadas desde RSSSF.
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
@@ -19,7 +22,8 @@
 **Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"):
 
 > Datos de partidos: [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data),
-> Wikipedia en español y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari,
+> Wikipedia en español y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo,
+> Miguel Alvim Gonzalez, José Luis Pierrend,
 > Osvaldo Gorgazzi y colaboradores), bajo licencia CC BY-SA 4.0.
 
 Cualquier versión modificada de estos datos que se publique va con la misma licencia.

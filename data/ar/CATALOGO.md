@@ -146,7 +146,7 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 | Libertadores 1990-2026 | es.wiki por edición (**cargado**) | RSSSF `copaYY` (1990-2007), ESPN (2008-2026, solo validación) | `investigacion/10`, `14` |
 | Sudamericana 2002-2026 | es.wiki por edición (**cargado**) | RSSSF `sudamcupYY` (2002-2004), ESPN (2005-2026, solo validación) | |
 | Copa Conmebol 1992-1999, Mercosur 1998-2001 | es.wiki por edición (**cargado**) | RSSSF `sacups/` | |
-| Supercopa 1990-1997, Máster, Copa de Oro | RSSSF (`sacups/`, páginas «full details») | en.wiki | es.wiki no tiene páginas por edición → `investigacion/13` |
+| Supercopa 1990-1997, Máster, Copa de Oro | RSSSF (`sacups/`, resumen + «full details») (**cargado**) | en.wiki | es.wiki no tiene páginas por edición → `investigacion/13` |
 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga | `investigacion/08-intercontinentales.csv` (62 partidos, ya en formato casi canónico) | | |
 
 Reglas de normalización comunes:
@@ -177,6 +177,9 @@ Copas Conmebol (Libertadores, Sudamericana, Conmebol, Mercosur): wikitexto de ca
 (`Copa_Libertadores_AAAA`, etc., con `action=raw`) convertido con `scripts/ar/eswiki_copa_to_csv.py`
 (`python3 -I scripts/ar/eswiki_copa_to_csv.py <competición> <dir con PREF_AAAA.wiki> <salida.csv> <PREF_>`, prefijos
 `CL_`, `CS_`, `CC_`, `CM_`). Solo se guardan los partidos con un club argentino.
+Supercopa 1990-1997: páginas `supcopaYY` y `supcopaYYfull`/`supcopaYYdet` de RSSSF guardadas como texto, convertidas con
+`scripts/ar/rsssf_supercopa_to_csv.py` (`python3 -I scripts/ar/rsssf_supercopa_to_csv.py <dir con supcopaYY.txt y supcopaYYfull.txt> <salida.csv>`;
+las de detalle de 1996-97 se guardan con el nombre `supcopaYYfull.txt`). Las Máster y la Copa de Oro (10 partidos) se cargaron a mano.
 B Nacional 1990-91 → 2006-07: páginas `arg2-YY` de RSSSF guardadas como texto, convertidas con
 `scripts/ar/rsssf_bnacional_to_csv.py` (`python3 -I scripts/ar/rsssf_bnacional_to_csv.py <dir con arg2-91.txt … arg2-07.txt> data/ar/matches`;
 el lector de las páginas está en `scripts/ar/rsssf_b.py`).
@@ -193,12 +196,14 @@ el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 | `wikipedia-copa-sudamericana.csv` | 754 | Sudamericana 2002-2026, ídem |
 | `wikipedia-copa-conmebol.csv` | 80 | Copa Conmebol 1992-1999 |
 | `wikipedia-copa-mercosur.csv` | 166 | Copa Mercosur 1998-2001 (la final 2001 se jugó en enero de 2002) |
+| `rsssf-supercopa-libertadores.csv` | 168 | Supercopa 1990-1997 (los triangulares de 1995 y 1996 van como «(triangular)»; Vasco–River 1997, suspendido con 0-2, con nota) |
+| `rsssf-copas-master-oro.csv` | 10 | Máster de Supercopa 1992, Copa de Oro 1993 y 1996, Máster de Conmebol 1996 |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
 
-Total en la base: 35 821 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
+Total en la base: 35 999 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
 Sudamericana 2005-2026, partido a partido contra ESPN (mismo número de partidos por año; las únicas diferencias
 son errores de ESPN y resultados administrativos, anotados en `source_ref`), y los años anteriores, Conmebol y Mercosur
-contra RSSSF (llave por llave, penales incluidos). La B 1990-2007 se validó por torneo (todos los clubes con
+contra RSSSF (llave por llave, penales incluidos). La Supercopa se revisó por orden de rondas y fechas de ida y vuelta. La B 1990-2007 se validó por torneo (todos los clubes con
 el mismo número de partidos salvo los huecos de abajo) y con los campeones conocidos de cada temporada. Validación: los 508 partidos jugados de Primera 2026
 coinciden en fecha y marcador con Promiedos.
 
@@ -214,7 +219,6 @@ coinciden en fecha y marcador con Promiedos.
 - 2 partidos de liga: Boca–San Lorenzo (Apertura 1990) y Huracán–San Lorenzo (Apertura 1997).
 - Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
 - Penales de Primera anteriores a 2025 en series que no son finales.
-- Supercopa 1990-1997, Copas Máster y Copa de Oro (falta convertirlas desde RSSSF).
 - River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la
   Recopa 1998: la base guarda cada partido una sola vez, como Recopa, así que en la tabla de ese grupo
   faltan esos dos partidos.
