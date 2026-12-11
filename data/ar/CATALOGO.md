@@ -160,7 +160,7 @@ Reglas de normalización comunes:
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
-3. **Resultados de tribunal distintos por equipo** (2 casos: Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos): ¿columna nueva o se carga uno solo con nota?
+3. **Resultados de tribunal distintos por equipo** — *decidido (12-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos). El esquema no cambia.
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
    B Nacional entre 1990-91 y 2026, con los homónimos separados por sufijo (§3 de
@@ -217,7 +217,7 @@ coinciden en fecha y marcador con Promiedos.
   Gimnasia (J)–Tiro Federal del Apertura 2003, que RSSSF no trae.
 - B Nacional 1998-99 y 1999-00: RSSSF da un rango de días por fecha; se usa el primer día (755 partidos,
   marcados con «fecha aproximada» en `source_ref`).
-- 2 partidos de liga que el tribunal dio por perdidos a ambos equipos (decisión pendiente 3), sin cargar:
+- 2 partidos de liga que el tribunal dio por perdidos a ambos equipos; por decisión (§6, punto 3) no se cargan:
   Boca–San Lorenzo (Apertura 1990, suspendido a los 45' con 0-1) y San Lorenzo–Huracán (Apertura 1997,
   suspendido a los 22' con 0-0). Fuente: RSSSF `arg91` y `arg98`.
 - Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
