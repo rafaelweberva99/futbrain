@@ -160,7 +160,7 @@ Reglas de normalización comunes:
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
-3. **Resultados de tribunal distintos por equipo** (2 casos): ¿columna nueva o se carga uno solo con nota?
+3. **Resultados de tribunal distintos por equipo** (2 casos: Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos): ¿columna nueva o se carga uno solo con nota?
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
    B Nacional entre 1990-91 y 2026, con los homónimos separados por sufijo (§3 de
@@ -191,16 +191,18 @@ el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 | `rhinoah-copa-argentina.csv` | 871 | Copa Argentina 2011-12 → 2026 |
 | `rhinoah-copa-de-la-liga.csv` | 921 | Copa Diego Maradona 2020, Copa de la Liga 2021-2024 |
 | `rsssf-primera-nacional-1990-2007.csv` | 8 286 | Nacional B 1990-91 → Primera B Nacional 2006-07: fase regular, zonas, Reducidos, finales por el ascenso, desempates, reclasificatorios y promociones con la 3.ª; promociones con Primera 2000-2005 (24, en `primera-division`) |
-| `wikipedia-especiales.csv` | 58 | Final 1990-91, liguillas y desempates, promociones 2006/2007/2009, River–Belgrano 2011 (vuelta), Superfinal 2013, Transición 2016 (final), Copa de la Superliga 2019 (final), Copa Centenario, Copa Campeonato, Bicentenario, Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional |
+| `wikipedia-especiales.csv` | 57 | Final 1990-91, liguillas y desempates, promociones 2006/2007/2009, River–Belgrano 2011 (vuelta), Superfinal 2013, Transición 2016 (final), Copa Centenario, Copa Campeonato, Bicentenario, Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional |
 | `wikipedia-copa-libertadores.csv` | 1 430 | Libertadores 1990-2026, partidos de clubes argentinos (fases previas, grupos y eliminatorias, con penales) |
 | `wikipedia-copa-sudamericana.csv` | 754 | Sudamericana 2002-2026, ídem |
 | `wikipedia-copa-conmebol.csv` | 80 | Copa Conmebol 1992-1999 |
 | `wikipedia-copa-mercosur.csv` | 166 | Copa Mercosur 1998-2001 (la final 2001 se jugó en enero de 2002) |
 | `rsssf-supercopa-libertadores.csv` | 168 | Supercopa 1990-1997 (los triangulares de 1995 y 1996 van como «(triangular)»; Vasco–River 1997, suspendido con 0-2, con nota) |
 | `rsssf-copas-master-oro.csv` | 10 | Máster de Supercopa 1992, Copa de Oro 1993 y 1996, Máster de Conmebol 1996 |
+| `rsssf-primera-division-huecos.csv` | 12 | Fecha 4 de la Superliga 2019-20, que no está en rhinoah ni en es.wiki (RSSSF `arg2020`) |
+| `wikipedia-copa-de-la-superliga-2019.csv` | 49 | Copa de la Superliga 2019 completa (convertida con `eswiki_copa_to_csv.py copa-de-la-liga`, prefijo `CSL_`) |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
 
-Total en la base: 35 999 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
+Total en la base: 36 059 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
 Sudamericana 2005-2026, partido a partido contra ESPN (mismo número de partidos por año; las únicas diferencias
 son errores de ESPN y resultados administrativos, anotados en `source_ref`), y los años anteriores, Conmebol y Mercosur
 contra RSSSF (llave por llave, penales incluidos). La Supercopa se revisó por orden de rondas y fechas de ida y vuelta. La B 1990-2007 se validó por torneo (todos los clubes con
@@ -215,8 +217,9 @@ coinciden en fecha y marcador con Promiedos.
   Gimnasia (J)–Tiro Federal del Apertura 2003, que RSSSF no trae.
 - B Nacional 1998-99 y 1999-00: RSSSF da un rango de días por fecha; se usa el primer día (755 partidos,
   marcados con «fecha aproximada» en `source_ref`).
-- Copa de la Superliga 2019 (solo está la final) y la Fecha 4 de la Superliga 2019-20.
-- 2 partidos de liga: Boca–San Lorenzo (Apertura 1990) y Huracán–San Lorenzo (Apertura 1997).
+- 2 partidos de liga que el tribunal dio por perdidos a ambos equipos (decisión pendiente 3), sin cargar:
+  Boca–San Lorenzo (Apertura 1990, suspendido a los 45' con 0-1) y San Lorenzo–Huracán (Apertura 1997,
+  suspendido a los 22' con 0-0). Fuente: RSSSF `arg91` y `arg98`.
 - Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
 - Penales de Primera anteriores a 2025 en series que no son finales.
 - River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la

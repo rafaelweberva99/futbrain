@@ -27,6 +27,7 @@ TITLES = {
     'copa-sudamericana': ('Copa Sudamericana', 'Copa_Sudamericana_{y}'),
     'copa-conmebol': ('Copa Conmebol', 'Copa_Conmebol_{y}'),
     'copa-mercosur': ('Copa Mercosur', 'Copa_Mercosur_{y}'),
+    'copa-de-la-liga': ('Copa de la Superliga', 'Copa_de_la_Superliga_{y}'),
 }
 MONTHS = {m: i + 1 for i, m in enumerate(
     'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
@@ -43,6 +44,8 @@ NOTES = {
     ('2018-07-26', 'san-lorenzo'): 'resultado administrativo: en cancha 0-0 (mala inclusión de Deportes Temuco)',
     ('2025-08-13', 'universidad-de-chile'): 'la vuelta (20-08-2025) se suspendió por incidentes con 1-1 y no se reanudó; Independiente descalificado',
 }
+# copas nacionales: todos los clubes son argentinos y la temporada es la de la liga que cierra
+DOMESTIC = {'copa-de-la-liga': -1}
 # un solo nombre por club extranjero en todos los CSV del país (los artículos enlazados varían)
 CANON = {'Atlético Paranaense': 'Athletico Paranaense', 'Binacional': 'Deportivo Binacional',
          'Santa Fe': 'Independiente Santa Fe', 'LDU Quito': 'Liga de Quito'}
@@ -275,6 +278,8 @@ def main():
             return ctry[target].most_common(1)[0][0]
         if target in EXTRA_COUNTRY:
             return EXTRA_COUNTRY[target]
+        if comp in DOMESTIC:
+            return 'ARG'
         missing.add(target)
         return '???'
 
@@ -400,7 +405,7 @@ def main():
         note = NOTES.get((d, slug(hn)))
         if note:
             ref = f'{ref} ({note})'
-        out.append([d, y, comp, f'{label} {y}', st, hn, an, res[0], res[1],
+        out.append([d, y + DOMESTIC.get(comp, 0), comp, f'{label} {y}', st, hn, an, res[0], res[1],
                     pen[0] if pen else '', pen[1] if pen else '',
                     '' if hc == 'ARG' else hc, '' if ac == 'ARG' else ac, is_final, ref])
     for d, y, st, hn, hc, an, ac, res, pen in EXTRA.get(comp, []):
