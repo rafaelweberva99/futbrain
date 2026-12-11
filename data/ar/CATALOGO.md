@@ -160,7 +160,7 @@ Reglas de normalización comunes:
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
-3. **Resultados de tribunal distintos por equipo** — *decidido (12-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos). El esquema no cambia.
+3. **Resultados de tribunal distintos por equipo** — *decidido (11-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos). El esquema no cambia.
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
    B Nacional entre 1990-91 y 2026, con los homónimos separados por sufijo (§3 de
