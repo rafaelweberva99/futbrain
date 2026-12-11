@@ -1,0 +1,10 @@
+[
+  { "id": "primera-division", "name": "Primera División (Liga Profesional)", "kind": "liga", "tier": 1 },
+  { "id": "primera-nacional", "name": "Primera Nacional", "kind": "liga", "tier": 2 },
+  { "id": "copa-de-la-liga", "name": "Copa de la Liga Profesional", "kind": "copa", "tier": 3 },
+  { "id": "copa-argentina", "name": "Copa Argentina", "kind": "copa", "tier": 4 },
+  { "id": "trofeo-de-campeones", "name": "Trofeo de Campeones", "kind": "supercopa", "tier": 5 },
+  { "id": "supercopa-argentina", "name": "Supercopa Argentina", "kind": "supercopa", "tier": 6 },
+  { "id": "copa-libertadores", "name": "Copa Libertadores", "kind": "internacional", "tier": 7 },
+  { "id": "copa-sudamericana", "name": "Copa Sudamericana", "kind": "internacional", "tier": 8 }
+]

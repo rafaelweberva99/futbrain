@@ -1,0 +1,316 @@
+[
+  {
+    "id": "boca-juniors",
+    "name": "Boca Juniors",
+    "short": "Boca",
+    "city": "Buenos Aires",
+    "colors": [
+      "#003b7b",
+      "#f6c400"
+    ],
+    "aliases": [
+      "Boca",
+      "CA Boca Juniors",
+      "Club Atlético Boca Juniors"
+    ]
+  },
+  {
+    "id": "river-plate",
+    "name": "River Plate",
+    "short": "River",
+    "city": "Buenos Aires",
+    "colors": [
+      "#ffffff",
+      "#e30613"
+    ],
+    "aliases": [
+      "River",
+      "CA River Plate",
+      "Club Atlético River Plate"
+    ]
+  },
+  {
+    "id": "racing-club",
+    "name": "Racing Club",
+    "short": "Racing",
+    "city": "Avellaneda",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Racing",
+      "Racing Club de Avellaneda"
+    ]
+  },
+  {
+    "id": "independiente",
+    "name": "Independiente",
+    "short": "Independiente",
+    "city": "Avellaneda",
+    "colors": [
+      "#d71920",
+      "#ffffff"
+    ],
+    "aliases": [
+      "CA Independiente",
+      "Club Atlético Independiente"
+    ]
+  },
+  {
+    "id": "san-lorenzo",
+    "name": "San Lorenzo",
+    "short": "San Lorenzo",
+    "city": "Buenos Aires",
+    "colors": [
+      "#00337f",
+      "#d6001c"
+    ],
+    "aliases": [
+      "San Lorenzo de Almagro",
+      "CA San Lorenzo de Almagro"
+    ]
+  },
+  {
+    "id": "huracan",
+    "name": "Huracán",
+    "short": "Huracán",
+    "city": "Buenos Aires",
+    "colors": [
+      "#ffffff",
+      "#e30613"
+    ],
+    "aliases": [
+      "CA Huracán",
+      "Club Atlético Huracán"
+    ]
+  },
+  {
+    "id": "velez-sarsfield",
+    "name": "Vélez Sarsfield",
+    "short": "Vélez",
+    "city": "Buenos Aires",
+    "colors": [
+      "#ffffff",
+      "#00448e"
+    ],
+    "aliases": [
+      "Vélez",
+      "Velez",
+      "CA Vélez Sarsfield"
+    ]
+  },
+  {
+    "id": "estudiantes-de-la-plata",
+    "name": "Estudiantes de La Plata",
+    "short": "Estudiantes",
+    "city": "La Plata",
+    "colors": [
+      "#e30613",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Estudiantes",
+      "Estudiantes (LP)",
+      "Estudiantes LP"
+    ]
+  },
+  {
+    "id": "gimnasia-la-plata",
+    "name": "Gimnasia y Esgrima La Plata",
+    "short": "Gimnasia",
+    "city": "La Plata",
+    "colors": [
+      "#ffffff",
+      "#002f6c"
+    ],
+    "aliases": [
+      "Gimnasia (LP)",
+      "Gimnasia LP",
+      "Gimnasia La Plata",
+      "Gimnasia y Esgrima de La Plata"
+    ]
+  },
+  {
+    "id": "newells-old-boys",
+    "name": "Newell's Old Boys",
+    "short": "Newell's",
+    "city": "Rosario",
+    "colors": [
+      "#e30613",
+      "#000000"
+    ],
+    "aliases": [
+      "Newell's",
+      "Newells",
+      "Newells Old Boys"
+    ]
+  },
+  {
+    "id": "rosario-central",
+    "name": "Rosario Central",
+    "short": "Central",
+    "city": "Rosario",
+    "colors": [
+      "#00338d",
+      "#ffd100"
+    ],
+    "aliases": [
+      "Central",
+      "CA Rosario Central"
+    ]
+  },
+  {
+    "id": "talleres",
+    "name": "Talleres",
+    "short": "Talleres",
+    "city": "Córdoba",
+    "colors": [
+      "#002d72",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Talleres de Córdoba",
+      "Talleres (C)",
+      "CA Talleres"
+    ]
+  },
+  {
+    "id": "belgrano",
+    "name": "Belgrano",
+    "short": "Belgrano",
+    "city": "Córdoba",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Belgrano de Córdoba",
+      "CA Belgrano"
+    ]
+  },
+  {
+    "id": "lanus",
+    "name": "Lanús",
+    "short": "Lanús",
+    "city": "Lanús",
+    "colors": [
+      "#7a1f33",
+      "#ffffff"
+    ],
+    "aliases": [
+      "CA Lanús",
+      "Club Atlético Lanús"
+    ]
+  },
+  {
+    "id": "banfield",
+    "name": "Banfield",
+    "short": "Banfield",
+    "city": "Banfield",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
+    "aliases": [
+      "CA Banfield"
+    ]
+  },
+  {
+    "id": "argentinos-juniors",
+    "name": "Argentinos Juniors",
+    "short": "Argentinos",
+    "city": "Buenos Aires",
+    "colors": [
+      "#e30613",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Argentinos",
+      "AA Argentinos Juniors"
+    ]
+  },
+  {
+    "id": "colon",
+    "name": "Colón",
+    "short": "Colón",
+    "city": "Santa Fe",
+    "colors": [
+      "#e30613",
+      "#000000"
+    ],
+    "aliases": [
+      "Colón de Santa Fe",
+      "CA Colón"
+    ]
+  },
+  {
+    "id": "union-santa-fe",
+    "name": "Unión",
+    "short": "Unión",
+    "city": "Santa Fe",
+    "colors": [
+      "#e30613",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Unión de Santa Fe",
+      "Union Santa Fe",
+      "CA Unión"
+    ]
+  },
+  {
+    "id": "tigre",
+    "name": "Tigre",
+    "short": "Tigre",
+    "city": "Victoria",
+    "colors": [
+      "#003a70",
+      "#e30613"
+    ],
+    "aliases": [
+      "CA Tigre"
+    ]
+  },
+  {
+    "id": "platense",
+    "name": "Platense",
+    "short": "Platense",
+    "city": "Vicente López",
+    "colors": [
+      "#5c3a21",
+      "#ffffff"
+    ],
+    "aliases": [
+      "CA Platense"
+    ]
+  },
+  {
+    "id": "godoy-cruz",
+    "name": "Godoy Cruz",
+    "short": "Godoy Cruz",
+    "city": "Mendoza",
+    "colors": [
+      "#003a70",
+      "#ffffff"
+    ],
+    "aliases": [
+      "Godoy Cruz Antonio Tomba",
+      "CD Godoy Cruz"
+    ]
+  },
+  {
+    "id": "defensa-y-justicia",
+    "name": "Defensa y Justicia",
+    "short": "Defensa",
+    "city": "Florencio Varela",
+    "colors": [
+      "#ffd100",
+      "#00843d"
+    ],
+    "aliases": [
+      "Defensa",
+      "CSyD Defensa y Justicia"
+    ]
+  }
+]

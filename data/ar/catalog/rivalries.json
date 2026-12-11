@@ -1,0 +1,44 @@
+[
+  {
+    "id": "superclasico",
+    "name": "Superclásico",
+    "teamA": "boca-juniors",
+    "teamB": "river-plate"
+  },
+  {
+    "id": "clasico-de-avellaneda",
+    "name": "Clásico de Avellaneda",
+    "teamA": "racing-club",
+    "teamB": "independiente"
+  },
+  {
+    "id": "clasico-rosarino",
+    "name": "Clásico Rosarino",
+    "teamA": "rosario-central",
+    "teamB": "newells-old-boys"
+  },
+  {
+    "id": "clasico-platense",
+    "name": "Clásico Platense",
+    "teamA": "estudiantes-de-la-plata",
+    "teamB": "gimnasia-la-plata"
+  },
+  {
+    "id": "san-lorenzo-huracan",
+    "name": "Clásico de barrios (San Lorenzo–Huracán)",
+    "teamA": "san-lorenzo",
+    "teamB": "huracan"
+  },
+  {
+    "id": "clasico-santafesino",
+    "name": "Clásico Santafesino",
+    "teamA": "colon",
+    "teamB": "union-santa-fe"
+  },
+  {
+    "id": "clasico-cordobes",
+    "name": "Clásico Cordobés",
+    "teamA": "talleres",
+    "teamB": "belgrano"
+  }
+]

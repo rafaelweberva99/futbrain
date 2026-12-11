@@ -15,7 +15,8 @@
     "test": "vitest run",
     "data:fetch": "node --experimental-strip-types --no-warnings scripts/fetch.ts",
     "data:ingest": "node --experimental-strip-types --no-warnings scripts/ingest.ts",
-    "data:verify": "node --experimental-strip-types --no-warnings scripts/verify.ts"
+    "data:verify": "node --experimental-strip-types --no-warnings scripts/verify.ts",
+    "data:ingest:ar": "DATA_DIR=data/ar DATABASE_PATH=data/ar/galeriastats-ar.db node --experimental-strip-types --no-warnings scripts/ingest-csv.ts"
   },
   "dependencies": {
     "next": "^15.5.28",

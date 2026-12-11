@@ -8,3 +8,5 @@ next-env.d.ts
 /data/raw/
 .env*
 !.env.example
+/data/ar/*.db
+/data/ar/*.db-*

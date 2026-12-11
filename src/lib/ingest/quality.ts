@@ -90,8 +90,8 @@ export interface Correction {
   correctValue: string;
 }
 
-/** Lee data/corrections.csv (date,home,away,field,source_value,correct_value,evidence_url). */
-export function loadCorrections(file = path.resolve(process.cwd(), "data/corrections.csv")): Correction[] {
+/** Lee <DATA_DIR>/corrections.csv (por defecto data/corrections.csv) (date,home,away,field,source_value,correct_value,evidence_url). */
+export function loadCorrections(file = path.resolve(process.cwd(), process.env.DATA_DIR ?? "data", "corrections.csv")): Correction[] {
   if (!existsSync(file)) return [];
   return parseCsv(readFileSync(file, "utf8")).map((r) => ({
     date: r.date,

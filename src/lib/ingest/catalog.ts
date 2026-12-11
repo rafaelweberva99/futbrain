@@ -9,13 +9,14 @@ export interface CatalogTeam extends TeamCatalogEntry {
   colors?: [string, string];
 }
 
-const dataDir = () => path.resolve(process.cwd(), "data");
+/** Carpeta de datos del país. Por defecto `data` (Chile); `DATA_DIR=data/ar` apunta a la versión argentina. */
+export const dataDir = () => path.resolve(process.cwd(), process.env.DATA_DIR ?? "data");
 
 export function readJson<T>(rel: string): T {
   return JSON.parse(readFileSync(path.join(dataDir(), rel), "utf8")) as T;
 }
 
-/** Carga competiciones, clubes y clásicos del catálogo versionado en data/catalog. */
+/** Carga competiciones, clubes y clásicos del catálogo versionado en <dataDir>/catalog. */
 export function loadCatalog(db: Db): TeamResolver {
   const competitions = readJson<{ id: string; name: string; kind: string; tier: number }[]>("catalog/competitions.json");
   const teams = readJson<CatalogTeam[]>("catalog/teams.json");
