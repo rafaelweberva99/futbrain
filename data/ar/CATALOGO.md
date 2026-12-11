@@ -160,7 +160,7 @@ Reglas de normalización comunes:
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
-3. **Resultados de tribunal distintos por equipo** — *decidido (11-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990, y San Lorenzo–Huracán, Apertura 1997; en ambos perdieron los dos equipos). El esquema no cambia.
+3. **Resultados de tribunal distintos por equipo** — *decidido (11-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990; San Lorenzo–Huracán, Apertura 1997; Almagro–Boca, Clausura 2005; en los tres perdieron los dos equipos). El esquema no cambia.
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
    B Nacional entre 1990-91 y 2026, con los homónimos separados por sufijo (§3 de
@@ -216,11 +216,20 @@ coinciden en fecha y marcador con Promiedos.
   Villa Mitre–Gimnasia (J) 2000-12-03, Platense–All Boys 2001-03-11, San Martín (M)–Platense 2001-04-29,
   Tigre–San Martín (M) 2001-12-04, Olimpo–Ferro 2006-10-14, Tiro Federal–Huracán 2007-02-05) y
   Gimnasia (J)–Tiro Federal del Apertura 2003, que RSSSF no trae.
-- B Nacional 1998-99 y 1999-00: RSSSF da un rango de días por fecha; se usa el primer día (755 partidos,
+- B Nacional 1998-99 y 1999-00: RSSSF da un rango de días por fecha; se usa el primer día (834 partidos,
   marcados con «fecha aproximada» en `source_ref`).
-- 2 partidos de liga que el tribunal dio por perdidos a ambos equipos; por decisión (§6, punto 3) no se cargan:
+- 3 partidos de liga que el tribunal dio por perdidos a ambos equipos; por decisión (§6, punto 3) no se cargan:
   Boca–San Lorenzo (Apertura 1990, suspendido a los 45' con 0-1) y San Lorenzo–Huracán (Apertura 1997,
-  suspendido a los 22' con 0-0). Fuente: RSSSF `arg91` y `arg98`.
+  suspendido a los 22' con 0-0) y Almagro–Boca (Clausura 2005, 3-07-2005, suspendido con 3-2 por invasión de
+  cancha; 2-3 para Boca y 0-2 para Almagro). Fuente: RSSSF `arg91`, `arg98` y `arg05`.
+- Partidos que las fuentes ponen el mismo día que otro del mismo club, sin poder confirmarlo: San Lorenzo
+  3-04-1992 (Clausura ante Rosario Central y Libertadores en Coquimbo) y Racing y Vélez 2-03-1997 (Clausura
+  entre ellos y Libertadores en Ecuador); RSSSF los trae igual. Independiente 11-05-2021 sí jugó dos partidos
+  (Copa de la Liga y Sudamericana).
+- B Nacional 1998-99, vueltas de las semifinales por el ascenso (Chacarita–Atlético Tucumán e Instituto–Arsenal):
+  RSSSF no da la fecha y quedan con la de la ida, marcadas como aproximadas.
+- La base no borra partidos que ya no están en los CSV: después de cambiar nombres o fechas, reconstruirla
+  borrando `galeriastats-ar.db` antes de `npm run data:ingest:ar`.
 - Penales de Primera anteriores a 2025 en series que no son finales.
 - River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la
   Recopa 1998: la base guarda cada partido una sola vez, como Recopa, así que en la tabla de ese grupo

@@ -6,7 +6,7 @@ Imprime (o devuelve vía parse()) una lista de partidos con fecha, contexto de s
 import re, sys
 
 MONTHS = {m: i + 1 for i, m in enumerate('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split())}
-DATE_BR = re.compile(r'^\s*[\[(]\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[-/&]\s*\d{1,2})?(?:,?\s*(\d{4}))?(?:[,;]?\s*[A-Za-z][^\])]*)?\s*[\])]')
+DATE_BR = re.compile(r'^\s*[\[(]\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[-/&]\s*(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+)?\d{1,2})*(?:,?\s*(\d{4}))?(?:[,;]?\s*[A-Za-z][^\])]*)?\s*[\])]')
 DATE_NUM = re.compile(r'^\s*(\d{1,2})/(\d{1,2})/(\d{2,4})\s*:?\s*(.*)$')
 # marcador con penales opcionales: "[5]0-0[4]" o "2-1"
 SCORE = re.compile(r'^(?P<home>.+?)\s+(?:\[(?P<hp>\d+)\]\s*)?(?P<hg>\d{1,2})\s*-\s*(?P<ag>\d{1,2})(?:\s*\[(?P<ap>\d+)\])?\s+(?P<rest>\S.*)$')
