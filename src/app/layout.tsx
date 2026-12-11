@@ -1,21 +1,53 @@
 import type { Metadata } from "next";
+import { Anton, Inter } from "next/font/google";
 import Link from "next/link";
 import { logout } from "./actions.ts";
 import { currentUser } from "@/lib/auth.ts";
 import { site } from "@/lib/site.ts";
 import "./globals.css";
+import "./theme-ar.css";
+
+// Tipografías del tema argentino. Sin preload: la versión chilena no las pide ni las descarga.
+const display = Anton({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-display",
+  preload: false,
+  display: "swap",
+});
+const body = Inter({
+  subsets: ["latin"],
+  variable: "--font-body",
+  preload: false,
+  display: "swap",
+});
 
 export function generateMetadata(): Metadata {
-  return { title: `GaleríaStats · ${site().copy.question}`, description: site().description };
+  return {
+    title: `GaleríaStats · ${site().copy.question}`,
+    description: site().description,
+  };
 }
 
 export const dynamic = "force-dynamic";
 
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   const user = await currentUser();
   const cfg = site();
   return (
-    <html lang={cfg.locale}>
+    <html
+      lang={cfg.locale}
+      data-site={cfg.country}
+      className={
+        cfg.country === "ar"
+          ? `${display.variable} ${body.variable}`
+          : undefined
+      }
+    >
       <body>
         <header className="site-header">
           <div className="container">
@@ -66,13 +98,18 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 <a href={cfg.license.url} rel="license noreferrer">
                   {cfg.license.name}
                 </a>
-                . Autores y detalle en <Link href="/datos">Fuentes</Link>. GaleríaStats no está afiliado a la{" "}
-                {cfg.federation} ni a ningún club.
+                . Autores y detalle en <Link href="/datos">Fuentes</Link>.
+                GaleríaStats no está afiliado a la {cfg.federation} ni a ningún
+                club.
               </>
             ) : (
               <>
-                Resultados históricos: <Link href="/datos">worldfootball.net vía yorobot/cache.wfb.txt</Link>, con
-                chequeos de calidad propios. GaleríaStats no está afiliado a la {cfg.federation} ni a ningún club.
+                Resultados históricos:{" "}
+                <Link href="/datos">
+                  worldfootball.net vía yorobot/cache.wfb.txt
+                </Link>
+                , con chequeos de calidad propios. GaleríaStats no está afiliado
+                a la {cfg.federation} ni a ningún club.
               </>
             )}
           </div>

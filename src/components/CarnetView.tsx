@@ -82,7 +82,10 @@ export function CarnetView({
   const verdict = localVerdict(c.verdict);
   return (
     <div className="stack">
-      <section className="card carnet-head">
+      <section
+        className="card carnet-head"
+        style={{ "--club": club.colorPrimary, "--club2": club.colorSecondary } as React.CSSProperties}
+      >
         <Mufometro value={c.effectiveness} verdict={verdict} />
         <div>
           <div className="row">

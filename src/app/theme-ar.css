@@ -1,0 +1,288 @@
+/*
+ * Tema de la versión argentina: «noche de cancha».
+ * Todo va bajo html[data-site="ar"]; la versión chilena no lo usa y se ve igual que siempre.
+ * Paleta: celeste y blanco de bandera de tribuna, el amarillo del sol, fondo de estadio de noche
+ * con dos reflectores. Tipografía condensada (Anton) para títulos y números, como los trapos.
+ */
+html[data-site="ar"] {
+  --bg: #060a13;
+  --surface: rgb(255 255 255 / 0.045);
+  --surface-2: rgb(255 255 255 / 0.08);
+  --text: #f3f6fb;
+  --muted: #9aa9c2;
+  --border: rgb(255 255 255 / 0.1);
+  --celeste: #74acdf;
+  --sol: #f6b40e;
+  --accent: var(--sol);
+  --accent-ink: #1a1203;
+  --win: #2ee59d;
+  --draw: #f6b40e;
+  --loss: #ff5a6e;
+  --infiltrado: #b18cff;
+  --radius: 18px;
+  --shadow: 0 10px 40px -20px rgb(0 0 0 / 0.8);
+  --display: var(--font-display, "Arial Narrow"), Impact, sans-serif;
+  color-scheme: dark;
+}
+
+html[data-site="ar"] body {
+  font-family: var(--font-body, system-ui), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(60rem 36rem at 8% -10%, rgb(116 172 223 / 0.22), transparent 60%),
+    radial-gradient(50rem 30rem at 100% -5%, rgb(246 180 14 / 0.14), transparent 60%),
+    radial-gradient(70rem 40rem at 50% 120%, rgb(116 172 223 / 0.1), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+html[data-site="ar"] ::selection { background: var(--sol); color: var(--accent-ink); }
+
+/* Títulos con tipografía de trapo */
+html[data-site="ar"] h1,
+html[data-site="ar"] h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+html[data-site="ar"] h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; padding-top: 0.06em; }
+html[data-site="ar"] h2 { font-size: 1.6rem; }
+html[data-site="ar"] h3 { font-weight: 800; letter-spacing: -0.01em; }
+
+/* --- Cabecera: franja celeste y blanca arriba, vidrio esmerilado ---------- */
+html[data-site="ar"] .site-header {
+  background: rgb(6 10 19 / 0.72);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  border-bottom: 1px solid var(--border);
+}
+html[data-site="ar"] .site-header::before {
+  content: "";
+  display: block;
+  height: 5px;
+  background: linear-gradient(90deg, var(--celeste) 0 33.3%, #fff 33.3% 66.6%, var(--celeste) 66.6%);
+}
+html[data-site="ar"] .brand { font-family: var(--display); font-weight: 400; font-size: 1.45rem; text-transform: uppercase; letter-spacing: 0.02em; }
+html[data-site="ar"] .brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  color: #0b1a2b;
+  font-size: 1rem;
+  background: linear-gradient(90deg, var(--celeste) 0 22%, #fff 22% 78%, var(--celeste) 78%);
+  box-shadow: 0 0 0 2px rgb(255 255 255 / 0.15), 0 0 24px rgb(116 172 223 / 0.45);
+}
+html[data-site="ar"] .nav a:hover,
+html[data-site="ar"] .nav button:hover { background: var(--surface-2); }
+html[data-site="ar"] .nav .btn { color: var(--accent-ink); }
+
+/* --- Botones ------------------------------------------------------------- */
+html[data-site="ar"] .btn {
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #ffd04a, var(--sol));
+  box-shadow: 0 8px 30px -8px rgb(246 180 14 / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+html[data-site="ar"] .btn:hover { transform: translateY(-1px); box-shadow: 0 12px 34px -8px rgb(246 180 14 / 0.75); filter: none; }
+html[data-site="ar"] .btn-ghost {
+  background: rgb(255 255 255 / 0.04);
+  color: var(--text);
+  border-color: rgb(255 255 255 / 0.25);
+  box-shadow: none;
+}
+html[data-site="ar"] .btn-ghost:hover { border-color: var(--celeste); box-shadow: 0 0 0 3px rgb(116 172 223 / 0.18); }
+
+/* --- Tarjetas ------------------------------------------------------------ */
+html[data-site="ar"] .card {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.025));
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+html[data-site="ar"] input,
+html[data-site="ar"] select { background: rgb(255 255 255 / 0.05); border-radius: 12px; }
+html[data-site="ar"] select option { background: #0d1424; }
+
+html[data-site="ar"] .stat-value {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  margin-bottom: 4px;
+}
+html[data-site="ar"] .stat-label { text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.72rem; font-weight: 700; }
+
+/* --- Portada ------------------------------------------------------------- */
+html[data-site="ar"] .hero-ar {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+  gap: 40px;
+  align-items: center;
+  padding: 48px 0 24px;
+}
+@media (max-width: 860px) { html[data-site="ar"] .hero-ar { grid-template-columns: 1fr; padding-top: 24px; } }
+html[data-site="ar"] .kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgb(116 172 223 / 0.4);
+  background: rgb(116 172 223 / 0.1);
+  color: var(--celeste);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 18px;
+}
+html[data-site="ar"] .kicker::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--win);
+  box-shadow: 0 0 0 4px rgb(46 229 157 / 0.2);
+}
+html[data-site="ar"] .hero-ar h1 {
+  font-size: clamp(3.2rem, 9vw, 6.4rem);
+  line-height: 1;
+  padding-top: 0.12em; /* deja lugar a la tilde de «CÁBALA»: el texto con degradé se recorta a la caja */
+  margin-bottom: 20px;
+  background: linear-gradient(180deg, #fff 30%, var(--celeste));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 60px rgb(116 172 223 / 0.25);
+}
+html[data-site="ar"] .hero-ar .lead { font-size: 1.15rem; color: var(--muted); max-width: 560px; }
+
+/* Carnet de ejemplo, como una credencial de socio */
+html[data-site="ar"] .demo-carnet {
+  position: relative;
+  border-radius: 24px;
+  padding: 22px 22px 18px;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  background:
+    repeating-linear-gradient(115deg, rgb(255 255 255 / 0.035) 0 18px, transparent 18px 36px),
+    linear-gradient(145deg, #1b3a5c, #0b1626 70%);
+  box-shadow: 0 30px 80px -30px rgb(116 172 223 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.15);
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+}
+html[data-site="ar"] .demo-carnet:hover { transform: rotate(0deg) translateY(-4px); }
+html[data-site="ar"] .demo-carnet::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  background: linear-gradient(90deg, var(--celeste) 0 33.3%, #fff 33.3% 66.6%, var(--celeste) 66.6%);
+}
+html[data-site="ar"] .demo-carnet .dc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+html[data-site="ar"] .demo-carnet .dc-label { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--celeste); }
+html[data-site="ar"] .demo-carnet .dc-num { font-family: var(--display); color: var(--muted); letter-spacing: 0.08em; }
+html[data-site="ar"] .demo-carnet .dc-user { font-family: var(--display); font-size: 2rem; text-transform: uppercase; margin: 6px 0 0; }
+html[data-site="ar"] .demo-carnet .dc-body { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+html[data-site="ar"] .demo-carnet .dc-verdict { font-family: var(--display); font-size: 2.4rem; line-height: 1; color: var(--sol); text-transform: uppercase; }
+html[data-site="ar"] .demo-carnet .dc-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+html[data-site="ar"] .demo-carnet .dc-stats div { background: rgb(0 0 0 / 0.25); border-radius: 12px; padding: 8px 10px; }
+html[data-site="ar"] .demo-carnet .dc-stats b { display: block; font-family: var(--display); font-weight: 400; font-size: 1.4rem; }
+html[data-site="ar"] .demo-carnet .dc-stats span { font-size: 0.68rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; }
+html[data-site="ar"] .demo-carnet .dc-foot { margin-top: 12px; font-size: 0.72rem; color: var(--muted); }
+
+/* Cinta que pasa, como el zócalo de la tele */
+html[data-site="ar"] .ticker {
+  margin: 8px calc(50% - 50vw) 0;
+  overflow: hidden;
+  border-block: 1px solid var(--border);
+  background: linear-gradient(90deg, rgb(116 172 223 / 0.14), rgb(246 180 14 / 0.1));
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+html[data-site="ar"] .ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ar-ticker 38s linear infinite;
+}
+html[data-site="ar"] .ticker-track span {
+  font-family: var(--display);
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  padding: 12px 22px;
+  white-space: nowrap;
+}
+html[data-site="ar"] .ticker-track span::after { content: "★"; color: var(--sol); margin-left: 44px; font-size: 0.8rem; vertical-align: 2px; }
+@keyframes ar-ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { html[data-site="ar"] .ticker-track { animation: none; } }
+
+/* Tarjetas de «Cómo funciona», numeradas */
+html[data-site="ar"] .features { counter-reset: feat; }
+html[data-site="ar"] .features .card {
+  position: relative;
+  counter-increment: feat;
+  padding-top: 56px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+html[data-site="ar"] .features .card::before {
+  content: counter(feat, decimal-leading-zero);
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  font-family: var(--display);
+  font-size: 1.6rem;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--celeste);
+}
+html[data-site="ar"] .features .card:hover { transform: translateY(-3px); border-color: rgb(116 172 223 / 0.5); }
+html[data-site="ar"] .features .card:nth-child(2) { border-color: rgb(246 180 14 / 0.45); background: linear-gradient(180deg, rgb(246 180 14 / 0.12), rgb(255 255 255 / 0.02)); }
+
+html[data-site="ar"] .home-stats .stat-value { color: var(--sol); }
+html[data-site="ar"] .home-stats .card:first-child .stat-value { color: var(--celeste); }
+
+/* --- Carnet: cabecera con los colores del club ---------------------------- */
+html[data-site="ar"] .carnet-head {
+  position: relative;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(115deg, rgb(255 255 255 / 0.03) 0 18px, transparent 18px 36px),
+    linear-gradient(135deg, color-mix(in srgb, var(--club, var(--celeste)) 45%, #0b1626), #0b1626 65%);
+  border-color: color-mix(in srgb, var(--club, var(--celeste)) 50%, transparent);
+}
+html[data-site="ar"] .carnet-head::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 6px;
+  background: linear-gradient(180deg, var(--club, var(--celeste)), var(--club2, #fff));
+}
+html[data-site="ar"] .carnet-head h1 { font-size: clamp(2rem, 5vw, 3rem); }
+html[data-site="ar"] .verdict { font-family: var(--display); font-weight: 400; font-size: 2.6rem; line-height: 1; color: var(--sol); text-transform: uppercase; }
+
+/* --- Partidos y tablas --------------------------------------------------- */
+html[data-site="ar"] .match { border-radius: 12px; padding: 12px 10px; margin: 0 -10px; transition: background 0.15s ease; }
+html[data-site="ar"] .match:hover { background: rgb(255 255 255 / 0.04); }
+html[data-site="ar"] .match-score { font-family: var(--display); font-weight: 400; font-size: 1.2rem; letter-spacing: 0.04em; color: var(--sol); }
+html[data-site="ar"] .toggle { border-radius: 999px; background: rgb(255 255 255 / 0.04); }
+html[data-site="ar"] .toggle button { background: transparent; padding: 7px 14px; }
+html[data-site="ar"] .toggle button[aria-pressed="true"] { background: var(--celeste); color: #08182a; }
+html[data-site="ar"] .toggle button:first-child[aria-pressed="true"] { background: rgb(255 255 255 / 0.1); color: var(--text); }
+html[data-site="ar"] .toggle button.inf[aria-pressed="true"] { background: var(--infiltrado); color: #13072e; }
+html[data-site="ar"] tbody tr:hover td { background: rgb(255 255 255 / 0.03); }
+html[data-site="ar"] .recordbar { height: 8px; background: rgb(255 255 255 / 0.08); }
+
+html[data-site="ar"] .site-footer { background: rgb(0 0 0 / 0.25); }
+html[data-site="ar"] .demo-carnet svg { width: 150px; height: auto; flex-shrink: 0; }
+
+html[data-site="ar"] .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 860px) { html[data-site="ar"] .features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  html[data-site="ar"] .features { grid-template-columns: 1fr; }
+  html[data-site="ar"] .nav .btn { padding: 7px 14px; font-size: 0.9rem; }
+  html[data-site="ar"] .demo-carnet { transform: rotate(-1.5deg); }
+  html[data-site="ar"] .hero-ar .row .btn { flex: 1 1 100%; }
+}
