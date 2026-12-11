@@ -19,6 +19,15 @@ describe("CSV canónico de partidos", () => {
     expect(r.matches[0]).toMatchObject({ season: 2024, homePens: 4, awayPens: 3, isFinal: true });
   });
 
+  it("acepta penales tras una vuelta no empatada (global igualado)", () => {
+    const r = readCsvMatches(
+      parseCsv("date,competition,stage,home,away,home_goals,away_goals,home_pens,away_pens\n2021-04-14,copa-argentina,Final (vuelta),Palmeiras,Defensa,1,2,3,4"),
+      comps,
+    );
+    expect(r.errors).toEqual([]);
+    expect(r.matches[0]).toMatchObject({ homeGoals: 1, awayGoals: 2, homePens: 3, awayPens: 4 });
+  });
+
   it("omite partidos sin resultado sin marcarlos como error", () => {
     const r = read("2026-02-15,primera-division,Racing,Independiente,,,,,,");
     expect(r).toMatchObject({ matches: [], skipped: 1, errors: [] });

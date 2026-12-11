@@ -81,8 +81,7 @@
       "#e30613"
     ],
     "aliases": [
-      "CA Huracán",
-      "Club Atlético Huracán"
+      "CA Huracán"
     ]
   },
   {
@@ -451,6 +450,773 @@
     "aliases": [
       "Sarmiento (J)",
       "Sarmiento de Junín"
+    ]
+  },
+  {
+    "id": "acassuso",
+    "name": "Acassuso",
+    "short": "Acassuso",
+    "city": "Boulogne Sur Mer",
+    "aliases": [
+      "Club Atlético Acassuso"
+    ]
+  },
+  {
+    "id": "all-boys",
+    "name": "All Boys",
+    "short": "All Boys",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Club Atlético All Boys"
+    ]
+  },
+  {
+    "id": "almagro",
+    "name": "Almagro",
+    "short": "Almagro",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Club Almagro"
+    ]
+  },
+  {
+    "id": "almirante-brown",
+    "name": "Almirante Brown",
+    "short": "Alte. Brown",
+    "city": "Isidro Casanova",
+    "aliases": [
+      "Alte Brown",
+      "Almirante Brown (SJ)",
+      "Club Almirante Brown"
+    ]
+  },
+  {
+    "id": "argentino-rosario",
+    "name": "Argentino de Rosario",
+    "short": "Argentino (R)",
+    "city": "Rosario",
+    "aliases": [
+      "Argentino (R)",
+      "Club Atlético Argentino"
+    ]
+  },
+  {
+    "id": "arsenal-sarandi",
+    "name": "Arsenal de Sarandí",
+    "short": "Arsenal",
+    "city": "Sarandí",
+    "aliases": [
+      "Arsenal",
+      "Arsenal Fútbol Club",
+      "Arsenal FC"
+    ]
+  },
+  {
+    "id": "atlanta",
+    "name": "Atlanta",
+    "short": "Atlanta",
+    "city": "Buenos Aires",
+    "aliases": [
+      "CA Atlanta",
+      "Club Atlético Atlanta"
+    ]
+  },
+  {
+    "id": "brown-adrogue",
+    "name": "Brown de Adrogué",
+    "short": "Brown (A)",
+    "city": "Adrogué",
+    "aliases": [
+      "Brown (A)",
+      "Club Atlético Brown"
+    ]
+  },
+  {
+    "id": "central-cordoba-rosario",
+    "name": "Central Córdoba (Rosario)",
+    "short": "Central Córdoba (R)",
+    "city": "Rosario",
+    "aliases": [
+      "Central Córdoba (R)"
+    ]
+  },
+  {
+    "id": "chacarita-juniors",
+    "name": "Chacarita Juniors",
+    "short": "Chacarita",
+    "city": "San Martín",
+    "aliases": [
+      "Chacarita",
+      "Club Atlético Chacarita Juniors"
+    ]
+  },
+  {
+    "id": "colegiales",
+    "name": "Colegiales",
+    "short": "Colegiales",
+    "city": "Munro",
+    "aliases": [
+      "Club Atlético Colegiales"
+    ]
+  },
+  {
+    "id": "defensores-de-belgrano",
+    "name": "Defensores de Belgrano",
+    "short": "Defensores",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Def. Belgrano",
+      "Club Atlético Defensores de Belgrano"
+    ]
+  },
+  {
+    "id": "defensores-unidos",
+    "name": "Defensores Unidos",
+    "short": "CADU",
+    "city": "Zárate",
+    "aliases": [
+      "Defensores Unidos de Zárate",
+      "CADU",
+      "Club Atlético Defensores Unidos de Zárate"
+    ]
+  },
+  {
+    "id": "deportivo-espanol",
+    "name": "Deportivo Español",
+    "short": "Español",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Español",
+      "Club Social, Deportivo y Cultural Español de la República Argentina"
+    ]
+  },
+  {
+    "id": "deportivo-laferrere",
+    "name": "Deportivo Laferrere",
+    "short": "Laferrere",
+    "city": "Gregorio de Laferrère",
+    "aliases": [
+      "Laferrere",
+      "Club Social y Deportivo Laferrere"
+    ]
+  },
+  {
+    "id": "deportivo-merlo",
+    "name": "Deportivo Merlo",
+    "short": "Merlo",
+    "city": "Merlo",
+    "aliases": [
+      "Merlo",
+      "Club Social y Deportivo Merlo"
+    ]
+  },
+  {
+    "id": "deportivo-moron",
+    "name": "Deportivo Morón",
+    "short": "Morón",
+    "city": "Morón",
+    "aliases": [
+      "Morón",
+      "Club Deportivo Morón"
+    ]
+  },
+  {
+    "id": "el-porvenir",
+    "name": "El Porvenir",
+    "short": "El Porvenir",
+    "city": "Gerli",
+    "aliases": [
+      "Club El Porvenir"
+    ]
+  },
+  {
+    "id": "estudiantes-buenos-aires",
+    "name": "Estudiantes de Buenos Aires",
+    "short": "Estudiantes (BA)",
+    "city": "Caseros",
+    "aliases": [
+      "Estudiantes (BA)",
+      "Estudiantes de Caseros",
+      "Club Atlético Estudiantes"
+    ]
+  },
+  {
+    "id": "ferro-carril-oeste",
+    "name": "Ferro Carril Oeste",
+    "short": "Ferro",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Ferro",
+      "Ferrocarril Oeste",
+      "Club Ferro Carril Oeste"
+    ]
+  },
+  {
+    "id": "flandria",
+    "name": "Flandria",
+    "short": "Flandria",
+    "city": "Jáuregui",
+    "aliases": [
+      "Club Social y Deportivo Flandria"
+    ]
+  },
+  {
+    "id": "ituzaingo",
+    "name": "Ituzaingó",
+    "short": "Ituzaingó",
+    "city": "Ituzaingó",
+    "aliases": [
+      "Club Atlético Ituzaingó"
+    ]
+  },
+  {
+    "id": "los-andes",
+    "name": "Los Andes",
+    "short": "Los Andes",
+    "city": "Lomas de Zamora",
+    "aliases": [
+      "Club Atlético Los Andes"
+    ]
+  },
+  {
+    "id": "nueva-chicago",
+    "name": "Nueva Chicago",
+    "short": "Chicago",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Club Atlético Nueva Chicago"
+    ]
+  },
+  {
+    "id": "quilmes",
+    "name": "Quilmes",
+    "short": "Quilmes",
+    "city": "Quilmes",
+    "aliases": [
+      "Quilmes Atlético Club",
+      "Quilmes AC"
+    ]
+  },
+  {
+    "id": "sacachispas",
+    "name": "Sacachispas",
+    "short": "Sacachispas",
+    "city": "Buenos Aires",
+    "aliases": [
+      "Sacachispas Fútbol Club"
+    ]
+  },
+  {
+    "id": "san-miguel",
+    "name": "San Miguel",
+    "short": "San Miguel",
+    "city": "Los Polvorines",
+    "aliases": [
+      "Club Atlético San Miguel"
+    ]
+  },
+  {
+    "id": "san-telmo",
+    "name": "San Telmo",
+    "short": "San Telmo",
+    "city": "Dock Sud",
+    "aliases": [
+      "Club Atlético San Telmo"
+    ]
+  },
+  {
+    "id": "sportivo-italiano",
+    "name": "Sportivo Italiano",
+    "short": "Italiano",
+    "city": "Ciudad Evita",
+    "aliases": [
+      "Deportivo Italiano",
+      "Club Sportivo Italiano"
+    ]
+  },
+  {
+    "id": "talleres-remedios-de-escalada",
+    "name": "Talleres (Remedios de Escalada)",
+    "short": "Talleres (RdE)",
+    "city": "Remedios de Escalada",
+    "aliases": [
+      "Talleres (RdE)",
+      "Talleres de Remedios de Escalada"
+    ]
+  },
+  {
+    "id": "temperley",
+    "name": "Temperley",
+    "short": "Temperley",
+    "city": "Temperley",
+    "aliases": [
+      "Club Atlético Temperley"
+    ]
+  },
+  {
+    "id": "tristan-suarez",
+    "name": "Tristán Suárez",
+    "short": "T. Suárez",
+    "city": "Tristán Suárez",
+    "aliases": [
+      "T. Suárez",
+      "Club Social y Deportivo Tristán Suárez"
+    ]
+  },
+  {
+    "id": "villa-dalmine",
+    "name": "Villa Dálmine",
+    "short": "Villa Dálmine",
+    "city": "Campana",
+    "aliases": [
+      "Atlético Campana",
+      "Club Villa Dálmine"
+    ]
+  },
+  {
+    "id": "villa-san-carlos",
+    "name": "Villa San Carlos",
+    "short": "Villa San Carlos",
+    "city": "Berisso",
+    "aliases": [
+      "Club Social y Deportivo Villa San Carlos"
+    ]
+  },
+  {
+    "id": "agropecuario",
+    "name": "Agropecuario",
+    "short": "Agropecuario",
+    "city": "Carlos Casares",
+    "aliases": [
+      "Agropecuario Argentino",
+      "Club Agropecuario Argentino"
+    ]
+  },
+  {
+    "id": "almirante-brown-arrecifes",
+    "name": "Almirante Brown (Arrecifes)",
+    "short": "Alte. Brown (Arr)",
+    "city": "Arrecifes",
+    "aliases": [
+      "Almirante Brown (Arr)",
+      "Almirante Brown de Arrecifes",
+      "Club Atlético Almirante Brown",
+      "Almirante Brown (A)"
+    ]
+  },
+  {
+    "id": "alvarado",
+    "name": "Alvarado",
+    "short": "Alvarado",
+    "city": "Mar del Plata",
+    "aliases": [
+      "Club Atlético Alvarado"
+    ]
+  },
+  {
+    "id": "atletico-rafaela",
+    "name": "Atlético de Rafaela",
+    "short": "Rafaela",
+    "city": "Rafaela",
+    "aliases": [
+      "Rafaela",
+      "Atl. Rafaela",
+      "Asociación Mutual, Social y Deportiva Atlético de Rafaela"
+    ]
+  },
+  {
+    "id": "atletico-parana",
+    "name": "Atlético Paraná",
+    "short": "Atl. Paraná",
+    "city": "Paraná",
+    "aliases": [
+      "Club Atlético Paraná"
+    ]
+  },
+  {
+    "id": "ben-hur",
+    "name": "Ben Hur",
+    "short": "Ben Hur",
+    "city": "Rafaela",
+    "aliases": [
+      "Sportivo Ben Hur",
+      "Club Sportivo Ben Hur"
+    ]
+  },
+  {
+    "id": "boca-unidos",
+    "name": "Boca Unidos",
+    "short": "Boca Unidos",
+    "city": "Corrientes",
+    "aliases": [
+      "Club Atlético Boca Unidos"
+    ]
+  },
+  {
+    "id": "central-norte",
+    "name": "Central Norte",
+    "short": "Central Norte",
+    "city": "Salta",
+    "aliases": [
+      "Central Norte (S)",
+      "Club Atlético Central Norte"
+    ]
+  },
+  {
+    "id": "chaco-for-ever",
+    "name": "Chaco For Ever",
+    "short": "For Ever",
+    "city": "Resistencia",
+    "aliases": [
+      "Club Atlético Chaco For Ever"
+    ]
+  },
+  {
+    "id": "cipolletti",
+    "name": "Cipolletti",
+    "short": "Cipolletti",
+    "city": "Cipolletti",
+    "aliases": [
+      "Club Atlético Cipolletti"
+    ]
+  },
+  {
+    "id": "ciudad-de-bolivar",
+    "name": "Ciudad de Bolívar",
+    "short": "Bolívar",
+    "city": "San Carlos de Bolívar",
+    "aliases": [
+      "Ciudad Bolívar",
+      "Club Círculo Italiano"
+    ]
+  },
+  {
+    "id": "cai",
+    "name": "CAI",
+    "short": "CAI",
+    "city": "Comodoro Rivadavia",
+    "aliases": [
+      "Comisión de Actividades Infantiles"
+    ]
+  },
+  {
+    "id": "crucero-del-norte",
+    "name": "Crucero del Norte",
+    "short": "Crucero",
+    "city": "Garupá",
+    "aliases": [
+      "Club Crucero del Norte"
+    ]
+  },
+  {
+    "id": "deportivo-madryn",
+    "name": "Deportivo Madryn",
+    "short": "Madryn",
+    "city": "Puerto Madryn",
+    "aliases": [
+      "Dep. Madryn",
+      "Madryn",
+      "Club Social y Deportivo Madryn"
+    ]
+  },
+  {
+    "id": "deportivo-maipu",
+    "name": "Deportivo Maipú",
+    "short": "Maipú",
+    "city": "Maipú",
+    "aliases": [
+      "Maipú",
+      "Club Deportivo Maipú"
+    ]
+  },
+  {
+    "id": "deportivo-mandiyu",
+    "name": "Deportivo Mandiyú",
+    "short": "Mandiyú",
+    "city": "Corrientes",
+    "aliases": [
+      "Mandiyú",
+      "Club Deportivo Mandiyú"
+    ]
+  },
+  {
+    "id": "douglas-haig",
+    "name": "Douglas Haig",
+    "short": "Douglas Haig",
+    "city": "Pergamino",
+    "aliases": [
+      "Club Atlético Douglas Haig"
+    ]
+  },
+  {
+    "id": "sportivo-estudiantes",
+    "name": "Sportivo Estudiantes (San Luis)",
+    "short": "Sp. Estudiantes",
+    "city": "San Luis",
+    "aliases": [
+      "Estudiantes (SL)",
+      "Club Sportivo Estudiantes",
+      "Sportivo Estudiantes (SL)"
+    ]
+  },
+  {
+    "id": "general-paz-juniors",
+    "name": "General Paz Juniors",
+    "short": "Gral. Paz Jrs.",
+    "city": "Córdoba",
+    "aliases": [
+      "Club Atlético General Paz Juniors"
+    ]
+  },
+  {
+    "id": "gimnasia-concepcion-del-uruguay",
+    "name": "Gimnasia y Esgrima (Concepción del Uruguay)",
+    "short": "Gimnasia (CdU)",
+    "city": "Concepción del Uruguay",
+    "aliases": [
+      "Gimnasia (CdU)",
+      "Gimnasia (ER)",
+      "Gimnasia de Concepción del Uruguay"
+    ]
+  },
+  {
+    "id": "gimnasia-jujuy",
+    "name": "Gimnasia y Esgrima de Jujuy",
+    "short": "Gimnasia (J)",
+    "city": "San Salvador de Jujuy",
+    "aliases": [
+      "Gimnasia (J)",
+      "Gimnasia y Esgrima (Jujuy)",
+      "Gimnasia de Jujuy",
+      "Club Atlético Gimnasia y Esgrima de Jujuy"
+    ]
+  },
+  {
+    "id": "gimnasia-y-tiro",
+    "name": "Gimnasia y Tiro",
+    "short": "Gimnasia y Tiro",
+    "city": "Salta",
+    "aliases": [
+      "Gimnasia y Tiro (Salta)",
+      "Gimnasia y Tiro (S)",
+      "Club de Gimnasia y Tiro"
+    ]
+  },
+  {
+    "id": "guarani-antonio-franco",
+    "name": "Guaraní Antonio Franco",
+    "short": "Guaraní A. F.",
+    "city": "Posadas",
+    "aliases": [
+      "Club Deportivo Guaraní Antonio Franco"
+    ]
+  },
+  {
+    "id": "guemes",
+    "name": "Güemes (Santiago del Estero)",
+    "short": "Güemes",
+    "city": "Santiago del Estero",
+    "aliases": [
+      "Güemes (SdE)",
+      "Club Atlético Güemes"
+    ]
+  },
+  {
+    "id": "guillermo-brown",
+    "name": "Guillermo Brown (Puerto Madryn)",
+    "short": "G. Brown",
+    "city": "Puerto Madryn",
+    "aliases": [
+      "Almirante Guillermo Brown",
+      "Club Atlético Almirante Guillermo Brown"
+    ]
+  },
+  {
+    "id": "huracan-tres-arroyos",
+    "name": "Huracán (Tres Arroyos)",
+    "short": "Huracán (TA)",
+    "city": "Tres Arroyos",
+    "aliases": [
+      "Huracán (TA)",
+      "Huracán de Tres Arroyos"
+    ]
+  },
+  {
+    "id": "huracan-corrientes",
+    "name": "Huracán Corrientes",
+    "short": "Huracán Corrientes",
+    "city": "Corrientes",
+    "aliases": [
+      "Club Atlético Huracán Corrientes"
+    ]
+  },
+  {
+    "id": "juventud-antoniana",
+    "name": "Juventud Antoniana",
+    "short": "Juventud Antoniana",
+    "city": "Salta",
+    "aliases": [
+      "Centro Juventud Antoniana"
+    ]
+  },
+  {
+    "id": "juventud-unida-gualeguaychu",
+    "name": "Juventud Unida (Gualeguaychú)",
+    "short": "Juventud Unida",
+    "city": "Gualeguaychú",
+    "aliases": [
+      "Juventud Unida (G)",
+      "Juventud Unida",
+      "Club Atlético Juventud Unida"
+    ]
+  },
+  {
+    "id": "juventud-unida-universitario",
+    "name": "Juventud Unida Universitario",
+    "short": "JUU",
+    "city": "San Luis",
+    "aliases": [
+      "JUU",
+      "Club Atlético Juventud Unida Universitario"
+    ]
+  },
+  {
+    "id": "mitre-santiago-del-estero",
+    "name": "Mitre (Santiago del Estero)",
+    "short": "Mitre",
+    "city": "Santiago del Estero",
+    "aliases": [
+      "Mitre (SdE)",
+      "Mitre (SE)",
+      "Mitre",
+      "Club Atlético Mitre"
+    ]
+  },
+  {
+    "id": "olimpo",
+    "name": "Olimpo",
+    "short": "Olimpo",
+    "city": "Bahía Blanca",
+    "aliases": [
+      "Club Olimpo"
+    ]
+  },
+  {
+    "id": "patronato",
+    "name": "Patronato",
+    "short": "Patronato",
+    "city": "Paraná",
+    "aliases": [
+      "Patronato de Paraná",
+      "Club Atlético Patronato de la Juventud Católica"
+    ]
+  },
+  {
+    "id": "racing-cordoba",
+    "name": "Racing de Córdoba",
+    "short": "Racing (C)",
+    "city": "Córdoba",
+    "aliases": [
+      "Racing (C)",
+      "Club Atlético Racing"
+    ]
+  },
+  {
+    "id": "ramon-santamarina",
+    "name": "Ramón Santamarina",
+    "short": "Santamarina",
+    "city": "Tandil",
+    "aliases": [
+      "Santamarina",
+      "Deportivo Santamarina",
+      "Club y Biblioteca Ramón Santamarina"
+    ]
+  },
+  {
+    "id": "san-martin-san-juan",
+    "name": "San Martín (San Juan)",
+    "short": "San Martín (SJ)",
+    "city": "San Juan",
+    "aliases": [
+      "San Martín (SJ)",
+      "San Martín de San Juan"
+    ]
+  },
+  {
+    "id": "san-martin-mendoza",
+    "name": "San Martín (Mendoza)",
+    "short": "San Martín (M)",
+    "city": "San Martín",
+    "aliases": [
+      "San Martín (M)",
+      "San Martín de Mendoza"
+    ]
+  },
+  {
+    "id": "san-martin-tucuman",
+    "name": "San Martín (Tucumán)",
+    "short": "San Martín (T)",
+    "city": "San Miguel de Tucumán",
+    "aliases": [
+      "San Martín (T)",
+      "San Martín de Tucumán"
+    ]
+  },
+  {
+    "id": "sportivo-belgrano",
+    "name": "Sportivo Belgrano",
+    "short": "Sp. Belgrano",
+    "city": "San Francisco",
+    "aliases": [
+      "Club Sportivo Belgrano"
+    ]
+  },
+  {
+    "id": "desamparados",
+    "name": "Sportivo Desamparados",
+    "short": "Desamparados",
+    "city": "San Juan",
+    "aliases": [
+      "Club Sportivo Desamparados"
+    ]
+  },
+  {
+    "id": "tiro-federal",
+    "name": "Tiro Federal",
+    "short": "Tiro Federal",
+    "city": "Rosario",
+    "aliases": [
+      "Tiro Federal (R)",
+      "Tiro Federal Argentino",
+      "Club Atlético Tiro Federal Argentino"
+    ]
+  },
+  {
+    "id": "union-mar-del-plata",
+    "name": "Unión (Mar del Plata)",
+    "short": "Unión (MdP)",
+    "city": "Mar del Plata",
+    "aliases": [
+      "Unión (MdP)",
+      "Unión de Mar del Plata"
+    ]
+  },
+  {
+    "id": "villa-mitre",
+    "name": "Villa Mitre",
+    "short": "Villa Mitre",
+    "city": "Bahía Blanca",
+    "aliases": [
+      "Club Villa Mitre"
+    ]
+  },
+  {
+    "id": "ferrocarril-midland",
+    "name": "Ferrocarril Midland",
+    "short": "Midland",
+    "city": "Libertad",
+    "aliases": [
+      "Midland"
     ]
   }
 ]

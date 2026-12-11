@@ -9,7 +9,8 @@
  *   tournament    opcional     'Apertura', 'Clausura', 'Copa de la Liga 2024', ...
  *   stage         opcional     'Fecha 12', 'Cuartos de final', 'Final', ...
  *   home_goals, away_goals     opcionales, ambos o ninguno (vacío = sin resultado; la fila se omite)
- *   home_pens, away_pens       opcionales, ambos o ninguno, solo si hubo empate
+ *   home_pens, away_pens       opcionales, ambos o ninguno, solo si hubo empate (o en una
+ *                              vuelta de ida y vuelta: stage con '(vuelta)', empate en el global)
  *   home_country, away_country opcionales, código de 3 letras (p.ej. BRA) para rivales extranjeros
  *   is_final      opcional     1/0, si/no, true/false (por defecto 0)
  *   source_ref    opcional     referencia a la fila/hoja original
@@ -114,7 +115,8 @@ export function readCsvMatches(
       out.skipped++;
       return;
     }
-    if (hp !== null && hg !== ag) return err(`penales con resultado no empatado (${hg}-${ag})`);
+    const secondLeg = /\(vuelta\)/i.test(r.stage ?? "");
+    if (hp !== null && hg !== ag && !secondLeg) return err(`penales con resultado no empatado (${hg}-${ag})`);
     if (hp !== null && hp === ap) return err(`penales empatados (${hp}-${ap})`);
 
     const seasonRaw = int(r.season);

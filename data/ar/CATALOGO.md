@@ -51,7 +51,8 @@ La Plata) y final del Reducido de la Primera Nacional 2026 (13-12 y 19-12, Coló
 - **`stage`**: `Fecha N` en fase regular; `Final`, `Semifinales`, `Cuartos de final`, `Octavos de final`,
   `Promoción`, `Desempate`, `Reducido – <ronda>`, `Liguilla Pre-Libertadores – <ronda>`, `Grupo X`,
   `Fase 1/2/3`, `Primera fase`… Ida y vuelta: sufijo ` (ida)` / ` (vuelta)`.
-- **Goles**: el marcador final incluyendo alargue. Penales en `home_pens`/`away_pens`.
+- **Goles**: el marcador final incluyendo alargue. Penales en `home_pens`/`away_pens`; en una serie de
+  ida y vuelta van en la vuelta (`stage` con `(vuelta)`), aunque ese partido no haya terminado empatado.
   Alargue sin penales (p. ej. River 3-1 Boca, Madrid 2018): queda en el marcador; anotar `aet` en `source_ref` hasta que el esquema tenga columna propia.
 - **Resultados de tribunal**: se carga el marcador **oficial** y se documenta el de cancha en
   `corrections.csv` / `source_ref`. Casos con resultado distinto por equipo (Colón–Unión Cl99,
@@ -160,6 +161,19 @@ Reglas de normalización comunes:
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
 3. **Resultados de tribunal distintos por equipo** (2 casos): ¿columna nueva o se carga uno solo con nota?
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
-5. **Catálogo de clubes**: hoy hay 32 en `catalog/teams.json`; la carga completa necesita ~150 clubes
-   con los homónimos de `investigacion/11-clubes-categorias.md` §3 (Gimnasia ×4, San Martín ×3,
-   Estudiantes ×4, Brown ×4, Talleres ×2, Central Córdoba ×2, Racing ×2…).
+5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
+   B Nacional entre 1990-91 y 2026, con los homónimos separados por sufijo (§3 de
+   `investigacion/11-clubes-categorias.md`). Los nombres oficiales compartidos (p. ej. «Club Atlético
+   San Martín», «Club Atlético Talleres») no se usan como alias. Los invitados a los Reducidos de los
+   90 que no jugaron la B, y los rivales extranjeros, se crean al cargar.
+
+## 7. Estado de la carga
+
+| Archivo en `matches/` | Partidos | Versionado |
+|---|---|---|
+| `promiedos-2026.csv` | 508 (+1 pendiente) | no (Promiedos no declara licencia) |
+| `wikipedia-2026.csv` | 1 (semifinal Apertura 2026 que falta en Promiedos) | sí |
+| `wikipedia-intercontinentales.csv` | 62 (Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga) | sí |
+
+El Excel de davooxeneize se integra en el **último paso**, sobre el catálogo y las fuentes públicas ya
+cargadas: servirá para completar y contrastar, no como base.
