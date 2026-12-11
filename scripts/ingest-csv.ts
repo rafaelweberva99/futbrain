@@ -1,7 +1,10 @@
 /**
  * Carga el catálogo y los partidos en formato CSV canónico de <DATA_DIR>/matches/*.csv.
  * No toca la ingesta chilena (scripts/ingest.ts, Football.TXT).
- * Idempotente: reejecutarlo actualiza los registros existentes.
+ * Idempotente: reejecutarlo actualiza los registros existentes y borra los partidos de esta fuente
+ * (source = sources.json → csv.id) que ya no están en ningún CSV, salvo los que tengan asistencias.
+ * Si existe <DATA_DIR>/verified.csv (columnas id,witness), marca verified = 1 en esos partidos y 0 en el
+ * resto de esta fuente: son los confirmados por una segunda fuente (ver scripts/ar/build_verified.py).
  *
  * Uso (versión argentina): npm run data:ingest:ar
  *   equivale a DATA_DIR=data/ar DATABASE_PATH=data/ar/galeriastats-ar.db node ... scripts/ingest-csv.ts
@@ -49,6 +52,8 @@ const upsert = db.prepare(`
 let total = 0;
 let errorCount = 0;
 const seen = new Map<string, string>();
+let pruned = 0;
+let verified = 0;
 db.exec("BEGIN");
 try {
   for (const file of files) {
@@ -79,6 +84,33 @@ try {
     total += loaded;
     console.log(`${file.padEnd(28)} ${String(loaded).padStart(5)} partidos (${parsed.skipped} sin resultado, ${parsed.errors.length} con errores)`);
   }
+
+  // Partidos de esta fuente que ya no vienen en ningún CSV (club renombrado, fecha corregida, fila quitada).
+  const stale = (db.prepare("SELECT id FROM matches WHERE source = ?").all(cfg.id) as { id: string }[])
+    .map((r) => r.id)
+    .filter((id) => !seen.has(id));
+  const hasAttendance = db.prepare("SELECT 1 FROM attendances WHERE match_id = ? LIMIT 1");
+  const del = db.prepare("DELETE FROM matches WHERE id = ?");
+  const kept = stale.filter((id) => hasAttendance.get(id));
+  for (const id of stale) if (!kept.includes(id)) del.run(id);
+  pruned = stale.length - kept.length;
+  if (kept.length) console.warn(`${kept.length} partidos ya no están en los CSV pero tienen asistencias; no se borran: ${kept.join(", ")}`);
+
+  const verifiedPath = path.join(dataDir(), "verified.csv");
+  if (existsSync(verifiedPath)) {
+    const rows = parseCsv(readFileSync(verifiedPath, "utf8").replace(/^\uFEFF/, ""));
+    if (rows.length && !("id" in rows[0])) throw new Error(`${verifiedPath}: falta la columna id`);
+    db.prepare("UPDATE matches SET verified = 0 WHERE source = ?").run(cfg.id);
+    const mark = db.prepare("UPDATE matches SET verified = 1 WHERE id = ? AND source = ?");
+    const missing: string[] = [];
+    for (const r of rows) {
+      const id = r.id?.trim();
+      if (!id) continue;
+      if (Number(mark.run(id, cfg.id).changes)) verified++;
+      else missing.push(id);
+    }
+    if (missing.length) console.warn(`verified.csv: ${missing.length} ids no están en la base: ${missing.slice(0, 10).join(", ")}${missing.length > 10 ? ", …" : ""}`);
+  }
   db.exec("COMMIT");
 } catch (e) {
   db.exec("ROLLBACK");
@@ -87,7 +119,7 @@ try {
 
 const corrections = loadCorrections();
 const applied = applyCorrections(db, corrections, (n) => resolver.resolve(n));
-console.log(`\nTotal: ${total} partidos cargados; ${errorCount} filas con errores; ${applied} de ${corrections.length} correcciones aplicadas.`);
+console.log(`\nTotal: ${total} partidos cargados; ${errorCount} filas con errores; ${applied} de ${corrections.length} correcciones aplicadas; ${pruned} partidos obsoletos borrados; ${verified} verificados con segunda fuente.`);
 if (unknownTeams.size) {
   console.log(`${unknownTeams.size} clubes fuera del catálogo (creados automáticamente; agrega alias en ${path.relative(process.cwd(), dataDir())}/catalog/teams.json si corresponde):`);
   console.log([...unknownTeams.entries()].sort().map(([n, c]) => `${n} (${c})`).join(", "));

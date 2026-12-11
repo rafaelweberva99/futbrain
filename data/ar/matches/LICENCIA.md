@@ -17,6 +17,8 @@
   (autores en el historial de cada artículo, URL en `source_ref`), con dos finales completadas desde RSSSF.
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
   misma licencia CC BY-SA 4.0.
+- `../verified.csv`: solo ids de partidos de esta base y el nombre del testigo que los confirma (ESPN,
+  RSSSF o Promiedos); no copia datos de esos sitios.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
 
 **Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"). Ya está en el sitio: con

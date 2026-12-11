@@ -132,6 +132,19 @@ Gimnasia LP 2011-13; Estudiantes LP 1994-95; Huracán; Talleres (también en el 
 Platense; Ferro; Chacarita; Quilmes; Atlético Tucumán; San Martín (T); Godoy Cruz; Olimpo; Aldosivi.
 Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 
+## 4 bis. Ingesta y verificación
+
+- `npm run data:ingest:ar` carga todos los CSV de `matches/` y borra de la base los partidos de esta fuente
+  que ya no están en ningún CSV (club renombrado, fecha corregida, fila quitada). Los que tengan asistencias
+  registradas no se borran: se listan como aviso para revisarlos a mano.
+- `verified.csv` (columnas `id`, `witness`) lista los partidos confirmados por una segunda fuente
+  independiente; la ingesta les pone `verified = 1` y es lo que muestra /datos. Lo genera
+  `scripts/ar/build_verified.py` comparando la base con los testigos (mismo marcador y localía, ±1 día,
+  ±2 en RSSSF): ESPN (Libertadores 2008-2026 y Sudamericana), RSSSF (Libertadores 1990-2007, Mercosur
+  1998-2001) y Promiedos (Primera 2026, cargada desde rhinoah). Al 11-12-2026: 2 531 de 36 078 partidos
+  (7,0 %): ESPN 1 616, RSSSF 407, Promiedos 508. Los datos de los testigos no se guardan en el repo (ESPN no
+  permite redistribuirlos); solo el id del partido y el nombre del testigo.
+
 ## 5. Plan de carga por fuente
 
 | Tramo | Fuente principal | Testigo / relleno | Notas |
@@ -228,8 +241,6 @@ coinciden en fecha y marcador con Promiedos.
   (Copa de la Liga y Sudamericana).
 - B Nacional 1998-99, vueltas de las semifinales por el ascenso (Chacarita–Atlético Tucumán e Instituto–Arsenal):
   RSSSF no da la fecha y quedan con la de la ida, marcadas como aproximadas.
-- La base no borra partidos que ya no están en los CSV: después de cambiar nombres o fechas, reconstruirla
-  borrando `galeriastats-ar.db` antes de `npm run data:ingest:ar`.
 - Penales de Primera anteriores a 2025 en series que no son finales.
 - River–Cruzeiro (03-08-1999 y 23-09-1999) valió a la vez para el Grupo A de la Mercosur 1999 y para la
   Recopa 1998: la base guarda cada partido una sola vez, como Recopa, así que en la tabla de ese grupo
