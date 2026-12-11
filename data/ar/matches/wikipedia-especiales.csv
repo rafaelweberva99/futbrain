@@ -1,0 +1,59 @@
+date,season,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,home_country,away_country,is_final,source_ref
+1991-07-06,1990,primera-division,Primera División 1990-91,Final (ida),Newell's Old Boys,Boca Juniors,1,0,,,,,1,https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1990-91_(Argentina)
+1991-07-09,1990,primera-division,Primera División 1990-91,Final (vuelta),Boca Juniors,Newell's Old Boys,1,0,1,3,,,1,https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1990-91_(Argentina)
+1991-08-08,1990,primera-division,Liguilla Pre-Libertadores 1991,Final (ida),San Lorenzo,Boca Juniors,1,0,,,,,0,https://www.rsssf.org/tablesa/arg91.html (en Vélez)
+1991-08-11,1990,primera-division,Liguilla Pre-Libertadores 1991,Final (vuelta),Boca Juniors,San Lorenzo,0,1,,,,,0,https://www.rsssf.org/tablesa/arg91.html
+1992-07-26,1991,primera-division,Octogonal 1992,Final,Vélez Sarsfield,Gimnasia (LP),3,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html (Monumental; neutral)
+1992-08-02,1991,primera-division,Octogonal 1992,Segundo cupo Libertadores,Newell's Old Boys,Vélez Sarsfield,1,0,,,,,0,https://www.rsssf.org/tablesa/arg92.html
+1996-08-22,1995,primera-division,Clausura 1996,Desempate cupo Libertadores,Racing Club,Gimnasia (LP),1,0,,,,,0,https://www.rsssf.org/tablesa/arg96.html (aet; Monumental; neutral)
+1997-12-03,1997,primera-division,Apertura 1997,Desempate cupo Libertadores,Colón,Independiente,1,0,,,,,0,https://www.rsssf.org/tablesa/arg98.html (Lanús; neutral)
+1999-06-24,1998,primera-division,Clausura 1999,Desempate cupo Libertadores,River Plate,Gimnasia (LP),3,2,,,,,0,https://www.rsssf.org/tablesa/arg99.html (Amalfitani; neutral)
+2006-05-31,2005,primera-division,Promoción 2006,Promoción (ida),Belgrano,Olimpo,2,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2005-06
+2006-06-04,2005,primera-division,Promoción 2006,Promoción (vuelta),Olimpo,Belgrano,1,2,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2005-06
+2006-05-31,2005,primera-division,Promoción 2006,Promoción (ida),Huracán,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2005-06
+2006-06-04,2005,primera-division,Promoción 2006,Promoción (vuelta),Argentinos Juniors,Huracán,2,2,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2005-06
+2007-06-20,2006,primera-division,Promoción 2007,Promoción (ida),Huracán,Godoy Cruz,2,0,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2006-07
+2007-06-24,2006,primera-division,Promoción 2007,Promoción (vuelta),Godoy Cruz,Huracán,2,3,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2006-07
+2007-06-21,2006,primera-division,Promoción 2007,Promoción (ida),Tigre,Nueva Chicago,1,0,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2006-07
+2007-06-25,2006,primera-division,Promoción 2007,Promoción (vuelta),Nueva Chicago,Tigre,1,2,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2006-07 (suspendido al 94'; quedó el resultado)
+2009-07-08,2008,primera-division,Promoción 2009,Promoción (ida),Belgrano,Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2008-09
+2009-07-12,2008,primera-division,Promoción 2009,Promoción (vuelta),Rosario Central,Belgrano,1,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2008-09
+2009-07-09,2008,primera-division,Promoción 2009,Promoción (ida),Atlético de Rafaela,Gimnasia (LP),3,0,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2008-09
+2009-07-12,2008,primera-division,Promoción 2009,Promoción (vuelta),Gimnasia (LP),Atlético de Rafaela,3,0,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2008-09
+2011-06-26,2010,primera-division,Promoción 2011,Promoción (vuelta),River Plate,Belgrano,1,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_Nacional_2010-11 (suspendido al 87'; quedó el resultado)
+2011-06-22,2010,primera-division,Clausura 2011,Desempate por el descenso,Huracán,Gimnasia (LP),0,2,,,,,0,https://es.wikipedia.org/wiki/Torneo_Clausura_2011_(Argentina) (La Bombonera; neutral)
+2013-06-29,2012,primera-division,Superfinal 2013,Final,Vélez Sarsfield,Newell's Old Boys,1,0,,,,,1,https://es.wikipedia.org/wiki/Superfinal_2013 (Malvinas Argentinas; neutral)
+2014-05-24,2013,primera-division,Final 2014,Desempate por el descenso,Colón,Atlético de Rafaela,0,1,,,,,0,https://es.wikipedia.org/wiki/Torneo_Final_2014_(Argentina) (Gigante de Arroyito; neutral)
+2015-01-28,2014,primera-division,Transición 2014,Desempate cupo Libertadores,Boca Juniors,Vélez Sarsfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_2014_(Argentina) (Minella; neutral)
+2016-05-28,2016,primera-division,Transición 2016,Tercer puesto,Godoy Cruz,Estudiantes (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_2016_(Argentina) (Kempes)
+2016-05-29,2016,primera-division,Transición 2016,Final,San Lorenzo,Lanús,0,4,,,,,1,https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_2016_(Argentina) (Monumental; neutral)
+2019-06-02,2018,copa-de-la-liga,Copa de la Superliga 2019,Final,Tigre,Boca Juniors,2,0,,,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Superliga_2019 (Kempes; neutral)
+1993-08-07,1993,copa-centenario-afa,Copa Centenario 1993-94,Final de ganadores,Gimnasia (LP),Belgrano,2,2,4,3,,,0,https://www.rsssf.org/tablesa/arg-centenario93.html (aet; Córdoba)
+1994-01-21,1993,copa-centenario-afa,Copa Centenario 1993-94,Final de perdedores,River Plate,Belgrano,2,1,,,,,0,https://www.rsssf.org/tablesa/arg-centenario93.html (Mendoza)
+1994-01-30,1993,copa-centenario-afa,Copa Centenario 1993-94,Final,Gimnasia (LP),River Plate,3,1,,,,,1,https://www.rsssf.org/tablesa/arg-centenario93.html (La Plata)
+2014-05-24,2013,copa-campeonato,Copa Campeonato 2013-14,Final,San Lorenzo,River Plate,0,1,,,,,1,https://es.wikipedia.org/wiki/Copa_Campeonato_2013-14 (La Punta; neutral)
+2016-08-14,2016,copa-bicentenario,Copa del Bicentenario 2016,Final,Racing Club,Lanús,0,1,,,,,1,https://es.wikipedia.org/wiki/Copa_del_Bicentenario_(Argentina)
+2012-11-07,2012,supercopa-argentina,Supercopa Argentina 2012,Final,Arsenal,Boca Juniors,0,0,4,3,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2012 (Catamarca; neutral)
+2014-01-31,2013,supercopa-argentina,Supercopa Argentina 2013,Final,Vélez Sarsfield,Arsenal,1,0,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2013
+2015-04-25,2014,supercopa-argentina,Supercopa Argentina 2014,Final,River Plate,Huracán,0,1,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2014
+2016-02-10,2015,supercopa-argentina,Supercopa Argentina 2015,Final,Boca Juniors,San Lorenzo,0,4,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2015
+2017-02-04,2016,supercopa-argentina,Supercopa Argentina 2016,Final,Lanús,River Plate,3,0,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2016
+2018-03-14,2017,supercopa-argentina,Supercopa Argentina 2017,Final,Boca Juniors,River Plate,0,2,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2017 (Mendoza)
+2019-05-02,2018,supercopa-argentina,Supercopa Argentina 2018,Final,Boca Juniors,Rosario Central,0,0,6,5,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2018
+2021-03-04,2019,supercopa-argentina,Supercopa Argentina 2019,Final,River Plate,Racing Club,5,0,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2019
+2023-03-01,2022,supercopa-argentina,Supercopa Argentina 2022,Final,Boca Juniors,Patronato,3,0,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2022
+2024-03-13,2023,supercopa-argentina,Supercopa Argentina 2023,Final,River Plate,Estudiantes (LP),2,1,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2023
+2025-09-06,2024,supercopa-argentina,Supercopa Argentina 2024,Final,Vélez Sarsfield,Central Córdoba (SdE),2,0,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2024
+2026-11-12,2025,supercopa-argentina,Supercopa Argentina 2025,Final,Estudiantes (LP),Independiente Rivadavia,3,2,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Argentina_2025 (aet)
+2019-12-14,2019,trofeo-de-campeones,Trofeo de Campeones 2019,Final,Racing Club,Tigre,2,0,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Superliga_Argentina_2019 (Minella)
+2023-02-22,2020,trofeo-de-campeones,Trofeo de Campeones 2020,Semifinal,Banfield,River Plate,2,3,,,,,0,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2020 (la final no se jugó)
+2021-12-18,2021,trofeo-de-campeones,Trofeo de Campeones 2021,Final,River Plate,Colón,4,0,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2021
+2022-11-02,2022,trofeo-de-campeones,Trofeo de Campeones 2022,Semifinal,Tigre,Racing Club,2,3,,,,,0,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2022 (aet)
+2022-11-06,2022,trofeo-de-campeones,Trofeo de Campeones 2022,Final,Boca Juniors,Racing Club,1,2,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2022 (aet)
+2023-12-22,2023,trofeo-de-campeones,Trofeo de Campeones 2023,Final,River Plate,Rosario Central,2,0,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2023
+2024-12-21,2024,trofeo-de-campeones,Trofeo de Campeones 2024,Final,Vélez Sarsfield,Estudiantes (LP),0,3,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2024
+2025-12-20,2025,trofeo-de-campeones,Trofeo de Campeones 2025,Final,Platense,Estudiantes (LP),1,2,,,,,1,https://es.wikipedia.org/wiki/Trofeo_de_Campeones_de_la_Liga_Profesional_2025
+2023-01-20,2022,supercopa-internacional,Supercopa Internacional 2022,Final,Racing Club,Boca Juniors,2,1,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Internacional_2022 (Al Ain; neutral)
+2025-03-05,2023,supercopa-internacional,Supercopa Internacional 2023,Final,River Plate,Talleres (C),0,0,2,3,,,1,https://es.wikipedia.org/wiki/Supercopa_Internacional_2023 (Asunción; neutral)
+2025-07-08,2024,supercopa-internacional,Supercopa Internacional 2024,Final,Estudiantes (LP),Vélez Sarsfield,0,2,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Internacional_2024
+2026-09-26,2025,supercopa-internacional,Supercopa Internacional 2025,Final,Estudiantes (LP),Rosario Central,1,3,,,,,1,https://es.wikipedia.org/wiki/Supercopa_Internacional_2025

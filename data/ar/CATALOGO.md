@@ -169,11 +169,33 @@ Reglas de normalización comunes:
 
 ## 7. Estado de la carga
 
-| Archivo en `matches/` | Partidos | Versionado |
+Base: `rhinoah/futbol-argentino-data` (CC BY-SA 4.0, ver [`matches/LICENCIA.md`](matches/LICENCIA.md)).
+Conversión: `scripts/ar/rhinoah_to_csv.py` (`python3 -I scripts/ar/rhinoah_to_csv.py <clon de rhinoah> data/ar/matches`) (nombres de torneo, temporada, ida/vuelta,
+promociones Primera–B Nacional y finales según §2 y §3).
+
+| Archivo en `matches/` | Partidos | Contenido |
 |---|---|---|
-| `promiedos-2026.csv` | 508 (+1 pendiente) | no (Promiedos no declara licencia) |
-| `wikipedia-2026.csv` | 1 (semifinal Apertura 2026 que falta en Promiedos) | sí |
-| `wikipedia-intercontinentales.csv` | 62 (Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga) | sí |
+| `rhinoah-primera-division.csv` | 13 929 | Primera 1990-91 → 2026, liguillas 2015, promociones 2008, 2010-2012 |
+| `rhinoah-primera-nacional.csv` | 9 264 | Primera B Nacional 2007-08 → Primera Nacional 2026, con Reducidos y promociones con la 3.ª |
+| `rhinoah-copa-argentina.csv` | 871 | Copa Argentina 2011-12 → 2026 |
+| `rhinoah-copa-de-la-liga.csv` | 921 | Copa Diego Maradona 2020, Copa de la Liga 2021-2024 |
+| `wikipedia-especiales.csv` | 58 | Final 1990-91, liguillas y desempates, promociones 2006/2007/2009, River–Belgrano 2011 (vuelta), Superfinal 2013, Transición 2016 (final), Copa de la Superliga 2019 (final), Copa Centenario, Copa Campeonato, Bicentenario, Supercopa Argentina, Trofeo de Campeones, Supercopa Internacional |
+| `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
+
+Total en la base: 25 105 partidos, 0 errores. Validación: los 508 partidos jugados de Primera 2026
+coinciden en fecha y marcador con Promiedos.
+
+**Huecos conocidos** (a completar desde RSSSF/Wikipedia o con el Excel de davooxeneize):
+- B Nacional 1990-91 a 2006-07 (rhinoah empieza en 2007-08).
+- Promociones Primera–B Nacional 2000 a 2005 y partidos anteriores al Reducido en la B 1990-2007.
+- Copa de la Superliga 2019 (solo está la final) y la Fecha 4 de la Superliga 2019-20.
+- 2 partidos de liga: Boca–San Lorenzo (Apertura 1990) y Huracán–San Lorenzo (Apertura 1997).
+- Liguilla Pre-Libertadores 1991 y Octogonal 1992 (solo las finales).
+- Penales de Primera anteriores a 2025 en series que no son finales.
+- Libertadores, Sudamericana, Conmebol, Supercopa y Mercosur (datos ya investigados en `investigacion/`, falta convertirlos).
+- Final del Clausura 2026 (12-12) y final del Reducido 2026 (13 y 19-12).
+- Los 62 clubes de categorías menores que aparecen en la Copa Argentina se crean automáticamente,
+  sin ciudad ni colores.
 
 El Excel de davooxeneize se integra en el **último paso**, sobre el catálogo y las fuentes públicas ya
 cargadas: servirá para completar y contrastar, no como base.

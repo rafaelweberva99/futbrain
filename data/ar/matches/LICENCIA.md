@@ -1,0 +1,17 @@
+# Licencia de los datos de partidos
+
+- `rhinoah-*.csv`: derivados de [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data)
+  (commit `1be1ef5`, 11-12-2026), que a su vez sale de Wikipedia en español y de RSSSF.
+  Licencia **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+  La columna `source_ref` conserva la URL de origen de cada fila. Los resultados tomados de RSSSF
+  se reconocen a sus autores (Osvaldo Gorgazzi y colaboradores de RSSSF).
+- `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
+  misma licencia CC BY-SA 4.0.
+- `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
+
+**Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"):
+
+> Datos de partidos: [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data),
+> Wikipedia en español y RSSSF, bajo licencia CC BY-SA 4.0.
+
+Cualquier versión modificada de estos datos que se publique va con la misma licencia.

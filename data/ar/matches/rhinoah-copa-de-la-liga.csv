@@ -1,0 +1,922 @@
+date,season,competition,tournament,stage,home,away,home_goals,away_goals,home_pens,away_pens,home_country,away_country,is_final,source_ref
+2020-10-30,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 1,Gimnasia y Esgrima (LP),Patronato,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-10-30,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 1,Talleres (C),Newell's Old Boys,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-10-31,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 1,Aldosivi,Estudiantes (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-10-31,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 1,Vélez Sarsfield,Huracán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-10-31,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 1,Argentinos Juniors,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-10-31,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 1,Lanús,Boca Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-01,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Defensa y Justicia,Colón,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-01,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Unión,Arsenal,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-01,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Racing Club,Atlético Tucumán,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-01,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Central Córdoba (SdE),Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-02,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 1,Rosario Central,Godoy Cruz,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-03,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 1,River Plate,Banfield,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020 + https://www.rsssf.org/tablesa/arg2020.html
+2020-11-06,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 2,Patronato,Huracán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-06,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 2,Argentinos Juniors,Aldosivi,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-07,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 2,Banfield,Godoy Cruz,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-07,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 2,San Lorenzo,Estudiantes (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-07,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 2,River Plate,Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-08,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Arsenal,Atlético Tucumán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-08,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 2,Gimnasia y Esgrima (LP),Vélez Sarsfield,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-08,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Unión,Racing Club,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-08,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 2,Newell's Old Boys,Boca Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Independiente,Colón,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 2,Talleres (C),Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Central Córdoba (SdE),Defensa y Justicia,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 3,Rosario Central,Banfield,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Atlético Tucumán,Unión,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 3,Aldosivi,San Lorenzo,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 3,Lanús,Newell's Old Boys,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Racing Club,Arsenal,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 3,Godoy Cruz,River Plate,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-15,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 3,Huracán,Gimnasia y Esgrima (LP),3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-15,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 3,Estudiantes (LP),Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-15,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Defensa y Justicia,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-15,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 3,Boca Juniors,Talleres (C),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-16,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 3,Vélez Sarsfield,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-16,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Colón,Central Córdoba (SdE),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-19,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Atlético Tucumán,Racing Club,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Arsenal,Unión,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 4,Boca Juniors,Lanús,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 4,Banfield,River Plate,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Colón,Defensa y Justicia,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 4,Huracán,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Independiente,Central Córdoba (SdE),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-22,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 4,Estudiantes (LP),Aldosivi,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-22,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 4,Patronato,Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-22,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 4,San Lorenzo,Argentinos Juniors,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-23,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 4,Godoy Cruz,Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-23,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 4,Newell's Old Boys,Talleres (C),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Racing Club,Unión,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Colón,Independiente,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 5,Vélez Sarsfield,Gimnasia y Esgrima (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 5,Godoy Cruz,Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 5,Rosario Central,River Plate,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Defensa y Justicia,Central Córdoba (SdE),2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 5,Boca Juniors,Newell's Old Boys,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 5,Huracán,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 5,Lanús,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-30,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 5,Aldosivi,Argentinos Juniors,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-30,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Atlético Tucumán,Arsenal,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-11-30,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 5,Estudiantes (LP),San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-04,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 6,Central Córdoba (SdE),Colón,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-04,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 6,Banfield,Rosario Central,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 6,Arsenal,Racing Club,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 6,Unión,Atlético Tucumán,3,5,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 6,Gimnasia y Esgrima (LP),Huracán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo F – Fecha 6,Patronato,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo C – Fecha 6,River Plate,Godoy Cruz,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-06,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 6,Independiente,Defensa y Justicia,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-06,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 6,Newell's Old Boys,Lanús,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-06,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo D – Fecha 6,Talleres (C),Boca Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-07,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 6,Argentinos Juniors,Estudiantes (LP),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-07,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo E – Fecha 6,San Lorenzo,Aldosivi,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-11,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Vélez Sarsfield,Racing Club,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-12,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Colón,Gimnasia y Esgrima (LP),0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-12,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Newell's Old Boys,Estudiantes (LP),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-12,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Boca Juniors,Arsenal,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-12,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,San Lorenzo,Talleres (C),0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Aldosivi,Lanús,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Unión,Defensa y Justicia,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,River Plate,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-13,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Huracán,Independiente,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 1,Rosario Central,Patronato,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Central Córdoba (SdE),Godoy Cruz,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 1,Atlético Tucumán,Banfield,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-18,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Arsenal,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-19,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Patronato,Aldosivi,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-19,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Godoy Cruz,Newell's Old Boys,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-19,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,San Lorenzo,Colón,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-19,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Talleres (C),Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Lanús,Defensa y Justicia,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Estudiantes (LP),Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Independiente,Boca Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-20,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Huracán,River Plate,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Central Córdoba (SdE),Vélez Sarsfield,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 2,Rosario Central,Unión,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-21,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 2,Banfield,Gimnasia y Esgrima (LP),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-27,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Defensa y Justicia,Patronato,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-27,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Racing Club,Godoy Cruz,6,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-27,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Boca Juniors,Huracán,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-27,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,River Plate,Arsenal,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Newell's Old Boys,Central Córdoba (SdE),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Argentinos Juniors,Independiente,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Vélez Sarsfield,Estudiantes (LP),2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Colón,Banfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-28,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Gimnasia y Esgrima (LP),Talleres (C),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Aldosivi,Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 3,Unión,Lanús,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2020-12-29,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 3,Atlético Tucumán,San Lorenzo,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-02,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Rosario Central,Defensa y Justicia,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-02,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Boca Juniors,River Plate,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-03,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Independiente,Arsenal,3,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-03,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Newell's Old Boys,Vélez Sarsfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-03,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Patronato,Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-03,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Central Córdoba (SdE),Racing Club,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-04,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Aldosivi,Unión,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-04,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,San Lorenzo,Gimnasia y Esgrima (LP),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-04,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Talleres (C),Banfield,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Godoy Cruz,Estudiantes (LP),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 4,Huracán,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-05,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 4,Atlético Tucumán,Colón,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Lanús,Rosario Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Unión,Patronato,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Racing Club,Newell's Old Boys,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Vélez Sarsfield,Godoy Cruz,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Argentinos Juniors,Boca Juniors,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-09,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,River Plate,Independiente,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-10,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Arsenal,Huracán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-10,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Banfield,San Lorenzo,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-10,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Colón,Talleres (C),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-10,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Gimnasia y Esgrima (LP),Atlético Tucumán,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-11,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo B – Fecha 5,Estudiantes (LP),Central Córdoba (SdE),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-14,2020,copa-de-la-liga,Copa Diego Maradona 2020,Grupo A – Fecha 5,Defensa y Justicia,Aldosivi,4,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-16,2020,copa-de-la-liga,Copa Diego Maradona 2020,Final Fase Complementación,Rosario Central,Vélez Sarsfield,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-01-17,2020,copa-de-la-liga,Copa Diego Maradona 2020,Final,Boca Juniors,Banfield,1,1,5,3,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-02-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,Banfield,Racing Club,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,Central Córdoba (SdE),Colón,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Unión,Atlético Tucumán,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,Aldosivi,Godoy Cruz,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Talleres (C),Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Vélez Sarsfield,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,San Lorenzo,Arsenal,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-14,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Defensa y Justicia,Huracán,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-14,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Boca Juniors,Gimnasia y Esgrima (LP),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-14,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,Estudiantes (LP),River Plate,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-15,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 1,Rosario Central,Argentinos Juniors,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-15,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 1,Independiente,Lanús,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-19,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Gimnasia y Esgrima (LP),Talleres (C),3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-19,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,Arsenal,Banfield,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,Godoy Cruz,Estudiantes (LP),0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Lanús,Defensa y Justicia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,Racing Club,Aldosivi,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,River Plate,Rosario Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,Argentinos Juniors,Platense,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Sarmiento (J),Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Patronato,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Newell's Old Boys,Boca Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-22,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 2,Atlético Tucumán,Central Córdoba (SdE),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-22,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 2,Huracán,Unión,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-22,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 2,Colón,San Lorenzo,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,Aldosivi,Arsenal,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Defensa y Justicia,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-26,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 3,Argentinos Juniors,Vélez Sarsfield,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,Banfield,Colón,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Talleres (C),Newell's Old Boys,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Independiente,Gimnasia y Esgrima (LP),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,San Lorenzo,Central Córdoba (SdE),0,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,Platense,River Plate,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,Estudiantes (LP),Racing Club,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-02-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Boca Juniors,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-01,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Unión,Lanús,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-01,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 3,Atlético Tucumán,Huracán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-01,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 3,Rosario Central,Godoy Cruz,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-05,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Newell's Old Boys,Independiente,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-05,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,Central Córdoba (SdE),Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-06,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,Godoy Cruz,Platense,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-06,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Sarmiento (J),Talleres (C),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-06,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,Colón,Aldosivi,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-06,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Lanús,Atlético Tucumán,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-06,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 4,San Lorenzo,Huracán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-07,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,Arsenal,Estudiantes (LP),0,5,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-07,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Gimnasia y Esgrima (LP),Defensa y Justicia,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-07,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Patronato,Unión,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-07,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 4,Vélez Sarsfield,Boca Juniors,1,7,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,Racing Club,Rosario Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 4,River Plate,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-10,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 1,Platense,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Aldosivi,Central Córdoba (SdE),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Huracán,Lanús,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Unión,Gimnasia y Esgrima (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Platense,Racing Club,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Talleres (C),Vélez Sarsfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Argentinos Juniors,Godoy Cruz,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Defensa y Justicia,Newell's Old Boys,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-13,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Estudiantes (LP),Colón,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-14,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 5,Boca Juniors,River Plate,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-14,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Banfield,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-15,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Atlético Tucumán,Patronato,4,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-15,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 5,Rosario Central,Arsenal,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-15,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 5,Independiente,Sarmiento (J),6,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-19,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Newell's Old Boys,Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-19,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,Central Córdoba (SdE),Estudiantes (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Gimnasia y Esgrima (LP),Atlético Tucumán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Patronato,Huracán,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-20,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 6,Banfield,Lanús,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Vélez Sarsfield,Independiente,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-20,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,Godoy Cruz,River Plate,1,6,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Sarmiento (J),Defensa y Justicia,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,Colón,Rosario Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,San Lorenzo,Aldosivi,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-21,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 6,Boca Juniors,Talleres (C),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-22,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,Arsenal,Platense,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-22,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 6,Racing Club,Argentinos Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Lanús,Patronato,4,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Unión,Sarmiento (J),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,Platense,Colón,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,Aldosivi,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,Argentinos Juniors,Arsenal,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-27,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,Rosario Central,Central Córdoba (SdE),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-28,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 7,Talleres (C),Godoy Cruz,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Defensa y Justicia,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,River Plate,Racing Club,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-28,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Independiente,Boca Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-29,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 7,Estudiantes (LP),San Lorenzo,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-29,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Atlético Tucumán,Newell's Old Boys,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-29,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 7,Huracán,Gimnasia y Esgrima (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-03-31,2020,copa-de-la-liga,Copa Diego Maradona 2020,Partido Clasificatorio a la Copa Sudamericana 2022,Banfield,Vélez Sarsfield,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2020
+2021-04-02,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 8,Patronato,Aldosivi,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,San Lorenzo,Rosario Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,Central Córdoba (SdE),Platense,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Talleres (C),Independiente,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Gimnasia y Esgrima (LP),Lanús,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Sarmiento (J),Atlético Tucumán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Boca Juniors,Defensa y Justicia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,Arsenal,River Plate,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-04,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Newell's Old Boys,Huracán,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-04,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,Colón,Argentinos Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-04,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 8,Vélez Sarsfield,Unión,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-04,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,Racing Club,Godoy Cruz,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-05,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 8,Banfield,Estudiantes (LP),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,Platense,San Lorenzo,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-10,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,Estudiantes (LP),Aldosivi,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-10,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Defensa y Justicia,Talleres (C),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-10,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 9,Racing Club,Independiente,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,Godoy Cruz,Arsenal,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,Argentinos Juniors,Central Córdoba (SdE),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Patronato,Gimnasia y Esgrima (LP),4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,Rosario Central,Banfield,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Unión,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-11,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 9,River Plate,Colón,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Huracán,Sarmiento (J),3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Lanús,Newell's Old Boys,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-12,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 9,Atlético Tucumán,Vélez Sarsfield,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-16,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Talleres (C),Unión,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-16,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,Aldosivi,Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-16,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Vélez Sarsfield,Huracán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-16,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,Central Córdoba (SdE),River Plate,0,5,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-17,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Sarmiento (J),Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-17,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,San Lorenzo,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-17,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Boca Juniors,Atlético Tucumán,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-17,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Newell's Old Boys,Patronato,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-18,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,Arsenal,Racing Club,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-18,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 10,Estudiantes (LP),Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-18,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 10,Independiente,Defensa y Justicia,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-18,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,Colón,Godoy Cruz,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-19,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 10,Banfield,Platense,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-23,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,Godoy Cruz,Central Córdoba (SdE),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-24,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Patronato,Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-24,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,Argentinos Juniors,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-24,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Huracán,Boca Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-24,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Unión,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Lanús,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 11,Defensa y Justicia,Arsenal,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,Racing Club,Colón,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,River Plate,San Lorenzo,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Atlético Tucumán,Talleres (C),2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-25,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,Rosario Central,Estudiantes (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 11,Platense,Aldosivi,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-26,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 11,Gimnasia y Esgrima (LP),Newell's Old Boys,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-30,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Vélez Sarsfield,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-04-30,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,Colón,Arsenal,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Boca Juniors,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Defensa y Justicia,Unión,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Independiente,Atlético Tucumán,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,San Lorenzo,Godoy Cruz,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Talleres (C),Huracán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,Banfield,River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,Aldosivi,Argentinos Juniors,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,Central Córdoba (SdE),Racing Club,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-02,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 12,Rosario Central,Newell's Old Boys,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 12,Sarmiento (J),Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-03,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 12,Estudiantes (LP),Platense,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,Godoy Cruz,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Atlético Tucumán,Defensa y Justicia,5,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Gimnasia y Esgrima (LP),Vélez Sarsfield,0,5,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-08,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Patronato,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,Arsenal,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,Argentinos Juniors,Estudiantes (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,Platense,Rosario Central,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,Racing Club,San Lorenzo,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona A – Fecha 13,River Plate,Aldosivi,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Interzonal – Fecha 13,Colón,Unión,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Huracán,Independiente,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Lanús,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-09,2021,copa-de-la-liga,Copa de la Liga 2021,Zona B – Fecha 13,Newell's Old Boys,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-11,2021,copa-de-la-liga,Copa de la Liga 2021,Cuartos,Estudiantes (LP),Independiente,0,0,1,4,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-15,2021,copa-de-la-liga,Copa de la Liga 2021,Cuartos,Colón,Talleres (C),1,1,5,3,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-16,2021,copa-de-la-liga,Copa de la Liga 2021,Cuartos,Vélez Sarsfield,Racing Club,0,0,2,4,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-16,2021,copa-de-la-liga,Copa de la Liga 2021,Cuartos,Boca Juniors,River Plate,1,1,4,2,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-31,2021,copa-de-la-liga,Copa de la Liga 2021,Semifinales,Racing Club,Boca Juniors,0,0,4,2,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-05-31,2021,copa-de-la-liga,Copa de la Liga 2021,Semifinales,Colón,Independiente,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2021-06-04,2021,copa-de-la-liga,Copa de la Liga 2021,Final,Colón,Racing Club,3,0,,,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2021
+2022-02-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Patronato,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Sarmiento (J),Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Central Córdoba (SdE),Barracas Central,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Newell's Old Boys,Defensa y Justicia,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Arsenal,Rosario Central,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Godoy Cruz,Tigre,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Vélez Sarsfield,Aldosivi,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Banfield,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Huracán,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Unión,River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Estudiantes (LP),Independiente,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Racing Club,Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 1,Platense,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 1,Boca Juniors,Colón,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Argentinos Juniors,Newell's Old Boys,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Independiente,Arsenal,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Rosario Central,Vélez Sarsfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Huracán,Estudiantes (LP),2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Lanús,Barracas Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Tigre,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Aldosivi,Boca Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,River Plate,Patronato,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 2,Colón,Godoy Cruz,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Gimnasia y Esgrima (LP),San Lorenzo,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Defensa y Justicia,Racing Club,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Sarmiento (J),Banfield,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Atlético Tucumán,Platense,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 2,Talleres (C),Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Arsenal,Huracán,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Estudiantes (LP),Lanús,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Vélez Sarsfield,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Platense,Sarmiento (J),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Boca Juniors,Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Newell's Old Boys,River Plate,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Barracas Central,Tigre,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Banfield,Gimnasia y Esgrima (LP),4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Godoy Cruz,Aldosivi,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,San Lorenzo,Defensa y Justicia,3,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-22,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Patronato,Talleres (C),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-22,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Unión,Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-22,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 3,Central Córdoba (SdE),Colón,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-22,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 3,Racing Club,Argentinos Juniors,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-24,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Huracán,Vélez Sarsfield,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-25,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Defensa y Justicia,Gimnasia y Esgrima (LP),3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-25,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Platense,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-26,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Colón,Barracas Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-26,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Rosario Central,Godoy Cruz,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-26,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Aldosivi,Central Córdoba (SdE),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-26,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Independiente,Boca Juniors,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-27,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Estudiantes (LP),Arsenal,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-27,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Sarmiento (J),Unión,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-27,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,River Plate,Racing Club,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-27,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Argentinos Juniors,San Lorenzo,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-28,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Talleres (C),Newell's Old Boys,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-02-28,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 4,Lanús,Tigre,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 4,Atlético Tucumán,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-03,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Central Córdoba (SdE),Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-04,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Unión,Platense,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-04,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Barracas Central,Aldosivi,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-04,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Gimnasia y Esgrima (LP),Argentinos Juniors,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-05,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,San Lorenzo,River Plate,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-05,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Patronato,Sarmiento (J),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-05,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Racing Club,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Banfield,Defensa y Justicia,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 5,Newell's Old Boys,Atlético Tucumán,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Boca Juniors,Huracán,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Vélez Sarsfield,Estudiantes (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Godoy Cruz,Independiente,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Arsenal,Lanús,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 5,Tigre,Colón,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Arsenal,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Platense,Patronato,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Aldosivi,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Huracán,Godoy Cruz,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Rosario Central,Barracas Central,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Sarmiento (J),Newell's Old Boys,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-12,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Talleres (C),San Lorenzo,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Lanús,Colón,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Unión,Banfield,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,River Plate,Gimnasia y Esgrima (LP),4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-13,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Estudiantes (LP),Boca Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-14,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Atlético Tucumán,Racing Club,0,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-14,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 6,Argentinos Juniors,Defensa y Justicia,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-14,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 6,Independiente,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-18,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Aldosivi,Patronato,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-18,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Tigre,Platense,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-18,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Barracas Central,Sarmiento (J),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-19,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Lanús,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-19,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,San Lorenzo,Huracán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-19,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Colón,Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-19,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Independiente,Racing Club,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-20,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Rosario Central,Newell's Old Boys,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-20,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Gimnasia y Esgrima (LP),Estudiantes (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-20,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,River Plate,Boca Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-21,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Defensa y Justicia,Arsenal,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-21,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Argentinos Juniors,Vélez Sarsfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-22,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Atlético Tucumán,Central Córdoba (SdE),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-22,2022,copa-de-la-liga,Copa de la Liga 2022,Interzonal – Fecha 7,Talleres (C),Godoy Cruz,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-03-31,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Colón,Aldosivi,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Gimnasia y Esgrima (LP),Talleres (C),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Central Córdoba (SdE),Huracán,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Patronato,Unión,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Banfield,Argentinos Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-01,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Barracas Central,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Racing Club,Sarmiento (J),4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Godoy Cruz,Estudiantes (LP),3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Vélez Sarsfield,Lanús,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Defensa y Justicia,River Plate,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Boca Juniors,Arsenal,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-03,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,San Lorenzo,Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-03,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 8,Newell's Old Boys,Platense,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-03,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 8,Tigre,Rosario Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Arsenal,Godoy Cruz,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Atlético Tucumán,Gimnasia y Esgrima (LP),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Rosario Central,Colón,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Sarmiento (J),San Lorenzo,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Unión,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Talleres (C),Defensa y Justicia,1,5,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Independiente,Tigre,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Vélez Sarsfield,Boca Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Estudiantes (LP),Central Córdoba (SdE),5,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Patronato,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,Platense,Racing Club,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-10,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 9,River Plate,Argentinos Juniors,4,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Huracán,Barracas Central,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-11,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 9,Lanús,Aldosivi,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-14,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Gimnasia y Esgrima (LP),Sarmiento (J),1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Tigre,Huracán,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Aldosivi,Rosario Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Central Córdoba (SdE),Arsenal,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-15,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Newell's Old Boys,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,San Lorenzo,Platense,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Colón,Independiente,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Barracas Central,Estudiantes (LP),1,6,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-16,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Racing Club,Unión,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Defensa y Justicia,Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Godoy Cruz,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Argentinos Juniors,Talleres (C),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 10,Boca Juniors,Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-17,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 10,Banfield,River Plate,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Arsenal,Barracas Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Unión,San Lorenzo,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Estudiantes (LP),Tigre,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Huracán,Colón,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Independiente,Aldosivi,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-19,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Platense,Gimnasia y Esgrima (LP),0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Newell's Old Boys,Banfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Patronato,Racing Club,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Vélez Sarsfield,Central Córdoba (SdE),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Lanús,Rosario Central,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Talleres (C),River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-20,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 11,Boca Juniors,Godoy Cruz,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Sarmiento (J),Defensa y Justicia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-21,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 11,Atlético Tucumán,Argentinos Juniors,2,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-22,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Colón,Estudiantes (LP),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,Gimnasia y Esgrima (LP),Unión,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,San Lorenzo,Patronato,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Rosario Central,Independiente,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Central Córdoba (SdE),Boca Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,Banfield,Talleres (C),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-23,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Barracas Central,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-24,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,Racing Club,Newell's Old Boys,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-24,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,River Plate,Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-24,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,Defensa y Justicia,Platense,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-24,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Godoy Cruz,Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-25,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Tigre,Arsenal,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-25,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 12,Aldosivi,Huracán,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-25,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 12,Argentinos Juniors,Sarmiento (J),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-27,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Newell's Old Boys,San Lorenzo,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-29,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Estudiantes (LP),Aldosivi,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-29,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Patronato,Gimnasia y Esgrima (LP),0,6,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Atlético Tucumán,Talleres (C),3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Racing Club,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Vélez Sarsfield,Tigre,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Arsenal,Colón,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Boca Juniors,Barracas Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Lanús,Independiente,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-04-30,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Sarmiento (J),River Plate,0,7,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Godoy Cruz,Central Córdoba (SdE),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Unión,Defensa y Justicia,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 13,Huracán,Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-02,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 13,Platense,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,San Lorenzo,Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-06,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Barracas Central,Godoy Cruz,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Aldosivi,Arsenal,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Independiente,Huracán,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Tigre,Boca Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-07,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Rosario Central,Estudiantes (LP),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,Argentinos Juniors,Unión,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,Defensa y Justicia,Patronato,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,Gimnasia y Esgrima (LP),Newell's Old Boys,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,Talleres (C),Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-08,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,River Plate,Platense,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Central Córdoba (SdE),Lanús,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona B – Fecha 14,Colón,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-09,2022,copa-de-la-liga,Copa de la Liga 2022,Zona A – Fecha 14,Banfield,Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-10,2022,copa-de-la-liga,Copa de la Liga 2022,Cuartos,Racing Club,Aldosivi,5,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-10,2022,copa-de-la-liga,Copa de la Liga 2022,Cuartos,Boca Juniors,Defensa y Justicia,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-11,2022,copa-de-la-liga,Copa de la Liga 2022,Cuartos,Estudiantes (LP),Argentinos Juniors,1,1,3,4,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-11,2022,copa-de-la-liga,Copa de la Liga 2022,Cuartos,River Plate,Tigre,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-14,2022,copa-de-la-liga,Copa de la Liga 2022,Semifinales,Racing Club,Boca Juniors,0,0,5,6,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-15,2022,copa-de-la-liga,Copa de la Liga 2022,Semifinales,Tigre,Argentinos Juniors,1,1,3,1,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2022-05-22,2022,copa-de-la-liga,Copa de la Liga 2022,Final,Boca Juniors,Tigre,3,0,,,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2022
+2023-08-17,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Belgrano,Estudiantes (LP),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-18,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Unión,Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-18,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Boca Juniors,Platense,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Independiente,Colón,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Gimnasia y Esgrima (LP),Talleres (C),0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Vélez Sarsfield,Barracas Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Arsenal,Instituto,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Sarmiento (J),Tigre,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Rosario Central,Atlético Tucumán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Lanús,San Lorenzo,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Argentinos Juniors,River Plate,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 1,Huracán,Banfield,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Newell's Old Boys,Central Córdoba (SdE),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Arsenal,Argentinos Juniors,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Colón,Gimnasia y Esgrima (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,San Lorenzo,Belgrano,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Estudiantes (LP),Unión,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Newell's Old Boys,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Talleres (C),Huracán,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Tigre,Racing Club,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Godoy Cruz,Central Córdoba (SdE),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Platense,Defensa y Justicia,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 2,Sarmiento (J),Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Independiente,Vélez Sarsfield,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,River Plate,Barracas Central,5,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-28,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Banfield,Rosario Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-08-28,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 2,Atlético Tucumán,Instituto,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-01,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Central Córdoba (SdE),Platense,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-02,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Gimnasia y Esgrima (LP),Independiente,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-02,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Lanús,Godoy Cruz,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-02,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Belgrano,Newell's Old Boys,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-02,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Huracán,Colón,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-02,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Vélez Sarsfield,River Plate,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Defensa y Justicia,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Instituto,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Argentinos Juniors,Atlético Tucumán,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Rosario Central,Talleres (C),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Boca Juniors,Tigre,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Racing Club,Estudiantes (LP),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-04,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 3,Barracas Central,Arsenal,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-04,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 3,Unión,San Lorenzo,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-11,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 1,Defensa y Justicia,Godoy Cruz,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-13,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Gimnasia y Esgrima (LP),Vélez Sarsfield,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-13,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Sarmiento (J),Central Córdoba (SdE),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-14,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Platense,Lanús,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-14,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Independiente,Huracán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-15,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Tigre,Estudiantes (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-15,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Defensa y Justicia,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-15,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Banfield,Argentinos Juniors,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-15,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Colón,Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Newell's Old Boys,Unión,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,San Lorenzo,Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Atlético Tucumán,Barracas Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,Talleres (C),Instituto,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-17,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 4,Godoy Cruz,Belgrano,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-17,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 4,River Plate,Arsenal,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-18,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Lanús,Sarmiento (J),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Central Córdoba (SdE),Boca Juniors,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Huracán,Gimnasia y Esgrima (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Rosario Central,Independiente,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Barracas Central,Banfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Defensa y Justicia,Tigre,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Estudiantes (LP),San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Vélez Sarsfield,Arsenal,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Instituto,Colón,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Racing Club,Newell's Old Boys,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Belgrano,Platense,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 5,Unión,Godoy Cruz,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,Argentinos Juniors,Talleres (C),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-21,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 5,River Plate,Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Gimnasia y Esgrima (LP),Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Boca Juniors,Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Central Córdoba (SdE),Defensa y Justicia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Huracán,Vélez Sarsfield,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Independiente,Instituto,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Newell's Old Boys,Estudiantes (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Tigre,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Banfield,River Plate,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Platense,Unión,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Sarmiento (J),Belgrano,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Colón,Argentinos Juniors,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 6,Godoy Cruz,Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Atlético Tucumán,Arsenal,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 6,Talleres (C),Barracas Central,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-29,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Tigre,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-30,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Arsenal,Defensa y Justicia,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-30,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,San Lorenzo,Huracán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-30,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Rosario Central,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-30,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Racing Club,Independiente,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-09-30,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Banfield,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-01,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Boca Juniors,River Plate,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-01,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Colón,Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-01,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Estudiantes (LP),Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-01,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Talleres (C),Belgrano,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-02,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Barracas Central,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-02,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Godoy Cruz,Instituto,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-02,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Atlético Tucumán,Central Córdoba (SdE),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-02,2023,copa-de-la-liga,Copa de la Liga 2023,Interzonal – Fecha 7,Platense,Argentinos Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-06,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Rosario Central,Huracán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-07,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,San Lorenzo,Newell's Old Boys,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-07,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Estudiantes (LP),Godoy Cruz,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-07,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Lanús,Defensa y Justicia,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-07,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Argentinos Juniors,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-07,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Central Córdoba (SdE),Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-08,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Instituto,Gimnasia y Esgrima (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-08,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Unión,Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-08,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,River Plate,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-08,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Racing Club,Platense,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-09,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Arsenal,Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-09,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Barracas Central,Colón,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-09,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 8,Vélez Sarsfield,Atlético Tucumán,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-10,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 8,Belgrano,Boca Juniors,4,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Banfield,Atlético Tucumán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Central Córdoba (SdE),Lanús,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-16,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Defensa y Justicia,Belgrano,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-18,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Platense,Estudiantes (LP),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-18,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Independiente,Barracas Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Gimnasia y Esgrima (LP),Argentinos Juniors,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Godoy Cruz,San Lorenzo,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Colón,River Plate,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Rosario Central,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-19,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Sarmiento (J),Racing Club,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Tigre,Newell's Old Boys,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Huracán,Instituto,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 9,Talleres (C),Arsenal,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-20,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 9,Boca Juniors,Unión,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Estudiantes (LP),Sarmiento (J),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-23,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Vélez Sarsfield,Banfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Barracas Central,Gimnasia y Esgrima (LP),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Unión,Defensa y Justicia,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Racing Club,Boca Juniors,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Argentinos Juniors,Huracán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-24,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Instituto,Rosario Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Arsenal,Colón,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,Atlético Tucumán,Talleres (C),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Belgrano,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 10,River Plate,Independiente,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,San Lorenzo,Platense,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Lanús,Tigre,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 10,Newell's Old Boys,Godoy Cruz,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-28,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Boca Juniors,Estudiantes (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-28,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Instituto,Vélez Sarsfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-29,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Colón,Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-29,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Rosario Central,Argentinos Juniors,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-29,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Gimnasia y Esgrima (LP),River Plate,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-29,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Independiente,Arsenal,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-30,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Talleres (C),Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-30,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Lanús,Belgrano,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-30,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Sarmiento (J),San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-30,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 11,Huracán,Barracas Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-30,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Platense,Newell's Old Boys,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-31,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Tigre,Godoy Cruz,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-10-31,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Central Córdoba (SdE),Unión,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-01,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 11,Defensa y Justicia,Racing Club,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Arsenal,Gimnasia y Esgrima (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-03,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,River Plate,Huracán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-04,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Argentinos Juniors,Instituto,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-04,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Atlético Tucumán,Independiente,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-05,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Vélez Sarsfield,Talleres (C),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-05,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Unión,Lanús,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-05,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Racing Club,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-05,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Estudiantes (LP),Defensa y Justicia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-05,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Newell's Old Boys,Sarmiento (J),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-06,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Barracas Central,Rosario Central,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-06,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Godoy Cruz,Platense,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-06,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 12,Banfield,Colón,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-06,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,Belgrano,Tigre,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-08,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 12,San Lorenzo,Boca Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-10,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Central Córdoba (SdE),Estudiantes (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-10,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Gimnasia y Esgrima (LP),Atlético Tucumán,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-11,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Argentinos Juniors,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-11,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Rosario Central,River Plate,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-11,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Lanús,Racing Club,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-11,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Huracán,Arsenal,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Colón,Talleres (C),3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Defensa y Justicia,San Lorenzo,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Boca Juniors,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Tigre,Platense,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Belgrano,Unión,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-12,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Independiente,Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-13,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 13,Sarmiento (J),Godoy Cruz,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-13,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 13,Instituto,Barracas Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Banfield,Gimnasia y Esgrima (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Platense,Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Unión,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-25,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Vélez Sarsfield,Colón,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Arsenal,Rosario Central,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Atlético Tucumán,Huracán,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,River Plate,Instituto,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Talleres (C),Independiente,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-26,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Godoy Cruz,Boca Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Estudiantes (LP),Lanús,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,San Lorenzo,Central Córdoba (SdE),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Newell's Old Boys,Defensa y Justicia,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-27,2023,copa-de-la-liga,Copa de la Liga 2023,Zona B – Fecha 14,Racing Club,Belgrano,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-11-28,2023,copa-de-la-liga,Copa de la Liga 2023,Zona A – Fecha 14,Barracas Central,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-01,2023,copa-de-la-liga,Copa de la Liga 2023,Desempate del vigésimo sexto puesto,Gimnasia y Esgrima (LP),Colón,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-02,2023,copa-de-la-liga,Copa de la Liga 2023,Cuartos,Huracán,Platense,1,1,2,4,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-02,2023,copa-de-la-liga,Copa de la Liga 2023,Cuartos,Godoy Cruz,Banfield,0,0,5,3,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-03,2023,copa-de-la-liga,Copa de la Liga 2023,Cuartos,River Plate,Belgrano,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-03,2023,copa-de-la-liga,Copa de la Liga 2023,Cuartos,Racing Club,Rosario Central,2,2,6,7,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-09,2023,copa-de-la-liga,Copa de la Liga 2023,Semifinales,Platense,Godoy Cruz,1,1,6,5,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-09,2023,copa-de-la-liga,Copa de la Liga 2023,Semifinales,Rosario Central,River Plate,0,0,2,0,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2023-12-16,2023,copa-de-la-liga,Copa de la Liga 2023,Final,Platense,Rosario Central,0,1,,,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2023
+2024-01-25,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Instituto,Deportivo Riestra,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-25,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Tigre,Sarmiento (J),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-25,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Atlético Tucumán,Rosario Central,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-25,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Central Córdoba (SdE),Newell's Old Boys,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-26,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Barracas Central,Vélez Sarsfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-26,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Talleres (C),Gimnasia y Esgrima (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-26,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Banfield,Huracán,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-26,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,Independiente Rivadavia,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-27,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,San Lorenzo,Lanús,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-27,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Platense,Boca Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-27,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Racing Club,Unión,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-28,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Godoy Cruz,Defensa y Justicia,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-28,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 1,River Plate,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-28,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 1,Estudiantes (LP),Belgrano,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Instituto,Atlético Tucumán,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Huracán,Talleres (C),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Gimnasia y Esgrima (LP),Independiente Rivadavia,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Rosario Central,Banfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Lanús,Newell's Old Boys,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Vélez Sarsfield,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Argentinos Juniors,Deportivo Riestra,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Defensa y Justicia,Platense,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Belgrano,San Lorenzo,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Racing Club,Tigre,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-01-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 2,Barracas Central,River Plate,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Boca Juniors,Sarmiento (J),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Central Córdoba (SdE),Godoy Cruz,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 2,Unión,Estudiantes (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Independiente,Gimnasia y Esgrima (LP),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Independiente Rivadavia,Huracán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Talleres (C),Rosario Central,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-04,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Deportivo Riestra,Barracas Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-04,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,River Plate,Vélez Sarsfield,5,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-04,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Platense,Central Córdoba (SdE),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-04,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Newell's Old Boys,Belgrano,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Godoy Cruz,Lanús,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,San Lorenzo,Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Tigre,Boca Juniors,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Estudiantes (LP),Racing Club,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Banfield,Instituto,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 3,Sarmiento (J),Defensa y Justicia,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 3,Atlético Tucumán,Argentinos Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-08,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Rosario Central,Independiente Rivadavia,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-08,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Huracán,Independiente,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Estudiantes (LP),Tigre,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Unión,Newell's Old Boys,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Racing Club,San Lorenzo,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Vélez Sarsfield,Gimnasia y Esgrima (LP),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Argentinos Juniors,Banfield,4,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Boca Juniors,Defensa y Justicia,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Belgrano,Godoy Cruz,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Central Córdoba (SdE),Sarmiento (J),3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Deportivo Riestra,River Plate,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 4,Lanús,Platense,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Barracas Central,Atlético Tucumán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-12,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 4,Instituto,Talleres (C),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-12,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Newell's Old Boys,Racing Club,0,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,San Lorenzo,Estudiantes (LP),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Gimnasia y Esgrima (LP),Huracán,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Godoy Cruz,Unión,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Independiente,Rosario Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Sarmiento (J),Lanús,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Tigre,Defensa y Justicia,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Banfield,Barracas Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Boca Juniors,Central Córdoba (SdE),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Atlético Tucumán,River Plate,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Deportivo Riestra,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 5,Platense,Belgrano,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Independiente Rivadavia,Instituto,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 5,Talleres (C),Argentinos Juniors,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,San Lorenzo,Tigre,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Racing Club,Godoy Cruz,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Rosario Central,Gimnasia y Esgrima (LP),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-18,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Instituto,Independiente,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-18,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Vélez Sarsfield,Huracán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-18,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,River Plate,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-18,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Lanús,Boca Juniors,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Deportivo Riestra,Atlético Tucumán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Barracas Central,Talleres (C),2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Estudiantes (LP),Newell's Old Boys,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Belgrano,Sarmiento (J),4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Unión,Platense,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-20,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 6,Argentinos Juniors,Independiente Rivadavia,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-20,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 6,Defensa y Justicia,Central Córdoba (SdE),1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-24,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Independiente,Racing Club,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-24,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Belgrano,Talleres (C),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-24,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Huracán,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-24,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Sarmiento (J),Barracas Central,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-24,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Unión,Independiente Rivadavia,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-25,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,River Plate,Boca Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-25,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Gimnasia y Esgrima (LP),Estudiantes (LP),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-25,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Newell's Old Boys,Rosario Central,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-25,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Lanús,Banfield,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-25,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Instituto,Godoy Cruz,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-26,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Defensa y Justicia,Deportivo Riestra,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-26,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Argentinos Juniors,Platense,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-26,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Vélez Sarsfield,Tigre,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-26,2024,copa-de-la-liga,Copa de la Liga 2024,Interzonal – Fecha 7,Central Córdoba (SdE),Atlético Tucumán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Gimnasia y Esgrima (LP),Instituto,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Huracán,Rosario Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-02-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Independiente Rivadavia,Barracas Central,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Tigre,Central Córdoba (SdE),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Banfield,Deportivo Riestra,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Platense,Racing Club,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-02,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Sarmiento (J),Unión,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-02,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Atlético Tucumán,Vélez Sarsfield,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-02,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Independiente,Argentinos Juniors,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-02,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 8,Talleres (C),River Plate,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Defensa y Justicia,Lanús,0,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Godoy Cruz,Estudiantes (LP),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Boca Juniors,Belgrano,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-03,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 8,Newell's Old Boys,San Lorenzo,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-04,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Instituto,Huracán,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Barracas Central,Independiente,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Racing Club,Sarmiento (J),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Vélez Sarsfield,Rosario Central,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Argentinos Juniors,Gimnasia y Esgrima (LP),2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Estudiantes (LP),Platense,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Unión,Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Atlético Tucumán,Banfield,0,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,River Plate,Independiente Rivadavia,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 9,Deportivo Riestra,Talleres (C),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Lanús,Central Córdoba (SdE),0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Belgrano,Defensa y Justicia,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,Newell's Old Boys,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Gimnasia y Esgrima (LP),Barracas Central,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Sarmiento (J),Estudiantes (LP),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Independiente,River Plate,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Platense,San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-09,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Rosario Central,Instituto,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Godoy Cruz,Newell's Old Boys,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Huracán,Argentinos Juniors,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Defensa y Justicia,Unión,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Talleres (C),Atlético Tucumán,4,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-10,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Boca Juniors,Racing Club,4,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Tigre,Lanús,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Independiente Rivadavia,Deportivo Riestra,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-11,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 10,Banfield,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-12,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 10,Central Córdoba (SdE),Belgrano,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Deportivo Riestra,Independiente,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Newell's Old Boys,Platense,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,San Lorenzo,Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Racing Club,Defensa y Justicia,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Atlético Tucumán,Independiente Rivadavia,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Vélez Sarsfield,Instituto,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Barracas Central,Huracán,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Godoy Cruz,Tigre,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,River Plate,Gimnasia y Esgrima (LP),3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Banfield,Talleres (C),0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Estudiantes (LP),Boca Juniors,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-18,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Unión,Central Córdoba (SdE),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-19,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 11,Argentinos Juniors,Rosario Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-20,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 11,Belgrano,Lanús,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-21,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 9,San Lorenzo,Godoy Cruz,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-27,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Lanús,Unión,2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-28,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Rosario Central,Barracas Central,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-28,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Instituto,Argentinos Juniors,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Defensa y Justicia,Estudiantes (LP),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Tigre,Belgrano,1,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-29,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Huracán,River Plate,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Boca Juniors,San Lorenzo,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Central Córdoba (SdE),Racing Club,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-30,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Talleres (C),Vélez Sarsfield,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Gimnasia y Esgrima (LP),Deportivo Riestra,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Sarmiento (J),Newell's Old Boys,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Independiente,Atlético Tucumán,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-03-31,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 12,Independiente Rivadavia,Banfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-01,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 12,Platense,Godoy Cruz,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Vélez Sarsfield,Argentinos Juniors,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-05,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Banfield,Independiente,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Newell's Old Boys,Boca Juniors,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Estudiantes (LP),Central Córdoba (SdE),5,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,San Lorenzo,Defensa y Justicia,0,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Talleres (C),Independiente Rivadavia,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-06,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Unión,Belgrano,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Atlético Tucumán,Gimnasia y Esgrima (LP),3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Barracas Central,Instituto,3,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Racing Club,Lanús,2,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-07,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,River Plate,Rosario Central,2,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-08,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 13,Deportivo Riestra,Huracán,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-08,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Godoy Cruz,Sarmiento (J),1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-08,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 13,Platense,Tigre,3,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Tigre,Unión,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-13,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Huracán,Atlético Tucumán,4,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Sarmiento (J),Platense,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Gimnasia y Esgrima (LP),Banfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-14,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Central Córdoba (SdE),San Lorenzo,0,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Argentinos Juniors,Barracas Central,3,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Independiente,Talleres (C),2,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Independiente Rivadavia,Vélez Sarsfield,0,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-15,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Instituto,River Plate,1,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Belgrano,Racing Club,0,4,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Boca Juniors,Godoy Cruz,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Defensa y Justicia,Newell's Old Boys,1,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-16,2024,copa-de-la-liga,Copa de la Liga 2024,Zona B – Fecha 14,Lanús,Estudiantes (LP),1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-17,2024,copa-de-la-liga,Copa de la Liga 2024,Zona A – Fecha 14,Rosario Central,Deportivo Riestra,1,1,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-20,2024,copa-de-la-liga,Copa de la Liga 2024,Cuartos,Argentinos Juniors,Defensa y Justicia,1,1,3,2,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-20,2024,copa-de-la-liga,Copa de la Liga 2024,Cuartos,Estudiantes (LP),Barracas Central,3,0,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-20,2024,copa-de-la-liga,Copa de la Liga 2024,Cuartos,Godoy Cruz,Vélez Sarsfield,1,2,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-21,2024,copa-de-la-liga,Copa de la Liga 2024,Cuartos,River Plate,Boca Juniors,2,3,,,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-28,2024,copa-de-la-liga,Copa de la Liga 2024,Semifinales,Argentinos Juniors,Vélez Sarsfield,0,0,2,4,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-04-30,2024,copa-de-la-liga,Copa de la Liga 2024,Semifinales,Estudiantes (LP),Boca Juniors,1,1,3,1,,,0,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
+2024-05-05,2024,copa-de-la-liga,Copa de la Liga 2024,Final,Estudiantes (LP),Vélez Sarsfield,1,1,4,3,,,1,https://es.wikipedia.org/wiki/Copa_de_la_Liga_Profesional_2024
