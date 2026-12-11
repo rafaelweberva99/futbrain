@@ -5,7 +5,7 @@ import { listClubs } from "@/lib/repo/teams.ts";
 import { RegisterForm } from "./RegisterForm.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Crear carnet · GaleríaStats" };
+export const metadata = { title: "Crear carnet" };
 
 export default async function RegisterPage() {
   if (await currentUser()) redirect("/carnet");

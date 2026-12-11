@@ -41,6 +41,9 @@ export type Copy = {
   noCarnet: string;
   goRegister: string;
   profileNote: string;
+  /** Errores al marcar un partido. */
+  onlyOwnClub: string;
+  notPlayedYet: string;
   /** «Puedes» / «Podés» (cambiar la visibilidad del carnet). */
   canChange: string;
   verdicts: Record<VerdictKey, { label: string; description: string }>;
@@ -48,6 +51,9 @@ export type Copy = {
 
 export type SiteConfig = {
   country: SiteCountry;
+  /** Nombre del sitio y las iniciales del logo. */
+  brand: string;
+  brandMark: string;
   locale: string;
   description: string;
   /** «del fútbol chileno», para la portada. */
@@ -90,6 +96,8 @@ const CL_COPY: Copy = {
   noCarnet: "¿No tienes carnet?",
   goRegister: "Créalo",
   canChange: "Puedes",
+  onlyOwnClub: "Solo puedes marcar partidos de tu club.",
+  notPlayedYet: "No puedes marcar un partido que aún no se juega.",
   profileNote: "Si cambias de club, solo se contarán los partidos marcados que involucren a tu nuevo club.",
   verdicts: {
     "sin-datos": {
@@ -158,6 +166,8 @@ const AR_COPY: Copy = {
   noCarnet: "¿No tenés carnet?",
   goRegister: "Sacalo",
   canChange: "Podés",
+  onlyOwnClub: "Solo podés marcar partidos de tu club.",
+  notPlayedYet: "No podés marcar un partido que todavía no se jugó.",
   profileNote: "De club no se cambia. Pero si igual lo hacés, solo se van a contar los partidos marcados de tu nuevo club.",
   verdicts: {
     "sin-datos": {
@@ -181,6 +191,8 @@ export function siteCountry(env: Record<string, string | undefined> = process.en
 
 const CL: SiteConfig = {
   country: "cl",
+  brand: "GaleríaStats",
+  brandMark: "GS",
   locale: "es-CL",
   description:
     "Tu carnet de hincha del fútbol chileno. Marca los partidos a los que fuiste al estadio y descubre si eres cábala o yeta.",
@@ -199,6 +211,8 @@ const CL: SiteConfig = {
 
 const AR: SiteConfig = {
   country: "ar",
+  brand: "TabloStats",
+  brandMark: "TS",
   locale: "es-AR",
   description:
     "Tu carnet de hincha del fútbol argentino. Marcá los partidos a los que fuiste a la cancha y descubrí si sos cábala o mufa.",

@@ -121,7 +121,7 @@ export default async function Home() {
 
       {clubs.length > 0 && (
         <section className="section card">
-          <h2>Clubes con más hinchas en GaleríaStats</h2>
+          <h2>Clubes con más hinchas en {cfg.brand}</h2>
           <ol>
             {clubs.map((c) => (
               <li key={c.clubId}>

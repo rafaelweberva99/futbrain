@@ -5,7 +5,7 @@ import { listClubs } from "@/lib/repo/teams.ts";
 import { ClubBadge } from "@/components/ClubBadge.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Rankings · GaleríaStats" };
+export const metadata = { title: "Rankings" };
 
 export default function RankingsPage() {
   const db = getDb();

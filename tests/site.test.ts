@@ -34,6 +34,7 @@ describe("site", () => {
   it("Chile conserva sus textos de siempre", () => {
     const { copy } = site({});
     expect(copy.question).toBe("¿Eres cábala o yeta?");
+    expect(site({}).brand).toBe("GaleríaStats");
     expect(copy.standLabel).toBe("partidos en la galería");
     expect(copy.lead("1.000", "del fútbol chileno", " desde 1933")).toBe(
       "Marca los partidos de tu club a los que fuiste al estadio y descubre tu efectividad como hincha. Con datos reales de 1.000 partidos del fútbol chileno desde 1933.",
@@ -46,6 +47,7 @@ describe("site", () => {
     const env = { SITE_COUNTRY: "ar" };
     const { copy } = site(env);
     expect(copy.question).toBe("¿Sos cábala o mufa?");
+    expect(site(env).brand).toBe("TabloStats");
     const all = JSON.stringify({ ...copy, verdicts: Object.values(copy.verdicts) }) + copy.lead("1", "del fútbol argentino", "");
     expect(all).not.toMatch(/galería|[Yy]eta|\beres\b|\btienes\b|\bElige\b/);
     const v = verdict({ played: 10, won: 1, drawn: 0, lost: 9, goalsFor: 0, goalsAgainst: 0 });

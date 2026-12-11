@@ -1,5 +1,8 @@
-/** Parser CSV mínimo (RFC 4180: comillas dobles, comas y saltos de línea dentro de comillas). */
-export function parseCsv(text: string): Record<string, string>[] {
+/**
+ * Parser CSV mínimo (RFC 4180: comillas dobles, separadores y saltos de línea dentro de comillas).
+ * El separador por defecto es la coma; Excel en español guarda los CSV con punto y coma.
+ */
+export function parseCsv(text: string, delimiter = ","): Record<string, string>[] {
   const rows: string[][] = [];
   let row: string[] = [];
   let field = "";
@@ -13,7 +16,7 @@ export function parseCsv(text: string): Record<string, string>[] {
       } else if (ch === '"') quoted = false;
       else field += ch;
     } else if (ch === '"') quoted = true;
-    else if (ch === ",") {
+    else if (ch === delimiter) {
       row.push(field);
       field = "";
     } else if (ch === "\n" || ch === "\r") {

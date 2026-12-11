@@ -24,7 +24,7 @@ const body = Inter({
 
 export function generateMetadata(): Metadata {
   return {
-    title: `GaleríaStats · ${site().copy.question}`,
+    title: { default: `${site().brand} · ${site().copy.question}`, template: `%s · ${site().brand}` },
     description: site().description,
   };
 }
@@ -53,9 +53,9 @@ export default async function RootLayout({
           <div className="container">
             <Link href="/" className="brand">
               <span className="brand-mark" aria-hidden>
-                GS
+                {cfg.brandMark}
               </span>
-              GaleríaStats
+              {cfg.brand}
             </Link>
             <nav className="nav" aria-label="Principal">
               {user && <Link href="/partidos">Marcar partidos</Link>}
@@ -98,8 +98,8 @@ export default async function RootLayout({
                 <a href={cfg.license.url} rel="license noreferrer">
                   {cfg.license.name}
                 </a>
-                . Autores y detalle en <Link href="/datos">Fuentes</Link>.
-                GaleríaStats no está afiliado a la {cfg.federation} ni a ningún
+                . Autores y detalle en <Link href="/datos">Fuentes</Link>.{" "}
+                {cfg.brand} no está afiliado a la {cfg.federation} ni a ningún
                 club.
               </>
             ) : (
@@ -108,7 +108,7 @@ export default async function RootLayout({
                 <Link href="/datos">
                   worldfootball.net vía yorobot/cache.wfb.txt
                 </Link>
-                , con chequeos de calidad propios. GaleríaStats no está afiliado
+                , con chequeos de calidad propios. {cfg.brand} no está afiliado
                 a la {cfg.federation} ni a ningún club.
               </>
             )}

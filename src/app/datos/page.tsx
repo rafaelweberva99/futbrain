@@ -4,7 +4,7 @@ import { datasetSummary } from "@/lib/repo/matches.ts";
 import { pct } from "@/components/format.ts";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Fuentes y calidad de datos · GaleríaStats" };
+export const metadata = { title: "Fuentes y calidad de datos" };
 
 type Row = { competition: string; first: number; last: number; n: number };
 

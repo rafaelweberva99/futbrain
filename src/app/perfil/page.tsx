@@ -4,7 +4,7 @@ import { listClubs } from "@/lib/repo/teams.ts";
 import { ProfileForm } from "./ProfileForm.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Perfil · GaleríaStats" };
+export const metadata = { title: "Perfil" };
 
 export default async function ProfilePage() {
   const user = await requireUser();

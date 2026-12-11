@@ -1,6 +1,7 @@
 import { randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import type { Db } from "../db/client.ts";
 import type { AttendanceMode } from "../domain/types.ts";
+import { site } from "../site.ts";
 
 export interface User {
   id: number;
@@ -110,9 +111,9 @@ export function setAttendance(db: Db, user: User, matchId: string, mode: Attenda
     .get(matchId) as Row | undefined;
   if (!m) throw new AttendanceError("Partido no encontrado.");
   if (m.home_team_id !== user.clubId && m.away_team_id !== user.clubId)
-    throw new AttendanceError("Solo puedes marcar partidos de tu club.");
+    throw new AttendanceError(site().copy.onlyOwnClub);
   if ((m.date as string) > new Date().toISOString().slice(0, 10))
-    throw new AttendanceError("No puedes marcar un partido que aún no se juega.");
+    throw new AttendanceError(site().copy.notPlayedYet);
   db.prepare(
     `INSERT INTO attendances (user_id, match_id, mode) VALUES (?, ?, ?)
      ON CONFLICT(user_id, match_id) DO UPDATE SET mode = excluded.mode`,

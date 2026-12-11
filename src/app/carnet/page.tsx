@@ -5,7 +5,7 @@ import { getDb } from "@/lib/db/client.ts";
 import { CarnetView } from "@/components/CarnetView.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Mi carnet · GaleríaStats" };
+export const metadata = { title: "Mi carnet" };
 
 export default async function MyCarnetPage() {
   const user = await requireUser();

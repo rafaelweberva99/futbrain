@@ -286,3 +286,9 @@ html[data-site="ar"] .features { grid-template-columns: repeat(3, minmax(0, 1fr)
   html[data-site="ar"] .demo-carnet { transform: rotate(-1.5deg); }
   html[data-site="ar"] .hero-ar .row .btn { flex: 1 1 100%; }
 }
+
+/* Partidos del carnet pintados por resultado, como la planilla de davo: verde ganado, amarillo empate, rojo perdido */
+html[data-site="ar"] [class^="outcome-"] > .match { box-shadow: inset 4px 0 0 var(--o, transparent); background: color-mix(in srgb, var(--o, transparent) 9%, transparent); margin: 4px 0; padding-left: 16px; }
+html[data-site="ar"] .outcome-G { --o: var(--win); }
+html[data-site="ar"] .outcome-E { --o: var(--draw); }
+html[data-site="ar"] .outcome-P { --o: var(--loss); }

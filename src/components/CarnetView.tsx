@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { effectiveness, type Breakdown, type Carnet } from "@/lib/domain/stats.ts";
+import { effectiveness, outcomeFor, type Breakdown, type Carnet } from "@/lib/domain/stats.ts";
 import type { AttendedMatch } from "@/lib/domain/types.ts";
 import type { Team } from "@/lib/repo/teams.ts";
 import { ClubBadge } from "./ClubBadge.tsx";
@@ -262,9 +262,11 @@ export function CarnetView({
           <p className="muted">Aún no hay partidos marcados.</p>
         ) : (
           [...attended].reverse().map((m) => (
-            <MatchRow key={m.id} match={m} highlight={club.id}>
-              {m.mode === "infiltrado" && <span className="pill infiltrado">Infiltrado</span>}
-            </MatchRow>
+            <div key={m.id} className={`outcome-${outcomeFor(m, club.id) ?? "x"}`}>
+              <MatchRow match={m} highlight={club.id}>
+                {m.mode === "infiltrado" && <span className="pill infiltrado">Infiltrado</span>}
+              </MatchRow>
+            </div>
           ))
         )}
       </section>

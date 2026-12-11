@@ -3,7 +3,7 @@ import { getDb } from "@/lib/db/client.ts";
 import { listClubs } from "@/lib/repo/teams.ts";
 import { ClubBadge } from "@/components/ClubBadge.tsx";
 
-export const metadata = { title: "Clubes · GaleríaStats" };
+export const metadata = { title: "Clubes" };
 
 export default function ClubsPage() {
   const clubs = listClubs(getDb());

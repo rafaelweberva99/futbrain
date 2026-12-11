@@ -8,7 +8,7 @@ import { AttendanceToggle } from "@/components/AttendanceToggle.tsx";
 import { MatchRow } from "@/components/MatchRow.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Marcar partidos · GaleríaStats" };
+export const metadata = { title: "Marcar partidos" };
 
 type Search = Promise<{ temporada?: string; competicion?: string; rival?: string; solo?: string }>;
 

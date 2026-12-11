@@ -3,7 +3,7 @@ import { currentUser } from "@/lib/auth.ts";
 import { LoginForm } from "./LoginForm.tsx";
 import { site } from "@/lib/site.ts";
 
-export const metadata = { title: "Ingresar · GaleríaStats" };
+export const metadata = { title: "Ingresar" };
 
 export default async function LoginPage() {
   if (await currentUser()) redirect("/carnet");

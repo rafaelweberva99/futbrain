@@ -253,3 +253,15 @@ coinciden en fecha y marcador con Promiedos.
 
 El Excel de davooxeneize se integra en el **último paso**, sobre el catálogo y las fuentes públicas ya
 cargadas: servirá para completar y contrastar, no como base.
+
+**Qué es el Excel (visto en una captura, 11-12-2026).** «HISTORIAL MIO EN CANCHA»: no es una base de
+partidos sino el historial personal de un hincha de Boca, una fila por partido al que fue, con las columnas
+`Año | Local | Resultado | Visitante | Competencia | Ronda`, filas pintadas por resultado (verde, amarillo,
+rojo), un resumen (PJ, G, E, P, goles a favor y en contra) y una tabla de goleadores que vio en la cancha.
+No trae fecha. Por eso no se mapea a `matches/*.csv` sino a **asistencias** de un usuario:
+`scripts/import-historial.ts` (lógica en `src/lib/ingest/historial.ts`) busca cada fila entre los partidos
+del club ese año, con el mismo resultado, reconoce el rival aunque venga abreviado («Atl. Tucumán», «DIM»,
+«Argentinos Jrs.»), acepta local y visitante invertidos (finales en cancha neutral), desempata ida y
+vuelta por localía y saltea amistosos (la base no los tiene). Con las 31 filas visibles en la captura:
+30 encontradas y 1 amistosa salteada. Lo que el sitio todavía no tiene del Excel: los **goleadores
+vistos**, porque la base no guarda goles por jugador.
