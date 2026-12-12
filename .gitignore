@@ -12,4 +12,5 @@ next-env.d.ts
 /data/ar/*.db-*
 # Datos derivados de Promiedos: no se versionan (sin licencia declarada)
 /data/ar/matches/promiedos-*.csv
+/data/ar/goals/3-promiedos.csv
 __pycache__/
