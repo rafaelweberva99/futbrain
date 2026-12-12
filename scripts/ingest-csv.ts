@@ -5,7 +5,7 @@
  * (source = sources.json → csv.id) que ya no están en ningún CSV, salvo los que tengan asistencias.
  * Si existe <DATA_DIR>/verified.csv (columnas id,witness), marca verified = 1 en esos partidos y 0 en el
  * resto de esta fuente: son los confirmados por una segunda fuente (ver scripts/ar/build_verified.py).
- * Si existe <DATA_DIR>/goals/*.csv, recarga los goles de esta fuente (ver scripts/ar/wiki_goals.py).
+ * Si existe <DATA_DIR>/goals/*.csv, recarga los goles de esta fuente (ver scripts/ar/wiki_goals.py y rsssf_goals.py).
  *
  * Uso (versión argentina): npm run data:ingest:ar
  *   equivale a DATA_DIR=data/ar DATABASE_PATH=data/ar/galeriastats-ar.db node ... scripts/ingest-csv.ts
@@ -113,7 +113,7 @@ try {
     }
     if (missing.length) console.warn(`verified.csv: ${missing.length} ids no están en la base: ${missing.slice(0, 10).join(", ")}${missing.length > 10 ? ", …" : ""}`);
   }
-  // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py.
+  // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py y rsssf_goals.py; cada partido toma sus goles del primer archivo por orden alfabético.
   const goalsDir = path.join(dataDir(), "goals");
   const goalFiles = existsSync(goalsDir) ? readdirSync(goalsDir).filter((f) => f.endsWith(".csv")).sort() : [];
   if (goalFiles.length) {

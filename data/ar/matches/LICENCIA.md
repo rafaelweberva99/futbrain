@@ -17,9 +17,13 @@
   (autores en el historial de cada artículo, URL en `source_ref`), con dos finales completadas desde RSSSF.
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
   misma licencia CC BY-SA 4.0.
-- `../goals/wikipedia.csv` (goleadores): sacados de los recuadros de partido (`football box`, `Partido`) de
+- `../goals/1-wikipedia.csv` (goleadores): sacados de los recuadros de partido (`football box`, `Partido`) de
   Wikipedia en español (artículos de cada Copa) y en inglés (artículos de temporada de cada club), URL del
   artículo en `source_ref`. Licencia CC BY-SA 4.0; autores en el historial de cada artículo.
+- `../goals/2-rsssf.csv` (goleadores): de las páginas de RSSSF de Primera, segunda división y copas
+  sudamericanas (URL en `source_ref`), con los mismos autores y condiciones que los partidos de RSSSF de arriba
+  (Osvaldo Gorgazzi, Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo y
+  colaboradores). Se publican bajo CC BY-SA 4.0 junto con el resto.
 - `../verified.csv`: solo ids de partidos de esta base y el nombre del testigo que los confirma (ESPN,
   RSSSF o Promiedos); no copia datos de esos sitios.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.

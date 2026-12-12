@@ -242,7 +242,7 @@ const AR: SiteConfig = {
       name: "RSSSF",
       url: "https://www.rsssf.org/",
       detail:
-        "B Nacional 1990-2007, Supercopa, Máster, Copa de Oro y liguillas: Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo, Miguel Alvim Gonzalez, José Luis Pierrend, Erik Garin, Osvaldo Gorgazzi y colaboradores.",
+        "B Nacional 1990-2007, Supercopa, Máster, Copa de Oro, liguillas y goleadores de Primera, B Nacional y copas: Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo, Miguel Alvim Gonzalez, José Luis Pierrend, Erik Garin, Osvaldo Gorgazzi y colaboradores.",
     },
   ],
   license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es" },

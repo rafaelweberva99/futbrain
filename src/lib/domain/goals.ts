@@ -35,6 +35,45 @@ export function byMinute(goals: Goal[]): Goal[] {
   return [...goals].sort((a, b) => minuteValue(a.minute) - minuteValue(b.minute));
 }
 
+const nameTokens = (name: string) =>
+  name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[\s.]+/).filter(Boolean);
+
+/** ¿«short» es una forma abreviada de «full»? Sus partes aparecen en orden (una inicial vale por la palabra)
+ *  y termina con el mismo apellido: «Palermo», «G. B.S.» o «Alfredo Moreno» frente a «Alfredo David Moreno». */
+function abbreviates(short: string[], full: string[]): boolean {
+  const words = (t: string[]) => t.filter((x) => x.length > 1).length;
+  if (!short.length || words(full) <= words(short)) return false;
+  const fits = (a: string, b: string) => (a.length === 1 ? b.startsWith(a) : a === b);
+  if (!fits(short[short.length - 1], full[full.length - 1])) return false;
+  let j = 0;
+  for (const t of short.slice(0, -1)) {
+    while (j < full.length - 1 && !fits(t, full[j])) j++;
+    if (j >= full.length - 1) return false;
+    j++;
+  }
+  return true;
+}
+
+/**
+ * RSSSF suele escribir solo el apellido o iniciales («Palermo», «Guillermo B.S.») y Wikipedia el nombre completo
+ * («Martín Palermo»). Un nombre se suma al más completo si es el único goleador del club que encaja con él.
+ * Con dos posibles (dos González), quedan separados.
+ */
+function mergeShortNames(table: Map<string, ScorerSeen>): Map<string, ScorerSeen> {
+  const rows = [...table.values()]
+    .filter((r) => r.player !== "En contra")
+    .sort((a, b) => nameTokens(a.player).length - nameTokens(b.player).length);
+  for (const short of rows) {
+    const a = nameTokens(short.player);
+    const fulls = rows.filter((full) => full !== short && table.has(full.player) && abbreviates(a, nameTokens(full.player)));
+    if (fulls.length !== 1) continue;
+    fulls[0].goals += short.goals;
+    fulls[0].penalties += short.penalties;
+    table.delete(short.player);
+  }
+  return table;
+}
+
 /**
  * Los goleadores del club que el hincha vio en la cancha, como la tabla de la planilla de davo:
  * cuántos goles de cada jugador, con los goles en contra a favor juntos en «En contra».
@@ -60,7 +99,7 @@ export function scorersSeen(
       table.set(name, row);
     }
   }
-  const scorers = [...table.values()].sort(
+  const scorers = [...mergeShortNames(table).values()].sort(
     (a, b) => b.goals - a.goals || (a.player === "En contra" ? 1 : b.player === "En contra" ? -1 : a.player.localeCompare(b.player, "es")),
   );
   return { scorers, withData, total: matches.length };
@@ -70,7 +109,7 @@ export function scorersSeen(
 export function goalLine(goals: Goal[], teamId: string): string {
   return byMinute(goals.filter((g) => g.teamId === teamId))
     .map((g) => {
-      const surname = g.player.split(" ").slice(-1)[0];
+      const surname = g.player.replace(/^(\p{L}\.\s?)+/u, "").split(" ").slice(-1)[0] || g.player;
       const note = g.kind === "penal" ? " (p)" : g.kind === "en contra" ? " (e/c)" : "";
       return `${g.kind === "en contra" ? g.player : surname}${g.minute ? ` ${g.minute}'` : ""}${note}`;
     })

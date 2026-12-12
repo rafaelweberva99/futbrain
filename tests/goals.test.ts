@@ -41,4 +41,16 @@ describe("goleadores que viste", () => {
     expect(goalLine(goals.get("m2")!, "boca")).toBe("Zárate 65', Luis Caicedo 80' (e/c)");
     expect(goalLine(goals.get("m1")!, "river")).toBe("Borré 6'");
   });
+
+  it("suma el apellido solo (RSSSF) al nombre completo (Wikipedia) cuando no hay duda", () => {
+    const mixed = new Map<string, Goal[]>([
+      ["a", [g("a", "boca", "Martín Palermo", "10"), g("a", "boca", "Palermo", null), g("a", "boca", "G.Barros Schelotto", null)]],
+      ["b", [g("b", "boca", "Guillermo Barros Schelotto", "5"), g("b", "boca", "González", null), g("b", "boca", "Guillermo B.S.", null)]],
+      ["d", [g("d", "boca", "Alfredo Moreno", null), g("d", "boca", "Alfredo David Moreno", "9")]],
+      ["c", [g("c", "boca", "Sebastián González", "1"), g("c", "boca", "Diego González", "2")]],
+    ]);
+    const s = scorersSeen(mixed, [{ id: "a", homeGoals: 3, awayGoals: 0 }, { id: "b", homeGoals: 2, awayGoals: 0 }, { id: "c", homeGoals: 2, awayGoals: 0 }, { id: "d", homeGoals: 2, awayGoals: 0 }], "boca");
+    const byName = Object.fromEntries(s.scorers.map((r) => [r.player, r.goals]));
+    expect(byName).toEqual({ "Martín Palermo": 2, "Guillermo Barros Schelotto": 3, "Alfredo David Moreno": 2, "Diego González": 1, "Sebastián González": 1, "González": 1 });
+  });
 });
