@@ -10,8 +10,8 @@ en inglés, «2019–20 Club Atlético Boca Juniors season», y ediciones de cop
 .url al lado con su dirección, que queda en `source_ref`. Lee las plantillas {{football box}} y
 {{footballbox collapsible}}: date, team1, team2, score, goals1, goals2.
 
-Un partido se toma solo si la cantidad de goles listados coincide con el resultado (las fichas a medio
-completar se descartan) y si está en la base: misma fecha (±1 día), mismo resultado y al menos un club
+De cada equipo se toman sus goles solo si la cantidad listada coincide con su marcador (muchas fichas de
+artículos de club listan solo los goles propios: se guarda ese lado) y si está en la base: misma fecha (±1 día), mismo resultado y al menos un club
 reconocible por nombre. Los goles en contra se anotan al equipo que los recibe a favor, como en la ficha.
 Las tarjetas y cambios ({{yel}}, {{sent off}}, {{sub}}) se ignoran.
 
@@ -106,6 +106,16 @@ def strip_links(s):
 
 
 def parse_date(s):
+    try:
+        return _parse_date(s)
+    except ValueError:   # fecha imposible en la ficha (31 de junio): se descarta
+        return None
+
+
+def _parse_date(s):
+    m = re.search(r'\{\{\s*fecha\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})\s*\|\s*(\d{4})', s, re.I)
+    if m:
+        return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
     m = re.search(r'\{\{\s*(?:start date|dts|fecha)[^|]*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})', s, re.I)
     if m:
         return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
@@ -126,6 +136,7 @@ def parse_date(s):
 
 def team_name(s):
     """«[[Club Atlético Huracán|Huracán]] {{fbaicon|ARG}}» → («Club Atlético Huracán», «Huracán»)."""
+    s = re.sub(r'\[\[(?:file|archivo|imagen|image):[^\]]*\]\]', '', s, flags=re.I)   # escudos y banderas
     m = re.search(r'\[\[([^|\]]+)(?:\|([^\]]+))?\]\]', s)
     if m:
         return [re.sub(r'\s*\(.*?\)', '', m.group(1)).strip(), (m.group(2) or m.group(1)).strip()]
@@ -220,7 +231,7 @@ def main():
         by_date[row[1]].append(row)
 
     stats = collections.Counter()
-    goals_by_match = {}
+    goals_by_side = {}
     for d in dirs:
         for fn in sorted(os.listdir(d)):
             if not fn.endswith('.wiki'):
@@ -230,9 +241,12 @@ def main():
             ref = open(url_file).read().strip() if os.path.exists(url_file) else fn[:-5]
             for date, n1, n2, (s1, s2), g1, g2 in boxes(text):
                 stats['fichas'] += 1
-                if len(g1) != s1 or len(g2) != s2:
+                ok1, ok2 = len(g1) == s1, len(g2) == s2
+                if not ok1 and not ok2:
                     stats['goles incompletos'] += 1
                     continue
+                if not (ok1 and ok2):
+                    stats['un solo lado completo'] += 1
                 hit = None
                 # ±1 día basta con que cuadre un club; ±2-3 días (partido reprogramado) exige los dos.
                 for k in (0, -1, 1, -2, 2, -3, 3):
@@ -254,18 +268,20 @@ def main():
                     stats['sin partido en la base'] += 1
                     continue
                 mid, h, a, swapped = hit
-                if mid in goals_by_match:
-                    stats['repetidas'] += 1
-                    continue
                 side1, side2 = (a, h) if swapped else (h, a)
-                goals_by_match[mid] = [(mid, side1, *g, ref) for g in g1] + [(mid, side2, *g, ref) for g in g2]
-                stats['partidos con goles'] += 1
+                added = False
+                for ok, side, gs in ((ok1, side1, g1), (ok2, side2, g2)):
+                    # un lado con 0 goles no se guarda: no hay filas que escribir
+                    if ok and gs and (mid, side) not in goals_by_side:
+                        goals_by_side[(mid, side)] = [(mid, side, *g, ref) for g in gs]
+                        added = True
+                stats['partidos con goles' if added else 'repetidas'] += 1
     with open(out_path, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh)
         w.writerow(['match_id', 'team_id', 'player', 'minute', 'kind', 'source_ref'])
-        rows = sorted(r for rs in goals_by_match.values() for r in rs)
+        rows = sorted(r for rs in goals_by_side.values() for r in rs)
         w.writerows(rows)
-    print(f'{out_path}: {len(rows)} goles en {len(goals_by_match)} partidos; {dict(stats)}', file=sys.stderr)
+    print(f'{out_path}: {len(rows)} goles en {len({m for m, _ in goals_by_side})} partidos; {dict(stats)}', file=sys.stderr)
 
 
 if __name__ == '__main__':

@@ -148,25 +148,37 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 ## 4 ter. Goleadores
 
 - `goals/*.csv` (columnas `match_id`, `team_id`, `player`, `minute`, `kind` = `gol` / `penal` / `en contra`,
-  `source_ref`): la ingesta borra los goles de esta fuente y los vuelve a cargar; cada partido toma sus goles de
-  un solo archivo (el primero por orden alfabético que lo tenga: por eso `1-wikipedia.csv`, con nombre completo y minuto, va antes que `2-rsssf.csv`) y se ignoran los de partidos que no están en la base.
-  En un gol en contra, `team_id` es el equipo que se benefició del gol.
+  `source_ref`): la ingesta borra los goles de esta fuente y los vuelve a cargar. Los goles de cada equipo en un
+  partido salen de un solo archivo, el primero por orden alfabético que los tenga: por eso `1-wikipedia.csv`
+  (nombre completo y minuto) va antes que `2-rsssf.csv`. Un archivo trae los goles de un equipo solo si están
+  todos (tantos como su marcador); se ignoran los de partidos que no están en la base. En un gol en contra,
+  `team_id` es el equipo que se benefició del gol.
 - `goals/1-wikipedia.csv` lo genera `scripts/ar/wiki_goals.py`
   (`python3 -I scripts/ar/wiki_goals.py data/ar/galeriastats-ar.db data/ar/goals/1-wikipedia.csv <dir>...`): lee los
-  recuadros `football box` / `Partido` de wikitextos guardados (`.wiki`, con la URL del artículo en un `.url` al lado)
-  y solo acepta un partido si cuadra con la base (±1 día, mismo marcador, nombres de los clubes) y si la cantidad de
-  goles listados es igual al marcador. Fuentes: los artículos de cada edición de Libertadores, Sudamericana,
-  Conmebol y Mercosur en es.wiki y los artículos de temporada de clubes argentinos en en.wiki
-  (`AAAA–AA <club> season`).
+  recuadros `football box` / `Partido` / `Partidos` de wikitextos guardados (`.wiki`, con la URL del artículo en un
+  `.url` al lado) y acepta un partido si cuadra con la base (±1 día con un club reconocible, ±3 días con los dos, mismo
+  marcador). Fuentes, al 12-12-2026:
+  - es.wiki: cada edición de Libertadores, Sudamericana, Conmebol y Mercosur, y los anexos de temporada de clubes
+    (`Anexo:Temporada AAAA del <club>`, categoría «Temporadas de los equipos de fútbol de Argentina» y búsqueda por
+    prefijo; ~360 artículos);
+  - en.wiki: artículos de temporada de clubes (`AAAA–AA <club> season`, categoría «Argentine football club seasons»,
+    ~150), fases de Libertadores y Sudamericana 2005-2026 (`group stage`, `final stages`…), Copa Argentina, Copa de la
+    Liga, Supercopas y Recopa (~290).
+  Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
+  por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`
   (`python3 -I scripts/ar/rsssf_goals.py data/ar/galeriastats-ar.db data/ar/goals/2-rsssf.csv <páginas .txt>...`)
   desde las páginas de RSSSF guardadas como texto con su nombre original: Primera `arg91`, `arg96`, `arg97` y
-  `arg00`–`arg09` (las demás temporadas no traen goleadores), B Nacional `arg2-90`–`arg2-07`, `arg2-09`, `arg2-2010`,
+  `arg00`–`arg09` (las demás temporadas no traen goleadores), B Nacional `arg2-00`–`arg2-07`,
   Libertadores `copa90`–`copa07`, Supercopa, Conmebol, Mercosur y Sudamericana 2002-2004. Acepta un partido solo si la
-  cantidad de goles leída es igual al marcador de la base, con el local correcto. En los 317 partidos que también están
-  en Wikipedia, ningún gol cae en otro equipo; las diferencias son de grafía o apodos («Jorginho» / «Silva»).
-  RSSSF a veces da solo el apellido: el carnet suma «Palermo» a «Martín Palermo» cuando es el único que termina así.
-- El carnet muestra «Goleadores que viste» solo con los partidos que tienen detalle y dice cuántos no lo tienen.
+  cantidad de goles leída es igual al marcador de la base, con el local correcto. En los 830 partidos que también están
+  en Wikipedia, solo 2 difieren en el equipo de un gol (goles en contra marcados en una fuente y no en la otra); el
+  resto de las diferencias son de grafía o apodos («Jorginho» / «Silva»).
+- El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
+  (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
+  iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.
+- Cobertura (lados argentinos con goles cuyos goleadores están completos): copas Conmebol y Copa Argentina 2013-2026,
+  85-100 %; Primera 2002-2008 y 2025, 75-99 %; Primera 1991-1994 y 2009-2012, 10-28 %; Primera Nacional, 0-50 %.
 
 ## 5. Plan de carga por fuente
 

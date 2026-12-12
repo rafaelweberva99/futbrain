@@ -18,7 +18,8 @@
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
   misma licencia CC BY-SA 4.0.
 - `../goals/1-wikipedia.csv` (goleadores): sacados de los recuadros de partido (`football box`, `Partido`) de
-  Wikipedia en español (artículos de cada Copa) y en inglés (artículos de temporada de cada club), URL del
+  Wikipedia en español (artículos de cada Copa y anexos de temporada de clubes) y en inglés (temporadas de clubes,
+  fases de las copas Conmebol, Copa Argentina y Copa de la Liga), URL del
   artículo en `source_ref`. Licencia CC BY-SA 4.0; autores en el historial de cada artículo.
 - `../goals/2-rsssf.csv` (goleadores): de las páginas de RSSSF de Primera, segunda división y copas
   sudamericanas (URL en `source_ref`), con los mismos autores y condiciones que los partidos de RSSSF de arriba

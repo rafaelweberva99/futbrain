@@ -77,21 +77,23 @@ function mergeShortNames(table: Map<string, ScorerSeen>): Map<string, ScorerSeen
 /**
  * Los goleadores del club que el hincha vio en la cancha, como la tabla de la planilla de davo:
  * cuántos goles de cada jugador, con los goles en contra a favor juntos en «En contra».
- * `goals` tiene los goles de los partidos vistos que tienen detalle. Un 0-0 cuenta como partido con detalle.
+ * Un partido tiene detalle si están todos los goles del club (tantos como su marcador); si el club no hizo
+ * goles, no falta nada. Los goles del rival no hacen falta: muchas fuentes solo traen los de un equipo.
  */
 export function scorersSeen(
   goals: Map<string, Goal[]>,
-  matches: Pick<Match, "id" | "homeGoals" | "awayGoals">[],
+  matches: Pick<Match, "id" | "homeGoals" | "awayGoals" | "homeTeamId" | "awayTeamId">[],
   clubId: string,
 ): ScorersSummary {
   const table = new Map<string, ScorerSeen>();
   let withData = 0;
   for (const m of matches) {
-    const gs = goals.get(m.id) ?? (m.homeGoals === 0 && m.awayGoals === 0 ? [] : undefined);
-    if (!gs) continue;
+    const clubGoals = m.homeTeamId === clubId ? m.homeGoals : m.awayTeamId === clubId ? m.awayGoals : null;
+    if (clubGoals == null) continue;
+    const own = (goals.get(m.id) ?? []).filter((g) => g.teamId === clubId);
+    if (own.length !== clubGoals) continue;
     withData++;
-    for (const g of gs) {
-      if (g.teamId !== clubId) continue;
+    for (const g of own) {
       const name = g.kind === "en contra" ? "En contra" : g.player;
       const row = table.get(name) ?? { player: name, goals: 0, penalties: 0 };
       row.goals++;

@@ -113,7 +113,7 @@ try {
     }
     if (missing.length) console.warn(`verified.csv: ${missing.length} ids no están en la base: ${missing.slice(0, 10).join(", ")}${missing.length > 10 ? ", …" : ""}`);
   }
-  // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py y rsssf_goals.py; cada partido toma sus goles del primer archivo por orden alfabético.
+  // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py y rsssf_goals.py; cada lado de un partido (los goles de un equipo) sale del primer archivo por orden alfabético que lo tenga.
   const goalsDir = path.join(dataDir(), "goals");
   const goalFiles = existsSync(goalsDir) ? readdirSync(goalsDir).filter((f) => f.endsWith(".csv")).sort() : [];
   if (goalFiles.length) {
@@ -122,13 +122,15 @@ try {
       "INSERT INTO goals (match_id, team_id, player, minute, kind, source, source_ref) SELECT ?, ?, ?, ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM matches WHERE id = ?)",
     );
     let missingGoals = 0;
-    // Un partido toma los goles de un solo archivo (el primero en orden alfabético), para no duplicarlos.
+    // Los goles de cada equipo en un partido salen de un solo archivo (el primero en orden alfabético), para no
+    // duplicarlos. Un archivo trae los goles de un equipo solo si están completos (tantos como su marcador).
     const owner = new Map<string, string>();
     for (const file of goalFiles) {
       for (const g of parseCsv(readFileSync(path.join(goalsDir, file), "utf8").replace(/^\uFEFF/, ""))) {
         if (!g.match_id) continue;
-        if ((owner.get(g.match_id) ?? file) !== file) continue;
-        owner.set(g.match_id, file);
+        const side = `${g.match_id}|${g.team_id}`;
+        if ((owner.get(side) ?? file) !== file) continue;
+        owner.set(side, file);
         const r = insGoal.run(g.match_id, g.team_id, g.player, g.minute || null, g.kind || "gol", cfg.id, `${file}#${g.source_ref ?? ""}`, g.match_id);
         if (Number(r.changes)) goalsLoaded++;
         else missingGoals++;

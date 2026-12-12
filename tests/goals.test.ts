@@ -14,12 +14,8 @@ describe("goleadores que viste", () => {
     ["m1", [g("m1", "boca", "Darío Benedetto", "12"), g("m1", "boca", "Darío Benedetto", "80", "penal"), g("m1", "river", "Rafael Borré", "6")]],
     ["m2", [g("m2", "boca", "Mauro Zárate", "65"), g("m2", "boca", "Luis Caicedo", "80", "en contra")]],
   ]);
-  const matches = [
-    { id: "m1", homeGoals: 2, awayGoals: 1 },
-    { id: "m2", homeGoals: 2, awayGoals: 0 },
-    { id: "m3", homeGoals: 0, awayGoals: 0 },
-    { id: "m4", homeGoals: 1, awayGoals: 0 },
-  ];
+  const m = (id: string, homeGoals: number, awayGoals: number, homeTeamId = "boca", awayTeamId = "river") => ({ id, homeGoals, awayGoals, homeTeamId, awayTeamId });
+  const matches = [m("m1", 2, 1), m("m2", 2, 0), m("m3", 0, 0), m("m4", 1, 0), m("m5", 0, 3)];
 
   it("cuenta solo los goles del club, con los en contra aparte y al final", () => {
     const s = scorersSeen(goals, matches, "boca");
@@ -30,10 +26,12 @@ describe("goleadores que viste", () => {
     ]);
   });
 
-  it("un 0-0 cuenta como partido con detalle; uno con goles sin cargar, no", () => {
+  it("tiene detalle si están todos los goles del club; sin goles del club no falta nada", () => {
     const s = scorersSeen(goals, matches, "boca");
-    expect(s.withData).toBe(3);
-    expect(s.total).toBe(4);
+    expect(s.withData).toBe(4); // m1, m2, m3 (0-0) y m5 (0-3); m4 tiene un gol de Boca sin cargar
+    expect(s.total).toBe(5);
+    // Para River: m1 completo (Borré), m2, m3 y m4 sin goles de River; a m5 le faltan sus 3 goles
+    expect(scorersSeen(goals, matches, "river").withData).toBe(4);
   });
 
   it("arma la línea de goles por minuto", () => {
@@ -49,7 +47,7 @@ describe("goleadores que viste", () => {
       ["d", [g("d", "boca", "Alfredo Moreno", null), g("d", "boca", "Alfredo David Moreno", "9")]],
       ["c", [g("c", "boca", "Sebastián González", "1"), g("c", "boca", "Diego González", "2")]],
     ]);
-    const s = scorersSeen(mixed, [{ id: "a", homeGoals: 3, awayGoals: 0 }, { id: "b", homeGoals: 2, awayGoals: 0 }, { id: "c", homeGoals: 2, awayGoals: 0 }, { id: "d", homeGoals: 2, awayGoals: 0 }], "boca");
+    const s = scorersSeen(mixed, [m("a", 3, 0), m("b", 3, 0), m("c", 2, 0), m("d", 2, 0)], "boca");
     const byName = Object.fromEntries(s.scorers.map((r) => [r.player, r.goals]));
     expect(byName).toEqual({ "Martín Palermo": 2, "Guillermo Barros Schelotto": 3, "Alfredo David Moreno": 2, "Diego González": 1, "Sebastián González": 1, "González": 1 });
   });
