@@ -323,7 +323,7 @@ function ScorersCard({ scorers }: { scorers: ScorersSummary }) {
       )}
       {scorers.withData < scorers.total && (
         <p className="muted small" style={{ margin: "12px 0 0" }}>
-          {scorers.total - scorers.withData} de tus partidos todavía no tienen el detalle de goles cargado.
+          {scorers.total - scorers.withData === 1 ? "1 de tus partidos todavía no tiene" : `${scorers.total - scorers.withData} de tus partidos todavía no tienen`} el detalle de goles cargado.
         </p>
       )}
     </section>

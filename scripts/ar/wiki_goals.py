@@ -99,6 +99,7 @@ def split_params(body):
 
 
 def strip_links(s):
+    s = s.replace("'''", '').replace("''", '')
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s)
     s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'<[^>]+>', '', s)
@@ -156,10 +157,10 @@ def parse_goals(field):
             continue
         link = re.search(r'\[\[([^|\]]+)(?:\|([^\]]+))?\]\]', item)
         if link:
-            player = re.sub(r'\s*\(.*?\)', '', link.group(1)).strip()
+            player = re.sub(r'^:?[a-z]{2,3}:', '', re.sub(r'\s*\(.*?\)', '', link.group(1))).strip(' *:#')   # sin «pt:» de interwiki
         else:
-            player = strip_links(item.split('{{', 1)[0]).strip(' ,')
-        if not player:
+            player = strip_links(item.split('{{', 1)[0]).strip(' ,*:#')
+        if not player or '|' in player or ']' in player:
             continue
         for tm in GOAL_TPL.finditer(item):
             kind_tpl = tm.group(1).lower()
