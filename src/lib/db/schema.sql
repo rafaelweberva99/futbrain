@@ -85,6 +85,20 @@ CREATE TABLE IF NOT EXISTS attendances (
 );
 CREATE INDEX IF NOT EXISTS idx_attendances_match ON attendances(match_id);
 
+-- Goles de cada partido (versión argentina; la chilena no los carga). Un registro por gol.
+-- kind = 'gol' | 'penal' | 'en contra'. Un gol en contra se anota al equipo que lo recibe a favor;
+-- player es quien lo hizo. Se borran con el partido.
+CREATE TABLE IF NOT EXISTS goals (
+  match_id    TEXT NOT NULL REFERENCES matches(id) ON DELETE CASCADE,
+  team_id     TEXT NOT NULL REFERENCES teams(id),
+  player      TEXT NOT NULL,
+  minute      TEXT,
+  kind        TEXT NOT NULL DEFAULT 'gol' CHECK (kind IN ('gol', 'penal', 'en contra')),
+  source      TEXT NOT NULL,
+  source_ref  TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_goals_match ON goals(match_id);
+
 -- Bitácora de cargas de datos, para trazabilidad y verificación.
 CREATE TABLE IF NOT EXISTS ingestion_runs (
   id          INTEGER PRIMARY KEY AUTOINCREMENT,

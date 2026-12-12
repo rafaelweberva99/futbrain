@@ -292,3 +292,14 @@ html[data-site="ar"] [class^="outcome-"] > .match { box-shadow: inset 4px 0 0 va
 html[data-site="ar"] .outcome-G { --o: var(--win); }
 html[data-site="ar"] .outcome-E { --o: var(--draw); }
 html[data-site="ar"] .outcome-P { --o: var(--loss); }
+
+/* Goleadores que viste: podio con el número grande, como la tabla de la planilla */
+html[data-site="ar"] .scorers { background: linear-gradient(160deg, rgb(246 180 14 / 0.1), rgb(255 255 255 / 0.02) 45%); border-color: rgb(246 180 14 / 0.3); }
+html[data-site="ar"] .scorer-list li { padding: 6px 8px; border-radius: 10px; }
+html[data-site="ar"] .scorer-list li:nth-child(-n + 3) { background: rgb(255 255 255 / 0.04); }
+html[data-site="ar"] .scorer-list li:nth-child(1) .scorer-pos { color: var(--sol); }
+html[data-site="ar"] .scorer-pos { font-family: var(--display); font-size: 1.2rem; }
+html[data-site="ar"] .scorer-name { font-weight: 700; }
+html[data-site="ar"] .scorer-goals { font-family: var(--display); font-weight: 400; font-size: 1.5rem; color: var(--sol); }
+html[data-site="ar"] .scorer-bar > span { background: linear-gradient(90deg, var(--celeste), var(--sol)); }
+html[data-site="ar"] .match-goals { color: #c6d3e6; }

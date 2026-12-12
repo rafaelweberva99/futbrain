@@ -17,6 +17,9 @@
   (autores en el historial de cada artículo, URL en `source_ref`), con dos finales completadas desde RSSSF.
 - `wikipedia-*.csv`: armados a mano desde Wikipedia y RSSSF (URL en `source_ref`). Se publican bajo la
   misma licencia CC BY-SA 4.0.
+- `../goals/wikipedia.csv` (goleadores): sacados de los recuadros de partido (`football box`, `Partido`) de
+  Wikipedia en español (artículos de cada Copa) y en inglés (artículos de temporada de cada club), URL del
+  artículo en `source_ref`. Licencia CC BY-SA 4.0; autores en el historial de cada artículo.
 - `../verified.csv`: solo ids de partidos de esta base y el nombre del testigo que los confirma (ESPN,
   RSSSF o Promiedos); no copia datos de esos sitios.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
@@ -25,7 +28,7 @@
 `SITE_COUNTRY=ar` (o `DATA_DIR=data/ar`) el pie de página y `/datos` la muestran, desde `src/lib/site.ts`:
 
 > Datos de partidos: [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data),
-> Wikipedia en español y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo,
+> Wikipedia en español e inglés y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo,
 > Miguel Alvim Gonzalez, José Luis Pierrend,
 > Osvaldo Gorgazzi y colaboradores), bajo licencia CC BY-SA 4.0.
 

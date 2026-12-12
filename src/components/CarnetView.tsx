@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { goalLine, type Goal, type ScorersSummary } from "@/lib/domain/goals.ts";
 import { effectiveness, outcomeFor, type Breakdown, type Carnet } from "@/lib/domain/stats.ts";
 import type { AttendedMatch } from "@/lib/domain/types.ts";
 import type { Team } from "@/lib/repo/teams.ts";
@@ -69,12 +70,16 @@ export function CarnetView({
   carnet,
   attended,
   isOwner,
+  goals,
+  scorers,
 }: {
   username: string;
   club: Team;
   carnet: Carnet;
   attended: AttendedMatch[];
   isOwner: boolean;
+  goals?: Map<string, Goal[]>;
+  scorers?: ScorersSummary;
 }) {
   const c = carnet;
   const impact = c.impact;
@@ -236,6 +241,8 @@ export function CarnetView({
         <Memorable title="Último partido" match={c.last} />
       </section>
 
+      {scorers && scorers.withData > 0 && <ScorersCard scorers={scorers} />}
+
       <section className="grid grid-2">
         <div className="card">
           <h2>Por temporada</h2>
@@ -263,7 +270,15 @@ export function CarnetView({
         ) : (
           [...attended].reverse().map((m) => (
             <div key={m.id} className={`outcome-${outcomeFor(m, club.id) ?? "x"}`}>
-              <MatchRow match={m} highlight={club.id}>
+              <MatchRow
+                match={m}
+                highlight={club.id}
+                goals={
+                  goals?.has(m.id)
+                    ? { home: goalLine(goals.get(m.id)!, m.homeTeamId), away: goalLine(goals.get(m.id)!, m.awayTeamId) }
+                    : undefined
+                }
+              >
                 {m.mode === "infiltrado" && <span className="pill infiltrado">Infiltrado</span>}
               </MatchRow>
             </div>
@@ -271,5 +286,46 @@ export function CarnetView({
         )}
       </section>
     </div>
+  );
+}
+
+/** «Goleadores que viste»: la tabla de goleadores de la planilla de davo, armada con los partidos marcados. */
+function ScorersCard({ scorers }: { scorers: ScorersSummary }) {
+  const top = scorers.scorers.slice(0, 15);
+  const max = top[0]?.goals ?? 1;
+  const total = scorers.scorers.reduce((n, s) => n + s.goals, 0);
+  return (
+    <section className="card scorers">
+      <div className="row" style={{ justifyContent: "space-between", alignItems: "baseline" }}>
+        <h2 style={{ margin: 0 }}>Goleadores que viste</h2>
+        <span className="muted small">
+          {total} {total === 1 ? "gol" : "goles"} de tu club en {scorers.withData} de {scorers.total} partidos con detalle de goles
+        </span>
+      </div>
+      {top.length === 0 ? (
+        <p className="muted">En los partidos con detalle que viste, tu club no hizo goles.</p>
+      ) : (
+        <ol className="scorer-list">
+          {top.map((s, i) => (
+            <li key={s.player} className={s.player === "En contra" ? "own" : undefined}>
+              <span className="scorer-pos">{i + 1}</span>
+              <span className="scorer-name">
+                {s.player}
+                {s.penalties > 0 && <span className="muted small"> · {s.penalties} de penal</span>}
+              </span>
+              <span className="scorer-bar" aria-hidden>
+                <span style={{ width: `${(s.goals / max) * 100}%` }} />
+              </span>
+              <span className="scorer-goals">{s.goals}</span>
+            </li>
+          ))}
+        </ol>
+      )}
+      {scorers.withData < scorers.total && (
+        <p className="muted small" style={{ margin: "12px 0 0" }}>
+          {scorers.total - scorers.withData} de tus partidos todavía no tienen el detalle de goles cargado.
+        </p>
+      )}
+    </section>
   );
 }

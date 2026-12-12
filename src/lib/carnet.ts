@@ -1,5 +1,7 @@
 import type { Db } from "./db/client.ts";
+import { scorersSeen } from "./domain/goals.ts";
 import { buildCarnet } from "./domain/stats.ts";
+import { goalsForMatches } from "./repo/goals.ts";
 import { listAttended, listClubMatches } from "./repo/matches.ts";
 import { getTeam, listRivalries } from "./repo/teams.ts";
 import type { User } from "./repo/users.ts";
@@ -10,5 +12,6 @@ export function loadCarnet(db: Db, user: User) {
   if (!club) throw new Error(`Club ${user.clubId} no existe`);
   const attended = listAttended(db, user.id);
   const carnet = buildCarnet(attended, club.id, listRivalries(db), listClubMatches(db, club.id));
-  return { club, carnet, attended };
+  const goals = goalsForMatches(db, attended.map((m) => m.id));
+  return { club, carnet, attended, goals, scorers: scorersSeen(goals, attended, club.id) };
 }

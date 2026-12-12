@@ -145,6 +145,22 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   (7,0 %): ESPN 1 616, RSSSF 407, Promiedos 508. Los datos de los testigos no se guardan en el repo (ESPN no
   permite redistribuirlos); solo el id del partido y el nombre del testigo.
 
+## 4 ter. Goleadores
+
+- `goals/*.csv` (columnas `match_id`, `team_id`, `player`, `minute`, `kind` = `gol` / `penal` / `en contra`,
+  `source_ref`): la ingesta borra los goles de esta fuente y los vuelve a cargar; cada partido toma sus goles de
+  un solo archivo (el primero por orden alfabético que lo tenga) y se ignoran los de partidos que no están en la base.
+  En un gol en contra, `team_id` es el equipo que se benefició del gol.
+- `goals/wikipedia.csv` lo genera `scripts/ar/wiki_goals.py`
+  (`python3 -I scripts/ar/wiki_goals.py data/ar/galeriastats-ar.db data/ar/goals/wikipedia.csv <dir>...`): lee los
+  recuadros `football box` / `Partido` de wikitextos guardados (`.wiki`, con la URL del artículo en un `.url` al lado)
+  y solo acepta un partido si cuadra con la base (±1 día, mismo marcador, nombres de los clubes) y si la cantidad de
+  goles listados es igual al marcador. Fuentes: los artículos de cada edición de Libertadores, Sudamericana,
+  Conmebol y Mercosur en es.wiki y los artículos de temporada de clubes argentinos en en.wiki
+  (`AAAA–AA <club> season`).
+- El carnet muestra «Goleadores que viste» solo con los partidos que tienen detalle y dice cuántos no lo tienen.
+  Con más fuentes con licencia libre (por ejemplo las páginas de copas de RSSSF) se puede ampliar la cobertura.
+
 ## 5. Plan de carga por fuente
 
 | Tramo | Fuente principal | Testigo / relleno | Notas |

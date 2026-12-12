@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Extrae los goles (quién, minuto, penal o en contra) de las fichas de partido de Wikipedia y los
+vincula con los partidos de la base argentina.
+
+Uso:
+  python3 -I scripts/ar/wiki_goals.py <base.db> <salida.csv> <carpeta-wikitexto> [...más carpetas]
+
+Cada carpeta tiene archivos .wiki con el wikitexto de un artículo (temporadas de clubes en Wikipedia
+en inglés, «2019–20 Club Atlético Boca Juniors season», y ediciones de copas) y, opcionalmente, un
+.url al lado con su dirección, que queda en `source_ref`. Lee las plantillas {{football box}} y
+{{footballbox collapsible}}: date, team1, team2, score, goals1, goals2.
+
+Un partido se toma solo si la cantidad de goles listados coincide con el resultado (las fichas a medio
+completar se descartan) y si está en la base: misma fecha (±1 día), mismo resultado y al menos un club
+reconocible por nombre. Los goles en contra se anotan al equipo que los recibe a favor, como en la ficha.
+Las tarjetas y cambios ({{yel}}, {{sent off}}, {{sub}}) se ignoran.
+
+Salida: match_id,team_id,player,minute,kind,source_ref (kind: gol, penal o en contra). La licencia es la
+de Wikipedia (CC BY-SA 4.0); `source_ref` lleva el artículo.
+"""
+import collections
+import csv
+import datetime as dt
+import os
+import re
+import sqlite3
+import sys
+import unicodedata
+
+MONTHS = {m: i + 1 for i, m in enumerate(
+    'january february march april may june july august september october november december'.split())}
+MONTHS_ES = {m: i + 1 for i, m in enumerate(
+    'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
+
+
+def key(s):
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(c for c in s if not ('̀' <= c <= 'ͯ'))
+    return re.sub(r'[^a-z0-9]', '', s.lower())
+
+
+def templates(text, names):
+    """Devuelve el cuerpo de cada plantilla {{name ...}} (respetando llaves anidadas)."""
+    out = []
+    low = text.lower()
+    for name in names:
+        start = 0
+        pat = '{{' + name
+        while True:
+            i = low.find(pat, start)
+            if i < 0:
+                break
+            depth, j = 0, i
+            while j < len(text) - 1:
+                if text.startswith('{{', j):
+                    depth += 1
+                    j += 2
+                    continue
+                if text.startswith('}}', j):
+                    depth -= 1
+                    j += 2
+                    if depth == 0:
+                        break
+                    continue
+                j += 1
+            out.append((i, text[i + 2:j - 2]))
+            start = j
+    seen, res = set(), []
+    for i, b in sorted(out):
+        if i not in seen:  # «football box» también encuentra «football box collapsible»
+            seen.add(i); res.append(b)
+    return res
+
+
+def split_params(body):
+    """Parte «name|a=b|c=d» en un dict, sin cortar dentro de [[...]] ni {{...}}."""
+    parts, depth_sq, depth_br, cur = [], 0, 0, ''
+    i = 0
+    while i < len(body):
+        two = body[i:i + 2]
+        if two == '[[':
+            depth_sq += 1; cur += two; i += 2; continue
+        if two == ']]':
+            depth_sq -= 1; cur += two; i += 2; continue
+        if two == '{{':
+            depth_br += 1; cur += two; i += 2; continue
+        if two == '}}':
+            depth_br -= 1; cur += two; i += 2; continue
+        if body[i] == '|' and depth_sq == 0 and depth_br == 0:
+            parts.append(cur); cur = ''; i += 1; continue
+        cur += body[i]; i += 1
+    parts.append(cur)
+    params = {}
+    for p in parts[1:]:
+        if '=' in p:
+            k, v = p.split('=', 1)
+            params[k.strip().lower()] = v.strip()
+    return params
+
+
+def strip_links(s):
+    s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s)
+    s = re.sub(r'\{\{[^{}]*\}\}', '', s)
+    s = re.sub(r'<[^>]+>', '', s)
+    return s.strip()
+
+
+def parse_date(s):
+    m = re.search(r'\{\{\s*(?:start date|dts|fecha)[^|]*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})', s, re.I)
+    if m:
+        return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    t = strip_links(s).lower()
+    m = re.search(r'(\d{1,2})(?:\s+de)?\s+([a-záéíóú]+)(?:\s+de)?\s+(\d{4})', t)
+    if m:
+        mon = MONTHS.get(m.group(2)) or MONTHS_ES.get(key(m.group(2)))
+        if mon:
+            return dt.date(int(m.group(3)), mon, int(m.group(1)))
+    m = re.search(r'([a-z]+)\s+(\d{1,2}),?\s+(\d{4})', t)
+    if m and m.group(1) in MONTHS:
+        return dt.date(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2)))
+    m = re.search(r'(\d{4})-(\d{2})-(\d{2})', t)
+    if m:
+        return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    return None
+
+
+def team_name(s):
+    """«[[Club Atlético Huracán|Huracán]] {{fbaicon|ARG}}» → («Club Atlético Huracán», «Huracán»)."""
+    m = re.search(r'\[\[([^|\]]+)(?:\|([^\]]+))?\]\]', s)
+    if m:
+        return [re.sub(r'\s*\(.*?\)', '', m.group(1)).strip(), (m.group(2) or m.group(1)).strip()]
+    plain = strip_links(s)
+    return [plain]
+
+
+GOAL_TPL = re.compile(r'\{\{\s*(goal|pengoal|penalty goal|ogoal|own goal|gol|gol en contra|gol penal)\s*((?:\|[^{}]*)?)\}\}', re.I)
+
+
+def parse_goals(field):
+    """Goles de un lado: [(jugador, minuto, tipo)]."""
+    goals = []
+    # Cada jugador va separado por <br>, salto de línea o «;». El nombre es el enlace o el texto antes de la plantilla.
+    for item in re.split(r'<br\s*/?>|\n|;', field):
+        if not GOAL_TPL.search(item):
+            continue
+        link = re.search(r'\[\[([^|\]]+)(?:\|([^\]]+))?\]\]', item)
+        if link:
+            player = re.sub(r'\s*\(.*?\)', '', link.group(1)).strip()
+        else:
+            player = strip_links(item.split('{{', 1)[0]).strip(' ,')
+        if not player:
+            continue
+        for tm in GOAL_TPL.finditer(item):
+            kind_tpl = tm.group(1).lower()
+            args = [a.strip() for a in tm.group(2).split('|')[1:]]
+            # {{goal|65||73|pen.}}: minutos en posiciones impares, notas en las pares.
+            pairs = []
+            for k in range(0, len(args), 2):
+                minute = args[k]
+                note = args[k + 1] if k + 1 < len(args) else ''
+                if minute or note:
+                    pairs.append((minute, note))
+            if not pairs:
+                pairs = [('', '')]
+            for minute, note in pairs:
+                n = note.lower()
+                if kind_tpl in ('ogoal', 'own goal', 'gol en contra') or re.search(r'\bo\.?\s?g\b|en contra|\bp\.?\s?p\b|propia', n):
+                    kind = 'en contra'
+                elif kind_tpl in ('pengoal', 'penalty goal', 'gol penal') or re.search(r'pen|p\.', n):
+                    kind = 'penal'
+                else:
+                    kind = 'gol'
+                mm = re.match(r"\s*(\d{1,3})(?:\s*\+\s*(\d{1,2}))?", minute)
+                minute_txt = (mm.group(1) + (f"+{mm.group(2)}" if mm.group(2) else '')) if mm else ''
+                goals.append((player, minute_txt, kind))
+    return goals
+
+
+def parse_score(s):
+    t = strip_links(s)
+    m = re.search(r'(\d+)\s*[–\-−:]\s*(\d+)', t)
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
+def boxes(text):
+    for body in templates(text, ['football box collapsible', 'footballbox collapsible', 'football box', 'footballbox', 'partido']):
+        p = split_params(body)
+        if not {'team1', 'team2', 'score'} <= p.keys() and not ({'local', 'resultado'} <= p.keys() and ({'visita', 'visitante'} & p.keys())):
+            continue
+        t1 = p.get('team1', p.get('local', ''))
+        t2 = p.get('team2', p.get('visita', p.get('visitante', '')))
+        score = parse_score(p.get('score', p.get('resultado', '')))
+        date = parse_date(p.get('date', p.get('fecha', '')))
+        if not score or not date:
+            continue
+        g1 = parse_goals(p.get('goals1', p.get('goleslocal', '')))
+        g2 = parse_goals(p.get('goals2', p.get('golesvisita', p.get('golesvisitante', ''))))
+        yield date, team_name(t1), team_name(t2), score, g1, g2
+
+
+def same(written, names):
+    w = key(written)
+    if len(w) < 3:
+        return False
+    for n in names:
+        n = key(n)
+        if n and (w[:6] in n or n[:6] in w):
+            return True
+    return False
+
+
+def main():
+    db_path, out_path, dirs = sys.argv[1], sys.argv[2], sys.argv[3:]
+    db = sqlite3.connect(db_path)
+    names = {tid: [name, short, tid.replace('-', ' ')] for tid, name, short in
+             db.execute('SELECT id, name, short_name FROM teams')}
+    by_date = collections.defaultdict(list)
+    for row in db.execute('SELECT id, date, home_team_id, away_team_id, home_goals, away_goals FROM matches '
+                          'WHERE home_goals IS NOT NULL'):
+        by_date[row[1]].append(row)
+
+    stats = collections.Counter()
+    goals_by_match = {}
+    for d in dirs:
+        for fn in sorted(os.listdir(d)):
+            if not fn.endswith('.wiki'):
+                continue
+            text = open(os.path.join(d, fn), encoding='utf-8').read()
+            url_file = os.path.join(d, fn[:-5] + '.url')
+            ref = open(url_file).read().strip() if os.path.exists(url_file) else fn[:-5]
+            for date, n1, n2, (s1, s2), g1, g2 in boxes(text):
+                stats['fichas'] += 1
+                if len(g1) != s1 or len(g2) != s2:
+                    stats['goles incompletos'] += 1
+                    continue
+                hit = None
+                # ±1 día basta con que cuadre un club; ±2-3 días (partido reprogramado) exige los dos.
+                for k in (0, -1, 1, -2, 2, -3, 3):
+                    day = (date + dt.timedelta(days=k)).isoformat()
+                    both = abs(k) > 1
+                    for mid, _, h, a, hg, ag in by_date.get(day, []):
+                        for swapped, (m1, m2) in ((False, (n1, n2)), (True, (n2, n1))):
+                            if (hg, ag) != ((s2, s1) if swapped else (s1, s2)):
+                                continue
+                            ok_h = any(same(x, names[h]) for x in m1)
+                            ok_a = any(same(x, names[a]) for x in m2)
+                            if (ok_h and ok_a) if both else (ok_h or ok_a):
+                                hit = (mid, h, a, swapped); break
+                        if hit:
+                            break
+                    if hit:
+                        break
+                if not hit:
+                    stats['sin partido en la base'] += 1
+                    continue
+                mid, h, a, swapped = hit
+                if mid in goals_by_match:
+                    stats['repetidas'] += 1
+                    continue
+                side1, side2 = (a, h) if swapped else (h, a)
+                goals_by_match[mid] = [(mid, side1, *g, ref) for g in g1] + [(mid, side2, *g, ref) for g in g2]
+                stats['partidos con goles'] += 1
+    with open(out_path, 'w', encoding='utf-8', newline='') as fh:
+        w = csv.writer(fh)
+        w.writerow(['match_id', 'team_id', 'player', 'minute', 'kind', 'source_ref'])
+        rows = sorted(r for rs in goals_by_match.values() for r in rs)
+        w.writerows(rows)
+    print(f'{out_path}: {len(rows)} goles en {len(goals_by_match)} partidos; {dict(stats)}', file=sys.stderr)
+
+
+if __name__ == '__main__':
+    main()

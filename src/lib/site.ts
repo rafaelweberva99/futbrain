@@ -233,6 +233,12 @@ const AR: SiteConfig = {
         "Copas Libertadores, Sudamericana, Conmebol y Mercosur, finales, liguillas y copas especiales (autores en el historial de cada artículo; CC BY-SA 4.0).",
     },
     {
+      name: "Wikipedia en inglés",
+      url: "https://en.wikipedia.org/",
+      detail:
+        "Goleadores de los partidos con detalle, junto con los artículos de copas en español (autores en el historial de cada artículo; CC BY-SA 4.0).",
+    },
+    {
       name: "RSSSF",
       url: "https://www.rsssf.org/",
       detail:

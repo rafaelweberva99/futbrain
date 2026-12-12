@@ -20,8 +20,8 @@ describe("site", () => {
   it("la versión argentina lleva la licencia y las fuentes que exige CC BY-SA", () => {
     const ar = site({ SITE_COUNTRY: "ar" });
     expect(ar.license?.name).toBe("CC BY-SA 4.0");
-    expect(ar.sources.map((s) => s.name)).toEqual(["rhinoah/futbol-argentino-data", "Wikipedia en español", "RSSSF"]);
-    expect(ar.sources[2].detail).toContain("Osvaldo Gorgazzi");
+    expect(ar.sources.map((s) => s.name)).toEqual(["rhinoah/futbol-argentino-data", "Wikipedia en español", "Wikipedia en inglés", "RSSSF"]);
+    expect(ar.sources[3].detail).toContain("Osvaldo Gorgazzi");
   });
 
   it("Chile no cambia", () => {

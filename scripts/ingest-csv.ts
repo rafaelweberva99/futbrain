@@ -5,6 +5,7 @@
  * (source = sources.json → csv.id) que ya no están en ningún CSV, salvo los que tengan asistencias.
  * Si existe <DATA_DIR>/verified.csv (columnas id,witness), marca verified = 1 en esos partidos y 0 en el
  * resto de esta fuente: son los confirmados por una segunda fuente (ver scripts/ar/build_verified.py).
+ * Si existe <DATA_DIR>/goals/*.csv, recarga los goles de esta fuente (ver scripts/ar/wiki_goals.py).
  *
  * Uso (versión argentina): npm run data:ingest:ar
  *   equivale a DATA_DIR=data/ar DATABASE_PATH=data/ar/galeriastats-ar.db node ... scripts/ingest-csv.ts
@@ -54,6 +55,7 @@ let errorCount = 0;
 const seen = new Map<string, string>();
 let pruned = 0;
 let verified = 0;
+let goalsLoaded = 0;
 db.exec("BEGIN");
 try {
   for (const file of files) {
@@ -111,6 +113,29 @@ try {
     }
     if (missing.length) console.warn(`verified.csv: ${missing.length} ids no están en la base: ${missing.slice(0, 10).join(", ")}${missing.length > 10 ? ", …" : ""}`);
   }
+  // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py.
+  const goalsDir = path.join(dataDir(), "goals");
+  const goalFiles = existsSync(goalsDir) ? readdirSync(goalsDir).filter((f) => f.endsWith(".csv")).sort() : [];
+  if (goalFiles.length) {
+    db.prepare("DELETE FROM goals WHERE source = ?").run(cfg.id);
+    const insGoal = db.prepare(
+      "INSERT INTO goals (match_id, team_id, player, minute, kind, source, source_ref) SELECT ?, ?, ?, ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM matches WHERE id = ?)",
+    );
+    let missingGoals = 0;
+    // Un partido toma los goles de un solo archivo (el primero en orden alfabético), para no duplicarlos.
+    const owner = new Map<string, string>();
+    for (const file of goalFiles) {
+      for (const g of parseCsv(readFileSync(path.join(goalsDir, file), "utf8").replace(/^\uFEFF/, ""))) {
+        if (!g.match_id) continue;
+        if ((owner.get(g.match_id) ?? file) !== file) continue;
+        owner.set(g.match_id, file);
+        const r = insGoal.run(g.match_id, g.team_id, g.player, g.minute || null, g.kind || "gol", cfg.id, `${file}#${g.source_ref ?? ""}`, g.match_id);
+        if (Number(r.changes)) goalsLoaded++;
+        else missingGoals++;
+      }
+    }
+    if (missingGoals) console.warn(`goals/: ${missingGoals} goles de partidos que no están en la base`);
+  }
   db.exec("COMMIT");
 } catch (e) {
   db.exec("ROLLBACK");
@@ -119,7 +144,7 @@ try {
 
 const corrections = loadCorrections();
 const applied = applyCorrections(db, corrections, (n) => resolver.resolve(n));
-console.log(`\nTotal: ${total} partidos cargados; ${errorCount} filas con errores; ${applied} de ${corrections.length} correcciones aplicadas; ${pruned} partidos obsoletos borrados; ${verified} verificados con segunda fuente.`);
+console.log(`\nTotal: ${total} partidos cargados; ${errorCount} filas con errores; ${applied} de ${corrections.length} correcciones aplicadas; ${pruned} partidos obsoletos borrados; ${verified} verificados con segunda fuente; ${goalsLoaded} goles.`);
 if (unknownTeams.size) {
   console.log(`${unknownTeams.size} clubes fuera del catálogo (creados automáticamente; agrega alias en ${path.relative(process.cwd(), dataDir())}/catalog/teams.json si corresponde):`);
   console.log([...unknownTeams.entries()].sort().map(([n, c]) => `${n} (${c})`).join(", "));
