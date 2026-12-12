@@ -157,13 +157,17 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   (`python3 -I scripts/ar/wiki_goals.py data/ar/galeriastats-ar.db data/ar/goals/1-wikipedia.csv <dir>...`): lee los
   recuadros `football box` / `Partido` / `Partidos` de wikitextos guardados (`.wiki`, con la URL del artículo en un
   `.url` al lado) y acepta un partido si cuadra con la base (±1 día con un club reconocible, ±3 días con los dos, mismo
-  marcador). Fuentes, al 12-12-2026:
-  - es.wiki: cada edición de Libertadores, Sudamericana, Conmebol y Mercosur, y los anexos de temporada de clubes
-    (`Anexo:Temporada AAAA del <club>`, categoría «Temporadas de los equipos de fútbol de Argentina» y búsqueda por
-    prefijo; ~360 artículos);
-  - en.wiki: artículos de temporada de clubes (`AAAA–AA <club> season`, categoría «Argentine football club seasons»,
-    ~150), fases de Libertadores y Sudamericana 2005-2026 (`group stage`, `final stages`…), Copa Argentina, Copa de la
-    Liga, Supercopas y Recopa (~290).
+  marcador). Fuentes, al 12-12-2026 (unos 2 600 artículos):
+  - es.wiki: cada edición de Libertadores, Sudamericana, Conmebol y Mercosur con sus anexos por fase y grupo
+    (`Anexo:Grupo 3 de la Copa Libertadores 2011`…); los anexos de resultados de Primera
+    (`Anexo:Torneo Clausura 2012 (Argentina) - Resultados`, `Anexo:Campeonato de Primera División 2016-17 (Argentina) -
+    Resultados`…, de 2010 a 2019) y de Copa Argentina; los anexos de temporada de clubes (`Anexo:Temporada AAAA del
+    <club>`, categoría «Temporadas de los equipos de fútbol de Argentina» y listado por prefijo).
+  - en.wiki: artículos de temporada de clubes (`AAAA–AA <club> season`, categoría «Argentine football club seasons»),
+    fases de Libertadores y Sudamericana (`group stage`, `Second Stage`, `final stages`…), Copa Argentina, Copa de la
+    Liga, Supercopas y Recopa.
+  Wikipedia no tiene goleadores partido a partido de Primera 1991-1995 y 2009, de la Liga Profesional 2019-2024 (salvo
+  en los artículos de algunos clubes) ni de la Primera Nacional (solo liguillas y finales).
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
   por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`
@@ -177,8 +181,11 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
   (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
   iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.
-- Cobertura (lados argentinos con goles cuyos goleadores están completos): copas Conmebol y Copa Argentina 2013-2026,
-  85-100 %; Primera 2002-2008 y 2025, 75-99 %; Primera 1991-1994 y 2009-2012, 10-28 %; Primera Nacional, 0-50 %.
+- Cobertura (lados argentinos con goles cuyos goleadores están completos), al 12-12-2026: Libertadores y
+  Sudamericana 85-100 % casi todos los años; Copa Argentina 2013-2026, 97-100 %; Primera 2002, 2005, 2007-2008 y
+  2012-2018, 81-99 %; Primera 1991-1994, 2009 y 2019-2024, 10-54 %; Copa de la Liga 2020-2024, 33-46 %; Primera
+  Nacional, 0-51 %. En el carnet, contando los partidos en que el club no hizo goles: Boca 86 %, River 88 %,
+  Rosario Central 97 %, el resto de los grandes 60-75 %.
 
 ## 5. Plan de carga por fuente
 
