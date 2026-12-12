@@ -35,10 +35,16 @@ def ids_for(name):
 games = {}
 for l in open(src):
     r = json.loads(l)
-    if r.get('st') == 3 and 'ev' in r and r.get('sc') and None not in r['sc']:
+    if r.get('st') == 3 and 'ev' in r and r.get('tu') and r.get('sc') and None not in r['sc']:
         games[r['n']] = r
 learned = {}
-def tid(name): return learned.get(name) or ids_for(name)
+names = collections.defaultdict(set)
+for g in games.values():
+    for t, u in zip(g['t'], g['tu']): names[t].add(u)
+ambiguous = {u for v in names.values() if len(v) > 1 for u in v}
+def tid(name, url):
+    # url_name de Promiedos es único por club (el nombre visible no: "Estudiantes" = Buenos Aires o Río Cuarto)
+    return learned.get(url) or ids_for(url.replace('-', ' ')) or (None if url in ambiguous else ids_for(name))
 
 def candidates(g):
     dd, mm, yy = g['d'][:10].split('-')
@@ -48,7 +54,7 @@ def candidates(g):
             yield m
 
 def match(g, learn):
-    h, a = tid(g['t'][0]), tid(g['t'][1]); sh, sa = int(g['sc'][0]), int(g['sc'][1])
+    h, a = tid(g['t'][0], g['tu'][0]), tid(g['t'][1], g['tu'][1]); sh, sa = int(g['sc'][0]), int(g['sc'][1])
     best = None
     for m in candidates(g):
         if m[2] == h and m[3] == a: return m, False
@@ -57,8 +63,8 @@ def match(g, learn):
             best = (m, False)
     if best:
         m = best[0]
-        if m[2] == h and a is None: learned[g['t'][1]] = m[3]
-        elif m[3] == a and h is None: learned[g['t'][0]] = m[2]
+        if m[2] == h and a is None: learned[g['tu'][1]] = m[3]
+        elif m[3] == a and h is None: learned[g['tu'][0]] = m[2]
         else: return None
         return best
     return None
@@ -84,7 +90,7 @@ for learn in (False, True, False):
             for p, mi, kind in gl:
                 rows.append([m[0], team_id, p, mi, kind, f'promiedos:{"".join(chr(97+int(c)) for c in str(n))}'])
 stats['partidos promiedos'] = len(games); stats['cruzados'] = len(done)
-unk = collections.Counter(x for g in games.values() if g['n'] not in done for x in g['t'] if not tid(x))
+unk = collections.Counter(x for g in games.values() if g['n'] not in done for x, u in zip(g['t'], g['tu']) if not tid(x, u))
 with open(out, 'w', newline='') as f:
     w = csv.writer(f); w.writerow(['match_id', 'team_id', 'player', 'minute', 'kind', 'source_ref']); w.writerows(rows)
-print(dict(stats)); print('aprendidos', len(learned)); print('sin equipo', unk.most_common(25))
+print(dict(stats)); print('aprendidos', sorted(learned.items())); print('sin equipo', unk.most_common(25))
