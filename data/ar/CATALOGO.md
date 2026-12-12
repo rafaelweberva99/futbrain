@@ -178,6 +178,10 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   cantidad de goles leída es igual al marcador de la base, con el local correcto. En los 830 partidos que también están
   en Wikipedia, solo 2 difieren en el equipo de un gol (goles en contra marcados en una fuente y no en la otra); el
   resto de las diferencias son de grafía o apodos («Jorginho» / «Silva»).
+  B Nacional: RSSSF da goleadores de 1999-2000 a 2006-07 (en 2003-04 y 2005-06, solo parte de las fechas); 1990-91 a
+  1998-99 y 2007-08 a 2009-10 no los traen, y Wikipedia tampoco (los artículos de temporada solo tienen tablas y
+  finales). Un corchete sin cerrar en la página no se extiende a los renglones sin sangría, y la fecha de
+  `Round N [Aug 14]` sirve para elegir entre partidos repetidos.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
   (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
   iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.
@@ -193,10 +197,10 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Sudamericana (`dij`), supercopas y Recopa. Al 12-12-2026: 43 384 ids consultados, 16 972 partidos terminados, 15 402
   cruzados con la base, 19 607 lados completos. Promiedos tiene detalle desde 2010; los equipos se identifican por su
   `url_name` (el nombre visible es ambiguo: «Estudiantes» es Buenos Aires o Río Cuarto).
-- Cobertura (lados con goles cuyos goleadores están completos), al 12-12-2026, con los tres archivos: 30 980 de
-  48 592 (64 %); 24 755 de 36 078 partidos con todo el detalle. Por temporada: 2011-2026, 93-100 %; 2010, 54 %;
-  1999-2008, 49-66 %; 1990, 1995-1998, 16-43 %; 1991-1994 y 2009, 8-13 % (sin fuente partido a partido: ni
-  Wikipedia, ni RSSSF, ni Promiedos). Sin el archivo local de Promiedos la base queda en 40 % (19 344 lados).
+- Cobertura (lados con goles cuyos goleadores están completos), al 12-12-2026, con los tres archivos: 33 895 de
+  48 592 (70 %). Por temporada: 2011-2026, 93-100 %; Primera 1999-2008, 50-66 %; B Nacional 1999-2006, 41-89 %. Sin
+  fuente partido a partido (ni Wikipedia, ni RSSSF, ni Promiedos): B Nacional 1990-1998 y 2007-2009, Primera
+  1991-1994 y 2009. Sin el archivo local de Promiedos la base queda cerca de 46 %.
 
 ## 5. Plan de carga por fuente
 

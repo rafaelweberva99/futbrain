@@ -40,7 +40,7 @@ MONTHS = {m: i + 1 for i, m in enumerate('jan feb mar apr may jun jul aug sep oc
 SCORE = re.compile(r'(?<![\d:/+\'])(\d{1,2})\s?-\s?(\d{1,2})(?![\d\'])')
 NOTE_START = re.compile(r'^\s*(played|at |awarded|originally|abandon|aet|a\.e\.t|susp|replay|match|annul|note|'
                         r'jugado|ida|vuelta|first leg|second leg|both|won|\d+-\d+ on pen|pen)', re.I)
-DATE_BR = re.compile(r'^\s*[\[(]\s*(?:[A-Za-z]+,?\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})', re.I)
+DATE_BR = re.compile(r'^\s*(?:(?:round|fecha|matchday|jornada)\s*\d+\s*)?[\[(]\s*(?:[A-Za-z]+,?\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})', re.I)
 DATE_DM = re.compile(r'^\s*(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*:', re.I)
 DATE_MD = re.compile(r'^\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*:', re.I)
 OG = re.compile(r'\(o\.\)|\b(o\.?\s?g\.?|o/g|own goal|own|en contra|e/c|pp)\b|\d(og|o\.g\.)\b|\(og\)', re.I)
@@ -92,6 +92,9 @@ def kind_of_name(text):
 def clean_minute(text):
     m = re.match(r"\s*(\d{1,3})(?:\s?\+\s?(\d{1,2}))?", text)
     return (m.group(1) + (f'+{m.group(2)}' if m.group(2) else '')) if m else ''
+
+
+NOTE_NAME = re.compile(r'\b(remaining|score|allowed|stand|played|abandoned|awarded|originally|suspended|replay|minutes)\b', re.I)
 
 
 def clean_player(s):
@@ -146,6 +149,9 @@ def parse_side(text):
         goals += [(name, '', kind_of(extra))] * count
         last = name
     if pending:
+        return None
+    # notas de RSSSF leídas como nombre («Remaining», «Score allowed to stand»): el lado no se usa
+    if any(NOTE_NAME.search(g[0]) for g in goals):
         return None
     return goals
 
@@ -217,9 +223,13 @@ def read_blocks(lines):
         while j < n and lines[j].startswith((' ', '\t')) and lines[j].lstrip().startswith('['):
             # un renglón de corchetes; puede seguir en los renglones siguientes hasta cerrar
             text = lines[j]
-            while text.count('[') > text.count(']') and j + 1 < n:
+            # solo sigue en renglones con sangría: RSSSF a veces deja el corchete sin cerrar
+            while text.count('[') > text.count(']') and j + 1 < n and lines[j + 1].startswith((' ', '\t')) \
+                    and not lines[j + 1].lstrip().startswith('['):
                 j += 1
                 text += ' ' + lines[j].strip()
+            if text.count('[') > text.count(']'):
+                text += ']'
             groups = [g.strip() for g in re.findall(r'\[([^\]]*)\]', text)]
             if groups and not NOTE_START.match(groups[0]) and re.search(r'[A-Za-zÁ-ú]{2}', groups[0]):
                 groups_per_bracket.append(groups[:2])
