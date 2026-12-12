@@ -181,11 +181,22 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
   (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
   iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.
-- Cobertura (lados argentinos con goles cuyos goleadores están completos), al 12-12-2026: Libertadores y
-  Sudamericana 85-100 % casi todos los años; Copa Argentina 2013-2026, 97-100 %; Primera 2002, 2005, 2007-2008 y
-  2012-2018, 81-99 %; Primera 1991-1994, 2009 y 2019-2024, 10-54 %; Copa de la Liga 2020-2024, 33-46 %; Primera
-  Nacional, 0-51 %. En el carnet, contando los partidos en que el club no hizo goles: Boca 86 %, River 88 %,
-  Rosario Central 97 %, el resto de los grandes 60-75 %.
+- `goals/3-promiedos.csv` (**local, no se versiona**: Promiedos no declara licencia) lo genera
+  `scripts/ar/promiedos_goals.py` (`python3 -I scripts/ar/promiedos_goals.py <rastreo.jsonl> data/ar/galeriastats-ar.db
+  data/ar/goals/3-promiedos.csv`) desde el gamecenter de `api.promiedos.com.ar` (encabezado `X-VER`). Eventos: tipo 1
+  gol, 3 penal, 2 en contra (el equipo es el beneficiado); 9 = gol anulado y 7 = penal errado se ignoran, igual que
+  la tanda de penales. Los ids de partido son números escritos con letras (a=0…j=9), globales para todos los deportes;
+  `league/games` y `games/dd-mm-aaaa` solo listan desde 2025, así que los años anteriores se alcanzan rastreando: desde
+  los partidos 2025-2026, los ids vecinos (el fixture de un torneo se crea en un bloque contiguo) y los
+  `head_to_head` (los últimos 5 cruces, con id), limitado a Liga Profesional (`hc`, que incluye los torneos viejos de
+  Primera), Primera Nacional (`ebj`), Copa de la Liga (`hcbe`), Copa Argentina (`gea`), Libertadores (`bac`),
+  Sudamericana (`dij`), supercopas y Recopa. Al 12-12-2026: 43 384 ids consultados, 16 972 partidos terminados, 15 402
+  cruzados con la base, 19 607 lados completos. Promiedos tiene detalle desde 2010; los equipos se identifican por su
+  `url_name` (el nombre visible es ambiguo: «Estudiantes» es Buenos Aires o Río Cuarto).
+- Cobertura (lados con goles cuyos goleadores están completos), al 12-12-2026, con los tres archivos: 30 980 de
+  48 592 (64 %); 24 755 de 36 078 partidos con todo el detalle. Por temporada: 2011-2026, 93-100 %; 2010, 54 %;
+  1999-2008, 49-66 %; 1990, 1995-1998, 16-43 %; 1991-1994 y 2009, 8-13 % (sin fuente partido a partido: ni
+  Wikipedia, ni RSSSF, ni Promiedos). Sin el archivo local de Promiedos la base queda en 40 % (19 344 lados).
 
 ## 5. Plan de carga por fuente
 

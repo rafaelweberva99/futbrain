@@ -25,6 +25,8 @@
   sudamericanas (URL en `source_ref`), con los mismos autores y condiciones que los partidos de RSSSF de arriba
   (Osvaldo Gorgazzi, Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo y
   colaboradores). Se publican bajo CC BY-SA 4.0 junto con el resto.
+- `../goals/3-promiedos.csv` (goleadores, si existe localmente): derivado del gamecenter de Promiedos, que no
+  declara licencia. No se versiona ni se publica (`.gitignore`); hace falta su permiso antes de desplegarlo.
 - `../verified.csv`: solo ids de partidos de esta base y el nombre del testigo que los confirma (ESPN,
   RSSSF o Promiedos); no copia datos de esos sitios.
 - `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
