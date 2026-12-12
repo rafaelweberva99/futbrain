@@ -208,6 +208,9 @@ match_id,team_id,player,minute,kind,source_ref
 1992-05-23_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Guillermo Barros Schelotto,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1991-92_del_Club_Atl%C3%A9tico_Rosario_Central
 1992-05-27_newells-old-boys_america-de-cali-col,america-de-cali-col,Antony de Ávila,10,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_1992
 1992-05-27_newells-old-boys_america-de-cali-col,newells-old-boys,Alfredo Mendoza,77,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_1992
+1992-05-31_boca-juniors_cruzeiro-bra,boca-juniors,Diego Soñora,27,gol,https://en.wikipedia.org/wiki/1992_Copa_Master_de_Supercopa_Final
+1992-05-31_boca-juniors_cruzeiro-bra,boca-juniors,Giuntini,71,gol,https://en.wikipedia.org/wiki/1992_Copa_Master_de_Supercopa_Final
+1992-05-31_boca-juniors_cruzeiro-bra,cruzeiro-bra,Edson,37,gol,https://en.wikipedia.org/wiki/1992_Copa_Master_de_Supercopa_Final
 1992-06-03_america-de-cali-col_newells-old-boys,america-de-cali-col,Jorge da Silva,89,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_1992
 1992-06-03_america-de-cali-col_newells-old-boys,newells-old-boys,Mauricio Pochettino,4,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_1992
 1992-06-07_chaco-for-ever_atletico-tucuman,atletico-tucuman,Claudio Úbeda,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1991-92_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -282,17 +285,33 @@ match_id,team_id,player,minute,kind,source_ref
 1992-12-13_huracan_rosario-central,huracan,Mariano Dalla Libera,30,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1992-12-20_rosario-central_ferro-carril-oeste,ferro-carril-oeste,José Forte,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1992-12-20_rosario-central_ferro-carril-oeste,rosario-central,Omar Palma,66,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
+1993-02-07_river-plate_newells-old-boys,newells-old-boys,Julio Zamora,70,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1993-02-21_rosario-central_river-plate,river-plate,Ariel Ortega,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-02-21_rosario-central_river-plate,rosario-central,José Luis Rodríguez,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-02-21_rosario-central_river-plate,rosario-central,Marcelo Delgado,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
+1993-02-23_cerro-porteno-par_river-plate,cerro-porteno-par,Carlos Chávez,1,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-02-23_cerro-porteno-par_river-plate,cerro-porteno-par,Leonardo Astrada,81,en contra,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-02-23_cerro-porteno-par_river-plate,river-plate,Ramón Medina Bello,23,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-02-26_olimpia-par_river-plate,olimpia-par,Gabriel González,70,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-02-26_olimpia-par_river-plate,river-plate,Ramón Medina Bello,55,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1993-02-28_newells-old-boys_rosario-central,newells-old-boys,Eduardo Berizzo,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-02-28_newells-old-boys_rosario-central,rosario-central,José Luis Rodríguez,89,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-03-03_rosario-central_gimnasia-la-plata,gimnasia-la-plata,Carlos Morales Santos,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-03-03_rosario-central_gimnasia-la-plata,rosario-central,Federico Lussenhoff,34,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
+1993-03-06_deportivo-laferrere_quilmes,deportivo-laferrere,Ronald Baroni,44,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-06_deportivo-laferrere_quilmes,deportivo-laferrere,Ronald Baroni,61,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1993-03-08_racing-club_rosario-central,racing-club,Alfredo Graciani,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-03-14_rosario-central_platense,platense,Marcelo Grioni,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
+1993-03-16_river-plate_cerro-porteno-par,cerro-porteno-par,Alex Rossi,33,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-16_river-plate_cerro-porteno-par,river-plate,Ramón Díaz,69,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-19_newells-old-boys_cerro-porteno-par,cerro-porteno-par,Virgilio Ferreira,39,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-19_newells-old-boys_cerro-porteno-par,cerro-porteno-par,Virgilio Ferreira,73,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-19_newells-old-boys_cerro-porteno-par,newells-old-boys,Gerardo Martino,84,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1993-03-21_deportivo-mandiyu_rosario-central,deportivo-mandiyu,Pedro Barrios,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-03-21_deportivo-mandiyu_rosario-central,rosario-central,Alberto Boggio,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
+1993-03-23_newells-old-boys_olimpia-par,newells-old-boys,Mauricio Pochettino,21,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-23_newells-old-boys_olimpia-par,olimpia-par,Mauricio Pochettino,13,en contra,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1993-03-26_river-plate_olimpia-par,river-plate,Pablo Lavallén,87,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1993-03-28_rosario-central_talleres,rosario-central,Leonardo Madelón,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-03-28_rosario-central_talleres,rosario-central,Leonardo Madelón,89,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1992-93_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-04-07_newells-old-boys_sao-paulo-bra,newells-old-boys,Alfredo Mendoza,35,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_1993
@@ -401,6 +420,10 @@ match_id,team_id,player,minute,kind,source_ref
 1993-12-11_rosario-central_independiente,rosario-central,Jorge Balbis,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-12-18_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Fabián Fernández,55,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
 1993-12-18_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Hugo Romeo Guerra,89,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
+1994-01-30_gimnasia-la-plata_river-plate,gimnasia-la-plata,Guillermo Barros Schelotto,89,gol,https://en.wikipedia.org/wiki/1993_Copa_Centenario_Final
+1994-01-30_gimnasia-la-plata_river-plate,gimnasia-la-plata,Hugo Guerra,44,gol,https://en.wikipedia.org/wiki/1993_Copa_Centenario_Final
+1994-01-30_gimnasia-la-plata_river-plate,gimnasia-la-plata,P. Fernández,76,gol,https://en.wikipedia.org/wiki/1993_Copa_Centenario_Final
+1994-01-30_gimnasia-la-plata_river-plate,river-plate,Villalba,49,gol,https://en.wikipedia.org/wiki/1993_Copa_Centenario_Final
 1994-03-06_velez-sarsfield_rosario-central,rosario-central,Marcelo Delgado,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
 1994-03-06_velez-sarsfield_rosario-central,velez-sarsfield,Patricio Camps,19,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
 1994-03-18_gimnasia-y-tiro_rosario-central,gimnasia-y-tiro,Marcelo Herrera,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1993-94_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -530,9 +553,19 @@ match_id,team_id,player,minute,kind,source_ref
 1994-12-18_san-lorenzo_rosario-central,rosario-central,Darío Scotto,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1994-12-18_san-lorenzo_rosario-central,san-lorenzo,Paulo Silas,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1994-12-18_san-lorenzo_rosario-central,san-lorenzo,Paulo Silas,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
+1995-02-19_independiente_river-plate,independiente,Jorge Burruchaga,15,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-02-19_independiente_river-plate,river-plate,Pablo Rotchen,50,en contra,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-02-22_penarol-uru_independiente,independiente,Javier Mazzoni,57,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-02-22_penarol-uru_independiente,independiente,Jorge Burruchaga,63,penal,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-02-22_penarol-uru_independiente,penarol-uru,Martín Rodríguez,46,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-02-23_cerro-uru_river-plate,river-plate,Sergio Berti,67,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
 1995-03-04_rosario-central_river-plate,rosario-central,Darío Scotto,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-04_rosario-central_river-plate,rosario-central,Gonzalo Belloso,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-04_rosario-central_river-plate,rosario-central,Roberto Molina,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
+1995-03-08_deportivo-moron_sportivo-italiano,deportivo-moron,Joffre Arroyo,85,penal,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-03-08_penarol-uru_river-plate,penarol-uru,Marcelo Otero,68,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-03-08_penarol-uru_river-plate,river-plate,Enzo Francescoli,83,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-03-09_cerro-uru_independiente,cerro-uru,Jacinto Cabrera,12,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
 1995-03-11_gimnasia-jujuy_rosario-central,gimnasia-jujuy,Marcelo Trimarchi,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-11_gimnasia-jujuy_rosario-central,rosario-central,Pablo Sánchez,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-15_belgrano_rosario-central,belgrano,Luis Fabián Artime,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -542,6 +575,8 @@ match_id,team_id,player,minute,kind,source_ref
 1995-03-19_rosario-central_banfield,rosario-central,Darío Scotto,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-26_newells-old-boys_rosario-central,newells-old-boys,Leonardo Biagini,22,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-03-26_newells-old-boys_rosario-central,rosario-central,Darío Scotto,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
+1995-03-29_river-plate_independiente,river-plate,Hernán Díaz,54,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-03-29_river-plate_independiente,river-plate,Sergio Berti,19,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
 1995-04-02_rosario-central_deportivo-mandiyu,deportivo-mandiyu,Guido Alvarenga,4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-02_rosario-central_deportivo-mandiyu,deportivo-mandiyu,Pablo Pozzutto,73,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-02_rosario-central_deportivo-mandiyu,deportivo-mandiyu,Ricardo Escobar,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -549,6 +584,17 @@ match_id,team_id,player,minute,kind,source_ref
 1995-04-02_rosario-central_deportivo-mandiyu,rosario-central,Pablo Sánchez,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-10_deportivo-espanol_rosario-central,deportivo-espanol,Hugo Norberto Castillo,26,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-10_deportivo-espanol_rosario-central,deportivo-espanol,Wilson Núñez,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
+1995-04-13_river-plate_cerro-uru,river-plate,Ariel Ortega,56,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-13_river-plate_cerro-uru,river-plate,Enzo Francéscoli,15,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-13_river-plate_cerro-uru,river-plate,Hernán Crespo,80,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-13_river-plate_cerro-uru,river-plate,Hernán Crespo,87,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-13_river-plate_cerro-uru,river-plate,Matías Almeyda,25,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-14_independiente_penarol-uru,penarol-uru,Federico Magallanes,9,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-19_river-plate_penarol-uru,penarol-uru,Federico Magallanes,78,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-19_river-plate_penarol-uru,river-plate,Roberto Ayala,63,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-20_independiente_cerro-uru,cerro-uru,Jorge Almada,19,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-20_independiente_cerro-uru,independiente,Albeiro Usuriaga,34,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
+1995-04-20_independiente_cerro-uru,independiente,Juan Carlos Ramírez,61,gol,https://en.wikipedia.org/wiki/1995_Copa_Libertadores_group_stage
 1995-04-21_huracan_rosario-central,huracan,Mauricio Pineda,13,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-21_huracan_rosario-central,huracan,Víctor Delgado,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
 1995-04-21_huracan_rosario-central,rosario-central,Darío Scotto,21,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1994-95_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -797,6 +843,12 @@ match_id,team_id,player,minute,kind,source_ref
 1996-03-17_river-plate_belgrano,river-plate,Enzo Francescoli,23,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-03-17_river-plate_belgrano,river-plate,Enzo Francescoli,28,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-03-17_river-plate_belgrano,river-plate,Enzo Francescoli,72,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
+1996-03-18_minerven-ven_san-lorenzo,minerven-ven,Ariel Are,32,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-03-18_minerven-ven_san-lorenzo,minerven-ven,Félix Hernández,72,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-03-18_minerven-ven_san-lorenzo,san-lorenzo,Carlos Netto,20,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-03-18_minerven-ven_san-lorenzo,san-lorenzo,Claudio Biaggio,63,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-03-22_caracas-ven_san-lorenzo,caracas-ven,Gerson Díaz,55,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-03-22_caracas-ven_san-lorenzo,san-lorenzo,Rubén Bernuncio,80,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
 1996-03-22_velez-sarsfield_river-plate,river-plate,Hernán Crespo,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-03-22_velez-sarsfield_river-plate,river-plate,Juan Andrés Gómez,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-03-22_velez-sarsfield_river-plate,velez-sarsfield,Fernando Daniel Pandolfi,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
@@ -830,6 +882,10 @@ match_id,team_id,player,minute,kind,source_ref
 1996-04-07_boca-juniors_lanus,boca-juniors,Caniggia,20,gol,https://en.wikipedia.org/wiki/1995%E2%80%9396_Club_Atl%C3%A9tico_Boca_Juniors_season
 1996-04-07_boca-juniors_lanus,boca-juniors,Caniggia,70,gol,https://en.wikipedia.org/wiki/1995%E2%80%9396_Club_Atl%C3%A9tico_Boca_Juniors_season
 1996-04-07_boca-juniors_lanus,lanus,Ibagaza,62,gol,https://en.wikipedia.org/wiki/1995%E2%80%9396_Club_Atl%C3%A9tico_Boca_Juniors_season
+1996-04-09_san-lorenzo_minerven-ven,san-lorenzo,Claudio Biaggio,13,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-09_san-lorenzo_minerven-ven,san-lorenzo,Claudio Biaggio,78,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-09_san-lorenzo_minerven-ven,san-lorenzo,Esteban González,38,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-09_san-lorenzo_minerven-ven,san-lorenzo,Roberto Monserrat,45,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
 1996-04-12_racing-club_rosario-central,rosario-central,Raúl Gordillo,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_Rosario_Central
 1996-04-12_river-plate_minerven-ven,river-plate,Enzo Francescoli,19,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-04-12_river-plate_minerven-ven,river-plate,Enzo Francescoli,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
@@ -842,6 +898,12 @@ match_id,team_id,player,minute,kind,source_ref
 1996-04-14_river-plate_independiente,independiente,Gabriel Álvez,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-04-14_river-plate_independiente,independiente,Jorge Burruchaga,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-04-14_river-plate_independiente,river-plate,Gabriel Cedrés,16,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
+1996-04-16_san-lorenzo_caracas-ven,caracas-ven,Gerson Díaz,46,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-16_san-lorenzo_caracas-ven,san-lorenzo,Claudio Biaggio,15,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-16_san-lorenzo_caracas-ven,san-lorenzo,Claudio Rivadero,86,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-16_san-lorenzo_caracas-ven,san-lorenzo,Paulo Silas,77,penal,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-16_san-lorenzo_caracas-ven,san-lorenzo,Roberto Monserrat,43,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
+1996-04-16_san-lorenzo_caracas-ven,san-lorenzo,Roberto Monserrat,55,gol,https://en.wikipedia.org/wiki/1996_Copa_Libertadores_group_stage
 1996-04-19_river-plate_caracas-ven,river-plate,Facundo Villalba,55,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-04-19_river-plate_caracas-ven,river-plate,Hernán Crespo,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1995-96_del_Club_Atl%C3%A9tico_River_Plate
 1996-04-28_independiente_boca-juniors,boca-juniors,Manteca Martinez,16,gol,https://en.wikipedia.org/wiki/1995%E2%80%9396_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -1765,6 +1827,7 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-01_deportivo-espanol_river-plate,river-plate,Marcelo Gómez,0,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-01_deportivo-espanol_river-plate,river-plate,Marcelo Salas,49,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-01_rosario-central_argentinos-juniors,rosario-central,Horacio Carbonari,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
+1998-03-03_talleres_atletico-tucuman,talleres,Víctor Soria,54,penal,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-03-04_colon_river-plate,colon,Juan Pablo Sorín,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-04_colon_river-plate,river-plate,Celso Ayala,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-04_colon_river-plate,river-plate,Marcelo Escudero,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
@@ -1779,6 +1842,7 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-08_san-lorenzo_boca-juniors,boca-juniors,Palermo,7,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
 1998-03-08_san-lorenzo_boca-juniors,san-lorenzo,Basavilvaso,14,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
 1998-03-08_san-lorenzo_boca-juniors,san-lorenzo,Biagio,34,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
+1998-03-11_colon_sporting-cristal-per,colon,Nelson Agoglia,90,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-03-12_alianza-lima-per_river-plate,alianza-lima-per,Waldir Sáenz,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-12_alianza-lima-per_river-plate,river-plate,Juan Pablo Ángel,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-15_gimnasia-la-plata_river-plate,gimnasia-la-plata,Jorge San Esteban,87,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
@@ -1791,6 +1855,7 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-15_newells-old-boys_velez-sarsfield,velez-sarsfield,Patricio Camps,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
 1998-03-16_deportivo-espanol_rosario-central,deportivo-espanol,Gustavo Grondona,64,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
 1998-03-16_deportivo-espanol_rosario-central,rosario-central,Gabriel Loeschbor,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
+1998-03-18_colon_alianza-lima-per,colon,Gustavo Sandoval,79,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-03-19_sporting-cristal-per_river-plate,river-plate,Juan Pablo Ángel,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-19_sporting-cristal-per_river-plate,river-plate,Juan Pablo Ángel,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-19_sporting-cristal-per_river-plate,river-plate,Marcelo Escudero,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
@@ -1799,6 +1864,10 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-21_rosario-central_huracan,huracan,Sixto Peralta,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
 1998-03-21_rosario-central_huracan,rosario-central,Diego Ordóñez,13,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
 1998-03-21_rosario-central_huracan,rosario-central,Sebastián Flores Coronel,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
+1998-03-22_ferro-carril-oeste_deportivo-espanol,deportivo-espanol,Roberto Martínez,54,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1998-03-22_ferro-carril-oeste_deportivo-espanol,deportivo-espanol,Ronald Baroni,31,gol,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1998-03-22_ferro-carril-oeste_deportivo-espanol,ferro-carril-oeste,Pedro Camacho,69,penal,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
+1998-03-22_ferro-carril-oeste_deportivo-espanol,ferro-carril-oeste,Pedro Camacho,76,penal,https://en.wikipedia.org/wiki/1993_Copa_Libertadores_group_stage
 1998-03-22_independiente_boca-juniors,boca-juniors,Arruabarrena,19,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
 1998-03-22_independiente_boca-juniors,boca-juniors,Caniggia,39,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
 1998-03-22_independiente_boca-juniors,boca-juniors,Guillermo Barros Schelotto,65,gol,https://en.wikipedia.org/wiki/1997%E2%80%9398_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -1809,6 +1878,9 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-25_river-plate_colon,river-plate,Juan Pablo Ángel,71,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-25_river-plate_colon,river-plate,Martín Cardetti,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-03-25_river-plate_colon,river-plate,Martín Cardetti,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
+1998-03-28_almirante-brown_deportivo-moron,almirante-brown,Héctor Hurtado,65,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
+1998-03-28_almirante-brown_deportivo-moron,almirante-brown,Jairo Castillo,88,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
+1998-03-28_almirante-brown_deportivo-moron,deportivo-moron,Eduardo Lell,85,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-03-29_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Andrés Guglielminpietro,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
 1998-03-29_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Guillermo Carlos Larrosa,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
 1998-03-29_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Pedro Troglio,1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -1818,6 +1890,7 @@ match_id,team_id,player,minute,kind,source_ref
 1998-03-29_velez-sarsfield_san-lorenzo,san-lorenzo,Alberto Federico Acosta,27,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
 1998-03-29_velez-sarsfield_san-lorenzo,san-lorenzo,Ariel Montenegro,55,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
 1998-03-29_velez-sarsfield_san-lorenzo,velez-sarsfield,Patricio Camps,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
+1998-04-01_alianza-lima-per_colon,alianza-lima-per,Juan Carlos Bazalar,68,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-04-02_river-plate_sporting-cristal-per,river-plate,Marcelo Gallardo,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-02_river-plate_sporting-cristal-per,river-plate,Martín Cardetti,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-02_river-plate_sporting-cristal-per,river-plate,Sebastián Rambert,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
@@ -1833,6 +1906,8 @@ match_id,team_id,player,minute,kind,source_ref
 1998-04-05_river-plate_union-santa-fe,river-plate,Santiago Solari,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-05_river-plate_union-santa-fe,river-plate,Sebastián Rambert,17,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-05_river-plate_union-santa-fe,union-santa-fe,Darío Cabrol,24,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
+1998-04-08_sporting-cristal-per_colon,colon,Gustavo Sandoval,72,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
+1998-04-08_sporting-cristal-per_colon,sporting-cristal-per,Jorge Soto,85,gol,https://en.wikipedia.org/wiki/1998_Copa_Libertadores_group_stage
 1998-04-09_river-plate_alianza-lima-per,river-plate,Darío Figueroa,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-09_river-plate_alianza-lima-per,river-plate,Pablo Aimar,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_River_Plate
 1998-04-10_velez-sarsfield_independiente,velez-sarsfield,Darío Husaín,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_1997-98_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
@@ -3511,14 +3586,34 @@ match_id,team_id,player,minute,kind,source_ref
 2001-07-22_river-plate_gremio-bra,gremio-bra,Ânderson Lima,8,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-07-22_river-plate_gremio-bra,river-plate,Ariel Ortega,86,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-07-22_river-plate_gremio-bra,river-plate,Esteban Cambiasso,34,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-07-24_independiente_cruzeiro-bra,independiente,*Ramírez,41,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-24_independiente_cruzeiro-bra,independiente,Ariel Montenegro,93,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-07-28_palmeiras-bra_river-plate,palmeiras-bra,León Darío Muñoz,10,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-07-28_palmeiras-bra_river-plate,palmeiras-bra,Lopes,28,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-07-28_palmeiras-bra_river-plate,river-plate,Ariel Garcé,53,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-07-28_palmeiras-bra_river-plate,river-plate,Martín Cardetti,85,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-07-28_san-lorenzo_flamengo-bra,flamengo-bra,Edílson,57,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-28_san-lorenzo_flamengo-bra,flamengo-bra,Juan,52,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-28_san-lorenzo_flamengo-bra,san-lorenzo,Bernardo Romeo,75,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_corinthians-bra_independiente,corinthians-bra,Gil,12,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_corinthians-bra_independiente,corinthians-bra,Rafael Scheidt,32,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_corinthians-bra_independiente,independiente,Vicente Matías Vuoso,88,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_penarol-uru_velez-sarsfield,penarol-uru,Darío Rodríguez,88,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_penarol-uru_velez-sarsfield,penarol-uru,Luis Romero,16,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-29_penarol-uru_velez-sarsfield,velez-sarsfield,*Téllez,77,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-07-29_vasco-da-gama-bra_boca-juniors,boca-juniors,Omar Sebastián Pérez,42,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-07-29_vasco-da-gama-bra_boca-juniors,boca-juniors,Omar Sebastián Pérez,60,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-07-29_vasco-da-gama-bra_boca-juniors,vasco-da-gama-bra,Patrício Antônio Boques,73,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-07-29_vasco-da-gama-bra_boca-juniors,vasco-da-gama-bra,Pedrinho,26,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
+2001-07-31_olimpia-par_san-lorenzo,san-lorenzo,Alberto Acosta,69,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-07-31_olimpia-par_san-lorenzo,san-lorenzo,Bernardo Romeo,58,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-02_velez-sarsfield_talleres,talleres,*Cuba,1,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-02_velez-sarsfield_talleres,talleres,Julián Maidana,10,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-02_velez-sarsfield_talleres,talleres,Matías Urbano,65,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-02_velez-sarsfield_talleres,talleres,Matías Urbano,90,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-02_velez-sarsfield_talleres,velez-sarsfield,Patricio Camps,7,penal,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-08_san-lorenzo_nacional-uru,san-lorenzo,Alberto Acosta,71,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-08_san-lorenzo_nacional-uru,san-lorenzo,Bernardo Romeo,59,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-08-17_racing-club_argentinos-juniors,argentinos-juniors,Federico Insúa,65,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2001-08-17_racing-club_argentinos-juniors,racing-club,Carlos Arano,13,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2001-08-17_racing-club_argentinos-juniors,racing-club,Pablo de Muner,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
@@ -3529,6 +3624,13 @@ match_id,team_id,player,minute,kind,source_ref
 2001-08-19_talleres_river-plate,river-plate,Martín Cardetti,25,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-08-19_talleres_river-plate,river-plate,Martín Cardetti,43,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-08-19_talleres_river-plate,talleres,César La Paglia,8,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-08-23_colo-colo-chi_independiente,colo-colo-chi,Héctor Tapia,6,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_colo-colo-chi_independiente,colo-colo-chi,Marco Villaseca,74,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_colo-colo-chi_independiente,independiente,*Galván,72,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_sao-paulo-bra_velez-sarsfield,sao-paulo-bra,França,70,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_sao-paulo-bra_velez-sarsfield,velez-sarsfield,Federico Domínguez,63,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_talleres_penarol-uru,penarol-uru,Serafín García,79,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-08-23_talleres_penarol-uru,talleres,Mario Cuenca,26,penal,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-08-25_argentinos-juniors_rosario-central,argentinos-juniors,Federico Insúa,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Club_Atl%C3%A9tico_Rosario_Central
 2001-08-26_independiente_racing-club,independiente,Diego Forlán,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2001-08-26_independiente_racing-club,racing-club,Gabriel Loeschbor,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
@@ -3556,6 +3658,15 @@ match_id,team_id,player,minute,kind,source_ref
 2001-09-09_nueva-chicago_river-plate,nueva-chicago,Ariel Jesús,77,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-09_nueva-chicago_river-plate,nueva-chicago,Martín Mandra,42,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-09_nueva-chicago_river-plate,river-plate,Esteban Cambiasso,81,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-09-11_cruzeiro-bra_independiente,cruzeiro-bra,Edmundo,10,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_cruzeiro-bra_independiente,cruzeiro-bra,Edmundo,24,penal,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_cruzeiro-bra_independiente,cruzeiro-bra,Edmundo,90,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_cruzeiro-bra_independiente,cruzeiro-bra,Oséas,35,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_cruzeiro-bra_independiente,independiente,*Galván,51,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_talleres_velez-sarsfield,talleres,*Albornós,88,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_talleres_velez-sarsfield,talleres,*Cuba,65,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_talleres_velez-sarsfield,velez-sarsfield,Federico Domínguez,26,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-11_talleres_velez-sarsfield,velez-sarsfield,Leandro Gracián,38,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-09-12_cerro-porteno-par_boca-juniors,boca-juniors,Rolando Schiavi,5,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-09-12_cerro-porteno-par_boca-juniors,cerro-porteno-par,Guido Alvarenga,40,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-09-12_cerro-porteno-par_boca-juniors,cerro-porteno-par,Virgilio Ferreira,90,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -3563,9 +3674,15 @@ match_id,team_id,player,minute,kind,source_ref
 2001-09-16_river-plate_boca-juniors,boca-juniors,Walter Gaitán,83,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-16_river-plate_boca-juniors,river-plate,Esteban Cambiasso,17,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-16_rosario-central_union-santa-fe,rosario-central,Germán Rivarola,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Club_Atl%C3%A9tico_Rosario_Central
+2001-09-18_velez-sarsfield_penarol-uru,velez-sarsfield,Federico Domínguez,85,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-18_velez-sarsfield_penarol-uru,velez-sarsfield,Jonás Gutiérrez,65,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-18_velez-sarsfield_penarol-uru,velez-sarsfield,Leandro Gracián,80,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-09-19_universidad-catolica-chi_boca-juniors,boca-juniors,Antonio Barijho,13,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-09-19_universidad-catolica-chi_boca-juniors,universidad-catolica-chi,Francisco Arrué,72,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-09-19_universidad-catolica-chi_boca-juniors,universidad-catolica-chi,Pablo Lenci,70,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
+2001-09-20_san-lorenzo_olimpia-par,san-lorenzo,Bernardo Romeo,87,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-20_san-lorenzo_olimpia-par,san-lorenzo,Leandro Romagnoli,64,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-20_san-lorenzo_olimpia-par,san-lorenzo,Leandro Romagnoli,8,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-09-20_universidad-de-chile-chi_river-plate,river-plate,Damián Ariel Álvarez,51,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-20_universidad-de-chile-chi_river-plate,river-plate,Fernando Cavenaghi,21,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-20_universidad-de-chile-chi_river-plate,river-plate,Fernando Cavenaghi,48,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
@@ -3583,6 +3700,10 @@ match_id,team_id,player,minute,kind,source_ref
 2001-09-26_river-plate_palmeiras-bra,river-plate,Damián Ariel Álvarez,51,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-26_river-plate_palmeiras-bra,river-plate,Martín Cardetti,36,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-09-26_river-plate_palmeiras-bra,river-plate,Martín Cardetti,38,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-09-27_flamengo-bra_san-lorenzo,flamengo-bra,Dejan Petković,38,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-27_flamengo-bra_san-lorenzo,flamengo-bra,Juan,23,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-27_flamengo-bra_san-lorenzo,san-lorenzo,Alberto Acosta,75,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-09-27_independiente_corinthians-bra,independiente,Ariel Montenegro,38,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-09-29_rosario-central_nueva-chicago,nueva-chicago,Julián Kmet,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Club_Atl%C3%A9tico_Rosario_Central
 2001-09-29_rosario-central_nueva-chicago,nueva-chicago,Martín Mandra,40,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Club_Atl%C3%A9tico_Rosario_Central
 2001-09-30_racing-club_san-lorenzo,racing-club,Gabriel Loeschbor,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
@@ -3610,6 +3731,18 @@ match_id,team_id,player,minute,kind,source_ref
 2001-10-16_river-plate_universidad-de-chile-chi,river-plate,Damián Ariel Álvarez,88,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-10-16_river-plate_universidad-de-chile-chi,river-plate,Mario Yepes,26,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-10-16_river-plate_universidad-de-chile-chi,river-plate,Mario Yepes,46,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
+2001-10-17_independiente_colo-colo-chi,independiente,Diego Forlán,49,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_independiente_colo-colo-chi,independiente,Diego Forlán,70,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_penarol-uru_talleres,penarol-uru,Álvaro Pintos,82,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_penarol-uru_talleres,talleres,*Cuba,16,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_penarol-uru_talleres,talleres,*Cuba,44,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_penarol-uru_talleres,talleres,*Cuba,73,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,sao-paulo-bra,França,15,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,sao-paulo-bra,Reginaldo Araújo,71,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,velez-sarsfield,Darío Husaín,65,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,velez-sarsfield,Fabricio Fuentes,23,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,velez-sarsfield,Leandro Gracián,2,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2001-10-17_velez-sarsfield_sao-paulo-bra,velez-sarsfield,Leandro Gracián,55,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2001-10-18_boca-juniors_universidad-catolica-chi,boca-juniors,Ariel Carreño,58,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-10-18_boca-juniors_universidad-catolica-chi,boca-juniors,Christian Giménez,83,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
 2001-10-18_boca-juniors_universidad-catolica-chi,boca-juniors,Roberto Colautti,28,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -3717,6 +3850,8 @@ match_id,team_id,player,minute,kind,source_ref
 2001-12-27_river-plate_rosario-central,rosario-central,Luciano De Bruno,20,gol,https://en.wikipedia.org/wiki/2001%E2%80%9302_Club_Atl%C3%A9tico_River_Plate_season
 2001-12-27_velez-sarsfield_racing-club,racing-club,Gabriel Loeschbor,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2001-12-27_velez-sarsfield_racing-club,velez-sarsfield,Mariano Chirumbolo,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
+2002-01-24_san-lorenzo_flamengo-bra,flamengo-bra,Leandro Machado,10,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
+2002-01-24_san-lorenzo_flamengo-bra,san-lorenzo,Raúl Enrique Estévez,67,gol,https://en.wikipedia.org/wiki/2001_Copa_Mercosur
 2002-02-08_argentinos-juniors_racing-club,argentinos-juniors,Carlos Daniel Cordone,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2002-02-08_argentinos-juniors_racing-club,argentinos-juniors,Gonzalo Bidal,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
 2002-02-08_argentinos-juniors_racing-club,racing-club,Diego Milito,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2001-02_del_Racing_Club
@@ -4855,9 +4990,12 @@ match_id,team_id,player,minute,kind,source_ref
 2006-08-12_rosario-central_boca-juniors,rosario-central,Ariel Garcé,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-18_banfield_rosario-central,banfield,Juan Manuel Azconzábal,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-18_banfield_rosario-central,rosario-central,Kily González,81,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2006-08-22_san-lorenzo_banfield,banfield,Angel Morales,78,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
 2006-08-25_lanus_rosario-central,lanus,Claudio Graf,93,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-25_lanus_rosario-central,rosario-central,Leonardo Borzani,95,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-25_lanus_rosario-central,rosario-central,Marco Ruben,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2006-08-30_lanus_velez-sarsfield,lanus,Rodrigo Archubi,47,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
+2006-08-30_lanus_velez-sarsfield,lanus,Rodrigo Archubi,82,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
 2006-09-02_rosario-central_independiente,independiente,Daniel Montenegro,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-09-02_rosario-central_independiente,independiente,Emiliano Armenteros,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-09-02_rosario-central_independiente,rosario-central,Paulo Wanchope,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -4874,6 +5012,7 @@ match_id,team_id,player,minute,kind,source_ref
 2006-09-14_sao-paulo-bra_boca-juniors,sao-paulo-bra,Claudio Morel Rodríguez,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2006-09-14_sao-paulo-bra_boca-juniors,sao-paulo-bra,Jenílson Ângelo de Souza,34,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2006-09-17_rosario-central_estudiantes-de-la-plata,rosario-central,Paulo Wanchope,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2006-09-20_velez-sarsfield_lanus,lanus,Rodrigo Archubi,63,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
 2006-09-24_gimnasia-la-plata_rosario-central,rosario-central,Germán Alemanno,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-09-27_river-plate_athletico-paranaense-bra,athletico-paranaense-bra,Marcos Aurélio de Oliveira Lima,25,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-09-27_san-lorenzo_santos-bra,san-lorenzo,Ezequiel Lavezzi,66,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
@@ -4907,6 +5046,10 @@ match_id,team_id,player,minute,kind,source_ref
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Christian Giménez,79,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Juan Carlos Cacho,16,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Juan Carlos Cacho,86,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,46,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,75,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Matías Fernández,23,penal,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
 2006-10-19_colo-colo-chi_gimnasia-la-plata,gimnasia-la-plata,Matías Escobar,38,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-22_river-plate_rosario-central,river-plate,Marcelo Gallardo,33,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-22_river-plate_rosario-central,river-plate,Radamel Falcao García,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -4914,6 +5057,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-10-25_san-lorenzo_toluca-mex,san-lorenzo,Andrés Silvera,56,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-25_san-lorenzo_toluca-mex,san-lorenzo,Pablo Quatrocchi,17,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-25_san-lorenzo_toluca-mex,toluca-mex,Bruno Marioni,74,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Gonzalo Fierro,79,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Humberto Suazo,48,penal,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
 2006-10-29_rosario-central_newells-old-boys,newells-old-boys,Carlos Araujo,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-29_rosario-central_newells-old-boys,rosario-central,Eduardo Coudet,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-29_rosario-central_newells-old-boys,rosario-central,Kily González,79,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -4944,42 +5089,100 @@ match_id,team_id,player,minute,kind,source_ref
 2006-12-13_boca-juniors_estudiantes-de-la-plata,boca-juniors,Martín Palermo,4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2006-12-13_boca-juniors_estudiantes-de-la-plata,estudiantes-de-la-plata,José Sosa,64,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2006-12-13_boca-juniors_estudiantes-de-la-plata,estudiantes-de-la-plata,Mariano Pavone,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
+2007-01-30_velez-sarsfield_danubio-uru,velez-sarsfield,Gustavo Balvorín,48,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
+2007-01-30_velez-sarsfield_danubio-uru,velez-sarsfield,Mauro Zárate,13,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
+2007-01-30_velez-sarsfield_danubio-uru,velez-sarsfield,Maximiliano Pellegrino,75,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
 2007-02-01_instituto_atletico-rafaela,atletico-rafaela,Emilio Zelaya,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-02-01_instituto_atletico-rafaela,atletico-rafaela,Emilio Zelaya,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-02-01_instituto_atletico-rafaela,atletico-rafaela,Ángel Di María,,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-02-06_danubio-uru_velez-sarsfield,danubio-uru,Christian Stuani,45,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
+2007-02-06_danubio-uru_velez-sarsfield,velez-sarsfield,Iván Moreno y Fabianesi,75,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
+2007-02-06_danubio-uru_velez-sarsfield,velez-sarsfield,Lucas Castromán,38,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_First_Stage
 2007-02-11_rosario-central_belgrano,rosario-central,Damián Ledesma,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-02-13_defensor-sporting-uru_gimnasia-la-plata,defensor-sporting-uru,Carlos María Morales,63,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-02-13_defensor-sporting-uru_gimnasia-la-plata,defensor-sporting-uru,Maximiliano Pereira,72,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-02-13_defensor-sporting-uru_gimnasia-la-plata,defensor-sporting-uru,Sebastián Ariosa,36,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-02-13_emelec-ecu_velez-sarsfield,velez-sarsfield,Marcelo Bustamante,13,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
 2007-02-18_boca-juniors_rosario-central,boca-juniors,Rodrigo Palacio,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-02-18_boca-juniors_rosario-central,rosario-central,Emilio Zelaya,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-02-20_libertad-par_banfield,libertad-par,Cristian Riveros,85,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-22_colo-colo-chi_river-plate,colo-colo-chi,Humberto Suazo,60,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-02-22_colo-colo-chi_river-plate,river-plate,Ernesto Farías,54,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-02-22_colo-colo-chi_river-plate,river-plate,Leonardo Ponzio,45,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
 2007-02-24_rosario-central_banfield,banfield,Darío Cvitanich,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-02-24_rosario-central_banfield,rosario-central,Ronald Raldes,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-02-27_banfield_el-nacional-ecu,banfield,Cristian Lucchetti,65,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-27_banfield_el-nacional-ecu,banfield,Darío Cvitanich,8,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-27_banfield_el-nacional-ecu,banfield,Martín Andrizzi,24,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-27_banfield_el-nacional-ecu,banfield,Martín Andrizzi,29,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-27_banfield_el-nacional-ecu,el-nacional-ecu,Walter Calderón,22,gol,https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Second_Stage
+2007-02-28_velez-sarsfield_nacional-uru,nacional-uru,Diego Vera,46,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
+2007-02-28_velez-sarsfield_nacional-uru,velez-sarsfield,Damián Escudero,45,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
 2007-03-01_boca-juniors_cienciano-per,boca-juniors,Hugo Ibarra,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-03-04_rosario-central_lanus,lanus,Agustín Pelletieri,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-04_rosario-central_lanus,lanus,Cristian Fabbiani,89,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-04_rosario-central_lanus,lanus,Walter Ribonetto,22,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-04_rosario-central_lanus,rosario-central,Emilio Zelaya,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-04_rosario-central_lanus,rosario-central,Ángel Di María,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-03-06_gimnasia-la-plata_deportivo-pasto-col,deportivo-pasto-col,Carlos Rodas,19,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-06_gimnasia-la-plata_deportivo-pasto-col,deportivo-pasto-col,Luis Omar Valencia,70,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-06_gimnasia-la-plata_deportivo-pasto-col,gimnasia-la-plata,Antonio Pacheco D'Agosti,49,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-06_gimnasia-la-plata_deportivo-pasto-col,gimnasia-la-plata,Antonio Piergüidi,86,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-06_gimnasia-la-plata_deportivo-pasto-col,gimnasia-la-plata,Sergio Leal,28,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-07_america-mex_banfield,america-mex,Juan Carlos Mosqueda,52,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-07_america-mex_banfield,america-mex,Salvador Cabañas,23,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-07_america-mex_banfield,america-mex,Salvador Cabañas,48,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-07_america-mex_banfield,america-mex,Óscar Adrián Rojas,20,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-08_river-plate_caracas-ven,caracas-ven,Iván Velásquez,9,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
 2007-03-09_independiente_rosario-central,independiente,Hernán Fredes,91,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-09_independiente_rosario-central,independiente,José Alcides Moreno,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-03-14_santos-bra_gimnasia-la-plata,santos-bra,Cléber Santana,52,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-14_santos-bra_gimnasia-la-plata,santos-bra,Germán Basualdo,6,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-14_santos-bra_gimnasia-la-plata,santos-bra,Zé Roberto,69,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-14_velez-sarsfield_internacional-bra,velez-sarsfield,Damián Escudero,21,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
+2007-03-14_velez-sarsfield_internacional-bra,velez-sarsfield,Damián Escudero,81,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
+2007-03-14_velez-sarsfield_internacional-bra,velez-sarsfield,Lucas Castromán,16,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
+2007-03-15_liga-de-quito-ecu_river-plate,liga-de-quito-ecu,Enrique Vera,15,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-03-15_liga-de-quito-ecu_river-plate,river-plate,Ernesto Farías,54,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
 2007-03-15_toluca-mex_boca-juniors,toluca-mex,Sergio Amaury Ponce,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-03-15_toluca-mex_boca-juniors,toluca-mex,Vicente Sánchez,57,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-03-17_rosario-central_san-lorenzo,san-lorenzo,Gastón Fernández,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-03-21_banfield_america-mex,america-mex,Salvador Cabañas,89,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-21_banfield_america-mex,banfield,Darío Cvitanich,70,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-21_banfield_america-mex,banfield,Josemir Lujambio,24,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-03-21_banfield_america-mex,banfield,Josemir Lujambio,39,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
 2007-03-22_boca-juniors_toluca-mex,boca-juniors,Jonatan Maidana,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-03-22_boca-juniors_toluca-mex,boca-juniors,Juan Román Riquelme,23,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-03-22_boca-juniors_toluca-mex,boca-juniors,Mauro Boselli,82,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
+2007-03-22_gimnasia-la-plata_santos-bra,gimnasia-la-plata,Sergio Leal,88,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-22_gimnasia-la-plata_santos-bra,santos-bra,Marcos Aurélio de Oliveira Lima,3,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-03-22_gimnasia-la-plata_santos-bra,santos-bra,Zé Roberto,90,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
 2007-03-24_estudiantes-de-la-plata_rosario-central,estudiantes-de-la-plata,Pablo Lugüercio,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-24_estudiantes-de-la-plata_rosario-central,estudiantes-de-la-plata,Pablo Lugüercio,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-03-24_estudiantes-de-la-plata_rosario-central,estudiantes-de-la-plata,Pablo Piatti,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-04-03_el-nacional-ecu_banfield,banfield,Daniel Quinteros,79,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
 2007-04-04_cienciano-per_boca-juniors,cienciano-per,Juan Diego Gonzales-Vigil,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-04-04_cienciano-per_boca-juniors,cienciano-per,Miguel Mostto,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-04-04_cienciano-per_boca-juniors,cienciano-per,Miguel Torres Quintana,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
+2007-04-05_caracas-ven_river-plate,caracas-ven,Habynson Escobar,32,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-04-05_caracas-ven_river-plate,caracas-ven,Habynson Escobar,36,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-04-05_caracas-ven_river-plate,caracas-ven,José Manuel Rey,15,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-04-05_caracas-ven_river-plate,river-plate,Ernesto Farías,28,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
+2007-04-05_deportivo-pasto-col_gimnasia-la-plata,gimnasia-la-plata,Antonio Pacheco D'Agosti,15,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
+2007-04-05_deportivo-pasto-col_gimnasia-la-plata,gimnasia-la-plata,Sergio Leal,75,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_8_de_la_Copa_Libertadores_2007
 2007-04-08_godoy-cruz_rosario-central,godoy-cruz,Diego Villar,92,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-08_godoy-cruz_rosario-central,godoy-cruz,Martín Arzuaga,37,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-08_godoy-cruz_rosario-central,rosario-central,Damián Díaz,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-04-12_nacional-uru_velez-sarsfield,nacional-uru,Diego Godín,33,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
+2007-04-12_nacional-uru_velez-sarsfield,nacional-uru,Gonzalo Castro Irizábal,75,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
 2007-04-15_rosario-central_nueva-chicago,rosario-central,Damián Díaz,57,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-15_rosario-central_nueva-chicago,rosario-central,Gonzalo Belloso,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-15_rosario-central_nueva-chicago,rosario-central,Kily González,7,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-04-18_banfield_libertad-par,libertad-par,Vladimir Marín,55,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_1_de_la_Copa_Libertadores_2007
+2007-04-19_velez-sarsfield_emelec-ecu,velez-sarsfield,Damián Escudero,64,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_4_de_la_Copa_Libertadores_2007
 2007-04-22_velez-sarsfield_rosario-central,rosario-central,Gonzalo Belloso,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-22_velez-sarsfield_rosario-central,rosario-central,Ángel Di María,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-04-25_river-plate_colo-colo-chi,river-plate,Diego Galván,62,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_6_de_la_Copa_Libertadores_2007
 2007-04-25_rosario-central_gimnasia-la-plata,rosario-central,Gonzalo Belloso,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-04-26_boca-juniors_bolivar-bol,boca-juniors,Bruno Marioni,64,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-04-26_boca-juniors_bolivar-bol,boca-juniors,Bruno Marioni,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Boca_Juniors
@@ -5024,15 +5227,25 @@ match_id,team_id,player,minute,kind,source_ref
 2007-06-16_colon_rosario-central,rosario-central,Ángel Di María,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-06-20_gremio-bra_boca-juniors,boca-juniors,Juan Román Riquelme,68,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2007
 2007-06-20_gremio-bra_boca-juniors,boca-juniors,Juan Román Riquelme,80,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2007
+2007-08-08_lanus_estudiantes-de-la-plata,lanus,Agustín Pelletieri,18,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-08-08_lanus_estudiantes-de-la-plata,lanus,Jose Sand,23,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
 2007-08-11_rosario-central_gimnasia-la-plata,gimnasia-la-plata,Pablo Batalla,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-11_rosario-central_gimnasia-la-plata,gimnasia-la-plata,Santiago Silva,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-11_rosario-central_gimnasia-la-plata,rosario-central,Damián Díaz,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-11_rosario-central_gimnasia-la-plata,rosario-central,José Vizcarra,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-08-14_arsenal-sarandi_san-lorenzo,arsenal-sarandi,Carlos Casteglione,92,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-08-14_arsenal-sarandi_san-lorenzo,san-lorenzo,Andrés Silvera,22,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
 2007-08-17_independiente_rosario-central,independiente,Germán Denis,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-28_colon_rosario-central,colon,Darío Gandín,11,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-28_colon_rosario-central,colon,Miguel Ángel Sebastián Romero,65,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-31_rosario-central_olimpo,olimpo,Josemir Lujambio,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-08-31_rosario-central_olimpo,rosario-central,Martín Arzuaga,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2007-09-05_estudiantes-de-la-plata_lanus,estudiantes-de-la-plata,Marcos Pirchio,8,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-09-05_estudiantes-de-la-plata_lanus,estudiantes-de-la-plata,Pablo Álvarez,21,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-09-05_estudiantes-de-la-plata_lanus,lanus,Sebastián Domínguez,59,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-09-06_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Jonathan Bottinelli,40,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-09-06_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Jose Luis Calderon,67,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
+2007-09-06_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Josimar Mosquera,8,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2007
 2007-09-07_banfield_rosario-central,banfield,Cristian Lucchetti,100,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-09-07_banfield_rosario-central,banfield,Jairo Patiño,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2007-09-07_banfield_rosario-central,banfield,Nicolás Pavlovich,94,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5123,25 +5336,82 @@ match_id,team_id,player,minute,kind,source_ref
 2007-12-16_boca-juniors_milan-ita,milan-ita,Filippo Inzaghi,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-12-16_boca-juniors_milan-ita,milan-ita,Filippo Inzaghi,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2007-12-16_boca-juniors_milan-ita,milan-ita,Kaká,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-01-29_arsenal-sarandi_mineros-de-guayana-ven,arsenal-sarandi,José Luis Calderón,41,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-01-29_arsenal-sarandi_mineros-de-guayana-ven,arsenal-sarandi,Luciano Leguizamón,78,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-01-31_olmedo-ecu_lanus,olmedo-ecu,Estuardo Cristian Quiñónez,70,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_lanus_olmedo-ecu,lanus,Matías Fritzler,57,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_lanus_olmedo-ecu,lanus,Maximiliano Velázquez,83,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_lanus_olmedo-ecu,lanus,Santiago Biglieri,77,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_mineros-de-guayana-ven_arsenal-sarandi,arsenal-sarandi,José Luis Calderón,46,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_mineros-de-guayana-ven_arsenal-sarandi,mineros-de-guayana-ven,Ederlei Pereira,45,penal,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
+2008-02-05_mineros-de-guayana-ven_arsenal-sarandi,mineros-de-guayana-ven,Jailson Dos Santos,58,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_First_Stage
 2008-02-10_rosario-central_boca-juniors,boca-juniors,Rodrigo Palacio,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-02-10_rosario-central_boca-juniors,rosario-central,Kily González,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-02-12_caracas-ven_san-lorenzo,caracas-ven,Rafael Castellín,70,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-12_caracas-ven_san-lorenzo,caracas-ven,Ronald Vargas,39,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-12_deportivo-cuenca-ecu_estudiantes-de-la-plata,deportivo-cuenca-ecu,Mauricio Ferradas,45,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-13_universidad-san-martin-per_river-plate,universidad-san-martin-per,José Luis Díaz,91,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-13_universidad-san-martin-per_river-plate,universidad-san-martin-per,Roberto Ovelar,14,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-14_lanus_danubio-uru,danubio-uru,Leonardo Abelenda,37,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-14_lanus_danubio-uru,lanus,Agustín Pelletieri,8,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-14_lanus_danubio-uru,lanus,José Gustavo Sand,87,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-14_lanus_danubio-uru,lanus,Lautaro Acosta,58,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-02-16_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Juan Cuevas,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-02-16_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Renato Civelli,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-02-20_arsenal-sarandi_libertad-par,arsenal-sarandi,Luciano Leguizamón,79,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-02-20_u-a-maracaibo-ven_boca-juniors,boca-juniors,Sebastián Battaglia,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-02-20_u-a-maracaibo-ven_boca-juniors,u-a-maracaibo-ven,Miguel Mea Vitali,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-02-23_rosario-central_independiente,rosario-central,Martín Arzuaga,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-02-23_rosario-central_independiente,rosario-central,Martín Arzuaga,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-02-27_river-plate_america-mex,america-mex,Salvador Cabañas,15,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-27_river-plate_america-mex,river-plate,Ariel Ortega,93,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-02-27_river-plate_america-mex,river-plate,Radamel Falcao,38,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-02-29_huracan_rosario-central,huracan,Hugo Barrientos,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-02-29_huracan_rosario-central,rosario-central,José Vizcarra,1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-03-05_danubio-uru_estudiantes-de-la-plata,danubio-uru,Pedro Richard Irala,8,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_danubio-uru_estudiantes-de-la-plata,estudiantes-de-la-plata,Enzo Nicolás Pérez,87,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_danubio-uru_estudiantes-de-la-plata,estudiantes-de-la-plata,Juan Sebastián Verón,61,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Cícero Santos,86,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Dodô,25,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Dodô,50,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Gabriel Rodrigues dos Santos,45,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Thiago Neves Augusto,14,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-05_fluminense-bra_arsenal-sarandi,fluminense-bra,Washington Stecanela Cerqueira,72,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-06_boca-juniors_atlas-mex,boca-juniors,Martin Palermo,82,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-06_boca-juniors_atlas-mex,boca-juniors,Rodrigo Palacio,32,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-06_boca-juniors_atlas-mex,boca-juniors,Rodrigo Palacio,81,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-11_real-potosi-bol_san-lorenzo,real-potosi-bol,Alvaro Pintos,32,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-11_real-potosi-bol_san-lorenzo,real-potosi-bol,Miguel Loayza,17,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-11_real-potosi-bol_san-lorenzo,san-lorenzo,Aureliano Torres,88,penal,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-11_real-potosi-bol_san-lorenzo,san-lorenzo,Bernardo Romeo,71,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-11_real-potosi-bol_san-lorenzo,san-lorenzo,Cristian Gabriel Chávez,78,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-12_arsenal-sarandi_liga-de-quito-ecu,liga-de-quito-ecu,Patricio Urrutia,79,penal,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-12_universidad-catolica-chi_river-plate,river-plate,Mauro Rosales,88,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-12_universidad-catolica-chi_river-plate,river-plate,Sebastián Abreu,43,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-12_universidad-catolica-chi_river-plate,universidad-catolica-chi,Roberto Gutiérrez,47,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-03-14_olimpo_rosario-central,olimpo,Josemir Lujambio,70,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-14_olimpo_rosario-central,rosario-central,Emilio Zelaya,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-14_olimpo_rosario-central,rosario-central,Emilio Zelaya,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-14_olimpo_rosario-central,rosario-central,Kily González,86,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-03-18_estudiantes-de-la-plata_danubio-uru,estudiantes-de-la-plata,Juan Sebastián Verón,43,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-18_estudiantes-de-la-plata_danubio-uru,estudiantes-de-la-plata,Leandro Desábato,75,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-03-20_colo-colo-chi_boca-juniors,colo-colo-chi,Cristóbal Jorquera,2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-03-20_colo-colo-chi_boca-juniors,colo-colo-chi,Gustavo Biscayzacú,34,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-03-20_deportivo-cuenca-ecu_lanus,deportivo-cuenca-ecu,Johnny García,70,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-20_deportivo-cuenca-ecu_lanus,lanus,Sebastián Salomón,7,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-03-22_rosario-central_banfield,banfield,Nicolás Pavlovich,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-22_rosario-central_banfield,rosario-central,Emilio Zelaya,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-22_rosario-central_banfield,rosario-central,José Vizcarra,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-03-25_san-lorenzo_real-potosi-bol,san-lorenzo,Adrián Hernán González,29,penal,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,arsenal-sarandi,Luciano Leguizamón,4,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Alfonso Obregón,90,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Claudio Bieler,65,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Damián Manso,20,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Luís Bolaños,29,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Luís Bolaños,43,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_liga-de-quito-ecu_arsenal-sarandi,liga-de-quito-ecu,Patricio Urrutia,15,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_river-plate_universidad-catolica-chi,river-plate,Radamel Falcao,1,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-03-26_river-plate_universidad-catolica-chi,river-plate,Sebastián Abreu,73,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-03-27_boca-juniors_colo-colo-chi,boca-juniors,Leandro Gracián,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-03-27_boca-juniors_colo-colo-chi,boca-juniors,Martín Palermo,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-03-27_boca-juniors_colo-colo-chi,boca-juniors,Nery Cardozo,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
@@ -5151,11 +5421,50 @@ match_id,team_id,player,minute,kind,source_ref
 2008-03-27_boca-juniors_colo-colo-chi,colo-colo-chi,Rodolfo Moya,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-03-29_gimnasia-jujuy_rosario-central,gimnasia-jujuy,Silvio Iuvalé,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-03-29_gimnasia-jujuy_rosario-central,rosario-central,Emilio Zelaya,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-04-02_america-mex_river-plate,america-mex,Diego Alberto Cervantes,61,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,america-mex,Enrique Esqueda,54,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,america-mex,Rodrigo Íñigo,52,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,america-mex,Salvador Cabañas,69,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,river-plate,Diego Alberto Cervantes,56,en contra,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,river-plate,Rodrigo Archubi,6,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_america-mex_river-plate,river-plate,Sebastián Abreu,63,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,estudiantes-de-la-plata,Iván Moreno y Fabianesi,61,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Benítez,24,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Desabato,21,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,lanus,Diego Valeri,16,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,lanus,José Sand,10,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-02_lanus_estudiantes-de-la-plata,lanus,Lautaro Acosta,78,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-03_cruzeiro-bra_san-lorenzo,cruzeiro-bra,Marcelo Moreno Martins,11,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-03_cruzeiro-bra_san-lorenzo,cruzeiro-bra,Marcelo Moreno Martins,71,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-03_cruzeiro-bra_san-lorenzo,cruzeiro-bra,Wagner Ferreira dos Santos,83,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-03_cruzeiro-bra_san-lorenzo,san-lorenzo,Andrés Silvera,87,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-04-05_rosario-central_newells-old-boys,newells-old-boys,Santiago Salcedo,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-04-08_atlas-mex_boca-juniors,atlas-mex,Bruno Marioni,58,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-08_atlas-mex_boca-juniors,atlas-mex,Bruno Marioni,76,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-08_atlas-mex_boca-juniors,atlas-mex,Gerardo Flores Zúñiga,21,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-08_atlas-mex_boca-juniors,boca-juniors,Sebastián Battaglia,30,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-09_arsenal-sarandi_fluminense-bra,arsenal-sarandi,Bottaro,65,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-09_arsenal-sarandi_fluminense-bra,arsenal-sarandi,Leonardo Biagini,59,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-04-12_san-lorenzo_rosario-central,rosario-central,Leonardo Borzani,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-04-12_san-lorenzo_rosario-central,san-lorenzo,Bernardo Romeo,23,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-04-12_san-lorenzo_rosario-central,san-lorenzo,Gonzalo Bergessio,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-04-12_san-lorenzo_rosario-central,san-lorenzo,Hernán Adrián González,58,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-04-15_danubio-uru_lanus,danubio-uru,Cristian Pedro Bardaro,87,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-15_danubio-uru_lanus,lanus,José Sand,64,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-15_danubio-uru_lanus,lanus,Sebastián Blanco,53,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-15_estudiantes-de-la-plata_deportivo-cuenca-ecu,estudiantes-de-la-plata,Leandro Lázzaro,18,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-15_estudiantes-de-la-plata_deportivo-cuenca-ecu,estudiantes-de-la-plata,Polo Wila,84,en contra,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_libertad-par_arsenal-sarandi,arsenal-sarandi,Bottaro,10,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_libertad-par_arsenal-sarandi,arsenal-sarandi,Javier Yacuzzi,68,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_libertad-par_arsenal-sarandi,libertad-par,Nelson Cuevas,23,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_san-lorenzo_caracas-ven,san-lorenzo,Andrés Silvera,79,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_san-lorenzo_caracas-ven,san-lorenzo,Gonzalo Rubén Bergessio,16,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-16_san-lorenzo_caracas-ven,san-lorenzo,Vicente Rosales,35,en contra,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-17_river-plate_universidad-san-martin-per,river-plate,Andrés Ríos,82,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-17_river-plate_universidad-san-martin-per,river-plate,Radamel Falcao,27,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-17_river-plate_universidad-san-martin-per,river-plate,Sebastián Abreu,14,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-17_river-plate_universidad-san-martin-per,river-plate,Sebastián Abreu,51,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
+2008-04-17_river-plate_universidad-san-martin-per,river-plate,Sebastián Abreu,91,gol,https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Second_Stage
 2008-04-20_rosario-central_river-plate,river-plate,Diego Buonanotte,19,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-04-20_rosario-central_river-plate,rosario-central,Emilio Zelaya,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-04-20_rosario-central_river-plate,rosario-central,Martín Arzuaga,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5228,6 +5537,9 @@ match_id,team_id,player,minute,kind,source_ref
 2008-06-20_argentinos-juniors_rosario-central,argentinos-juniors,Alejandro Delorte,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-06-20_argentinos-juniors_rosario-central,argentinos-juniors,Alejandro Delorte,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-06-20_argentinos-juniors_rosario-central,rosario-central,Damián Díaz,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2007-08_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-08-05_independiente_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,49,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-05_independiente_estudiantes-de-la-plata,independiente,Darío Gandín,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-05_independiente_estudiantes-de-la-plata,independiente,Leonel Nuñez,23,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-08-09_rosario-central_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,40,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-08-09_rosario-central_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-08-09_rosario-central_estudiantes-de-la-plata,rosario-central,Alexis Danelón,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5239,11 +5551,17 @@ match_id,team_id,player,minute,kind,source_ref
 2008-08-13_arsenal-sarandi_boca-juniors,boca-juniors,Sebastián Battaglia,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-17_river-plate_rosario-central,river-plate,Andrés Lorenzo Ríos,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-08-17_river-plate_rosario-central,river-plate,Eduardo Tuzzio,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-08-20_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Gastón Fernández,9,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-20_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Juan Manuel Salgueiro,87,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-20_estudiantes-de-la-plata_independiente,independiente,Leonel Nuñez,48,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-21_san-lorenzo_argentinos-juniors,argentinos-juniors,Gabriel Hauche,58,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-21_san-lorenzo_argentinos-juniors,argentinos-juniors,Nicolas Pavlovich,39,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-08-22_rosario-central_colon,colon,Pablo César Aguilar,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-08-27_boca-juniors_arsenal-sarandi,arsenal-sarandi,Mauro Matos,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-27_boca-juniors_arsenal-sarandi,arsenal-sarandi,Sebastián Carrera,58,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-27_boca-juniors_arsenal-sarandi,boca-juniors,Cristian Campestrini,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-27_boca-juniors_arsenal-sarandi,boca-juniors,Rodrigo Palacio,6,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-09-04_motagua-hon_arsenal-sarandi,motagua-hon,Jocimar Nascimento,15,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-09-13_san-lorenzo_rosario-central,rosario-central,Alexis Danelón,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-09-13_san-lorenzo_rosario-central,san-lorenzo,Hernán Adrián González,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-09-13_san-lorenzo_rosario-central,san-lorenzo,Hernán Adrián González,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5334,41 +5652,105 @@ match_id,team_id,player,minute,kind,source_ref
 2008-12-20_san-lorenzo_boca-juniors,boca-juniors,Rodrigo Palacio,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-12-20_san-lorenzo_boca-juniors,san-lorenzo,Santiago Solari,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-12-23_boca-juniors_tigre,tigre,Leandro Lázzaro,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-01-29_sporting-cristal-per_estudiantes-de-la-plata,estudiantes-de-la-plata,Enzo Pérez,29,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_First_Stage
+2009-01-29_sporting-cristal-per_estudiantes-de-la-plata,sporting-cristal-per,Héctor Hurtado,55,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_First_Stage
+2009-01-29_sporting-cristal-per_estudiantes-de-la-plata,sporting-cristal-per,Roberto Palacios,42,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_First_Stage
+2009-02-04_estudiantes-de-la-plata_sporting-cristal-per,estudiantes-de-la-plata,Ramón Lentini,76,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_First_Stage
+2009-02-11_lanus_guadalajara-mex,guadalajara-mex,Sergio Ávila,33,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_lanus_guadalajara-mex,lanus,José Sand,90+3,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_san-lorenzo_san-luis-mex,san-lorenzo,Andrés Silvera,16,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_san-lorenzo_san-luis-mex,san-lorenzo,Andrés Silvera,3,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_san-lorenzo_san-luis-mex,san-lorenzo,Gonzalo Bergessio,31,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_san-lorenzo_san-luis-mex,san-lorenzo,Pablo Barrientos,48,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-11_san-lorenzo_san-luis-mex,san-luis-mex,Víctor Lojero,70,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-12_river-plate_nacional-par,river-plate,Diego Buonanotte,90,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-02-15_rosario-central_river-plate,river-plate,Cristian Fabbiani,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-15_rosario-central_river-plate,river-plate,Martín Galmarini,62,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-15_rosario-central_river-plate,rosario-central,Milton Caraglio,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-17_boca-juniors_deportivo-cuenca-ecu,boca-juniors,Rodrigo Palacio,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-02-19_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Fernando Alves Santa Clara,63,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-19_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Kléber de Souza Freitas,69,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-19_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Kléber de Souza Freitas,72,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-19_universitario-per_san-lorenzo,universitario-per,Nolberto Solano,21,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-02-21_colon_rosario-central,colon,Esteban Fuertes,11,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-21_colon_rosario-central,colon,Esteban Fuertes,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-02-25_caracas-ven_lanus,caracas-ven,Darío Figueroa,49,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-25_caracas-ven_lanus,caracas-ven,José Manuel Rey,47,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-25_caracas-ven_lanus,caracas-ven,Rafael Castellín,71,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-25_caracas-ven_lanus,lanus,José Sand,84,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-02-26_estudiantes-de-la-plata_universitario-de-sucre-bol,estudiantes-de-la-plata,Juan Manuel Salgueiro,16,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-02-27_banfield_rosario-central,banfield,James Rodríguez,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-27_banfield_rosario-central,banfield,Nicolás Bertolo,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-27_banfield_rosario-central,banfield,Santiago Silva,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-02-27_banfield_rosario-central,rosario-central,Guillermo Burdisso,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-03-04_deportivo-tachira-ven_boca-juniors,boca-juniors,Luciano Figueroa,87,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-05_libertad-par_san-lorenzo,libertad-par,Miguel Ximénez,25,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-05_libertad-par_san-lorenzo,libertad-par,Sergio Aquino,37,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-05_universidad-san-martin-per_river-plate,river-plate,Radamel Falcao,68,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-05_universidad-san-martin-per_river-plate,universidad-san-martin-per,Gonzalo Ludueña,55,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-05_universidad-san-martin-per_river-plate,universidad-san-martin-per,José Luis Díaz,37,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-03-08_rosario-central_san-lorenzo,rosario-central,Emilio Zelaya,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-08_rosario-central_san-lorenzo,rosario-central,Guillermo Burdisso,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-08_rosario-central_san-lorenzo,rosario-central,Jesús José David Méndez,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-08_rosario-central_san-lorenzo,san-lorenzo,Cristian Ledesma,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-03-10_deportivo-quito-ecu_estudiantes-de-la-plata,deportivo-quito-ecu,Javier Villafraz,66,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-11_everton-chi_lanus,everton-chi,Ezequiel Miralles,55,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-11_everton-chi_lanus,lanus,Diego González,45,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-03-13_arsenal-sarandi_rosario-central,rosario-central,Iván Moreno y Fabianesi,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-13_arsenal-sarandi_rosario-central,rosario-central,Jesús José David Méndez,52,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-13_arsenal-sarandi_rosario-central,rosario-central,José Vizcarra,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-13_arsenal-sarandi_rosario-central,rosario-central,Milton Caraglio,23,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-13_arsenal-sarandi_rosario-central,rosario-central,Milton Caraglio,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-03-17_lanus_everton-chi,everton-chi,José Luis Muñoz,90+3,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-17_lanus_everton-chi,everton-chi,Roberto Gutiérrez,53,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-17_lanus_everton-chi,lanus,Santiago Biglieri,29,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-03-18_guarani-par_boca-juniors,boca-juniors,Juan Román Riquelme,65,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-03-18_guarani-par_boca-juniors,boca-juniors,Martín Palermo,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-03-18_guarani-par_boca-juniors,boca-juniors,Rodrigo Palacio,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-03-18_guarani-par_boca-juniors,guarani-par,José Edicarlos de Lima Negreiros,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-03-18_san-lorenzo_libertad-par,libertad-par,Gastón Aguirre,53,en contra,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_estudiantes-de-la-plata_deportivo-quito-ecu,estudiantes-de-la-plata,Enzo Nicolás Pérez,44,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_estudiantes-de-la-plata_deportivo-quito-ecu,estudiantes-de-la-plata,Mauro Boselli,25,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_estudiantes-de-la-plata_deportivo-quito-ecu,estudiantes-de-la-plata,Mauro Boselli,4,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_estudiantes-de-la-plata_deportivo-quito-ecu,estudiantes-de-la-plata,Mauro Boselli,69,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_nacional-uru_river-plate,nacional-uru,Mauricio Victorino,90+5,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_nacional-uru_river-plate,nacional-uru,Nicolás Lodeiro,73,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-03-19_nacional-uru_river-plate,nacional-uru,Álvaro Fernández,40,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-03-21_rosario-central_velez-sarsfield,rosario-central,Milton Caraglio,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-03-21_rosario-central_velez-sarsfield,velez-sarsfield,Joaquín Larrivey,16,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-04-05_san-martin-tucuman_rosario-central,rosario-central,Jorge Luis Anchén,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-04-08_estudiantes-de-la-plata_cruzeiro-bra,estudiantes-de-la-plata,Cristian Sánchez Prette,74,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-08_estudiantes-de-la-plata_cruzeiro-bra,estudiantes-de-la-plata,Cristian Sánchez Prette,78,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-08_estudiantes-de-la-plata_cruzeiro-bra,estudiantes-de-la-plata,Gastón Fernández,32,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-08_estudiantes-de-la-plata_cruzeiro-bra,estudiantes-de-la-plata,Juan Sebastián Verón,6,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-08_san-luis-mex_san-lorenzo,san-luis-mex,Jesús Palacios,43,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-08_san-luis-mex_san-lorenzo,san-luis-mex,José Rodolfo Reyes,67,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-09_boca-juniors_guarani-par,boca-juniors,Juan Román Riquelme,85,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-09_boca-juniors_guarani-par,boca-juniors,Martín Palermo,33,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-09_boca-juniors_guarani-par,boca-juniors,Rodrigo Palacio,36,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-09_boca-juniors_guarani-par,guarani-par,Miguel Paniagua,44,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-04-12_rosario-central_racing-club,racing-club,Franco Sosa,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-04-18_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Juan Cuevas,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-04-18_gimnasia-la-plata_rosario-central,rosario-central,Kily González,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-04-23_deportivo-cuenca-ecu_boca-juniors,deportivo-cuenca-ecu,Édison Preciado,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-04-23_nacional-par_river-plate,nacional-par,Carlos Ruiz Peralta,74,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-23_nacional-par_river-plate,nacional-par,Fabio Escobar,48,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-23_nacional-par_river-plate,nacional-par,Jorge Daniel Núñez,66,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-23_nacional-par_river-plate,nacional-par,Jorge Daniel Núñez,79,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-23_nacional-par_river-plate,river-plate,Marcelo Gallardo,82,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-23_nacional-par_river-plate,river-plate,Radamel Falcao,44,penal,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-04-26_rosario-central_boca-juniors,rosario-central,Alexis Danelón,26,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-04-26_rosario-central_boca-juniors,rosario-central,Iván Moreno y Fabianesi,44,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-04-28_san-lorenzo_universitario-per,san-lorenzo,Papu Gómez,24,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-28_san-lorenzo_universitario-per,san-lorenzo,Ronaille Calheira,21,en contra,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-29_lanus_caracas-ven,caracas-ven,Darío Figueroa,30,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-29_lanus_caracas-ven,lanus,Iván Macalik,39,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-04-30_boca-juniors_deportivo-tachira-ven,boca-juniors,Martín Palermo,13,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-04-30_boca-juniors_deportivo-tachira-ven,boca-juniors,Martín Palermo,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-04-30_boca-juniors_deportivo-tachira-ven,boca-juniors,Rodrigo Palacio,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-04-30_river-plate_universidad-san-martin-per,river-plate,Diego Barrado,60,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-30_river-plate_universidad-san-martin-per,river-plate,Gustavo Bou,17,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
+2009-04-30_river-plate_universidad-san-martin-per,river-plate,Rubens Sambueza,41,gol,https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Second_Stage
 2009-05-02_gimnasia-jujuy_rosario-central,rosario-central,Ezequiel González,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-05-07_estudiantes-de-la-plata_libertad-par,estudiantes-de-la-plata,Gastón Fernández,1,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
 2009-05-07_estudiantes-de-la-plata_libertad-par,estudiantes-de-la-plata,Mauro Boselli,63,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
@@ -5413,6 +5795,12 @@ match_id,team_id,player,minute,kind,source_ref
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Henrique Pacheco Lima,52,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Gastón Fernández,57,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,73,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
+2009-08-18_tigre_san-lorenzo,san-lorenzo,Diego Rivero,31,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-18_tigre_san-lorenzo,tigre,Lucas Oviedo,8,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-18_tigre_san-lorenzo,tigre,Martín Morel,4,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,80,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,90,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-19_river-plate_lanus,river-plate,Cristian Fabbiani,67,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
 2009-08-20_boca-juniors_velez-sarsfield,boca-juniors,Pablo Mouche,2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-08-20_boca-juniors_velez-sarsfield,velez-sarsfield,Gabriel Paletta,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-08-22_rosario-central_racing-club,rosario-central,Gervasio Núñez,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5429,7 +5817,9 @@ match_id,team_id,player,minute,kind,source_ref
 2009-09-08_rosario-central_river-plate,rosario-central,Gonzalo Castillejos,52,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-08_rosario-central_river-plate,rosario-central,Guillermo Burdisso,16,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-12_chacarita-juniors_rosario-central,rosario-central,Emilio Zelaya,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-09-15_san-lorenzo_tigre,san-lorenzo,Fabián Bordagaray,86,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
 2009-09-16_velez-sarsfield_boca-juniors,velez-sarsfield,Jonathan Cristaldo,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
+2009-09-17_lanus_river-plate,lanus,Santiago Salcedo,54,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
 2009-09-20_arsenal-sarandi_river-plate,arsenal-sarandi,Cristian Osvaldo Álvarez,9,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-23_velez-sarsfield_union-espanola-chi,union-espanola-chi,David Ramírez,34,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
 2009-09-23_velez-sarsfield_union-espanola-chi,union-espanola-chi,Raúl Estévez,61,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
@@ -5515,15 +5905,28 @@ match_id,team_id,player,minute,kind,source_ref
 2009-12-13_velez-sarsfield_rosario-central,rosario-central,Emilio Zelaya,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-12-13_velez-sarsfield_rosario-central,rosario-central,Gonzalo Castillejos,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-12-13_velez-sarsfield_rosario-central,velez-sarsfield,Hernán Galíndez,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
+2010-01-26_colon_universidad-catolica-chi,colon,Esteban Fuertes,66,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-01-26_colon_universidad-catolica-chi,colon,Facundo Bertoglio,69,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-01-26_colon_universidad-catolica-chi,colon,Federico Nieto,5,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-01-26_colon_universidad-catolica-chi,universidad-catolica-chi,Juan José Morales,35,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-01-26_colon_universidad-catolica-chi,universidad-catolica-chi,Juan José Morales,81,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
 2010-01-30_racing-club_rosario-central,racing-club,Claudio Bieler,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2010-01-30_racing-club_rosario-central,racing-club,Matías Martínez,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2010-01-30_racing-club_rosario-central,racing-club,Pablo Lugüercio,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2010-02-02_rosario-central_tigre,tigre,Carlos Luna,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2010-02-09_lanus_libertad-par,libertad-par,Pablo Velázquez,73,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
 2010-02-09_lanus_libertad-par,libertad-par,Rodolfo Gamarra,67,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
+2010-02-09_universidad-catolica-chi_colon,colon,Esteban Fuertes,55,penal,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-09_universidad-catolica-chi_colon,colon,Iván Moreno y Fabianesi,53,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-09_universidad-catolica-chi_colon,universidad-catolica-chi,David Henríquez,40,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-09_universidad-catolica-chi_colon,universidad-catolica-chi,Juan José Morales,83,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-09_universidad-catolica-chi_colon,universidad-catolica-chi,Rodrigo Toloza,74,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
 2010-02-10_banfield_monarcas-morelia-mex,banfield,James Rodríguez,55,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
 2010-02-10_banfield_monarcas-morelia-mex,banfield,Roberto Battión,79,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
 2010-02-10_banfield_monarcas-morelia-mex,monarcas-morelia-mex,Luis Gabriel Rey,90,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
+2010-02-10_emelec-ecu_newells-old-boys,emelec-ecu,Joao Rojas,46,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-10_emelec-ecu_newells-old-boys,emelec-ecu,José Luis Quiñónez,65,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
+2010-02-10_emelec-ecu_newells-old-boys,newells-old-boys,Hugo Barrientos,52,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
 2010-02-10_velez-sarsfield_cruzeiro-bra,velez-sarsfield,Juan Manuel Martínez,77,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
 2010-02-10_velez-sarsfield_cruzeiro-bra,velez-sarsfield,Santiago Silva,5,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
 2010-02-11_estudiantes-de-la-plata_juan-aurich-per,estudiantes-de-la-plata,Germán Ré,43,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_second_stage
@@ -6150,12 +6553,30 @@ match_id,team_id,player,minute,kind,source_ref
 2010-12-13_olimpo_quilmes,quilmes,Danilo Gerlo,2,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2010_%28Argentina%29_-_Resultados
 2010-12-13_tigre_argentinos-juniors,argentinos-juniors,Ciro Rius,62,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2010_%28Argentina%29_-_Resultados
 2010-12-13_tigre_argentinos-juniors,tigre,Denis Stracqualursi,45+2,penal,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2010_%28Argentina%29_-_Resultados
+2011-01-25_independiente_deportivo-quito-ecu,independiente,Matías Defederico,49,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_First_Stage
+2011-01-25_independiente_deportivo-quito-ecu,independiente,Patricio Julián Rodríguez,70,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_First_Stage
+2011-02-01_deportivo-quito-ecu_independiente,deportivo-quito-ecu,Michael Quiñónez,56,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_First_Stage
 2011-02-06_independiente_tigre,tigre,Denis Stracqualursi,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2010_%28Argentina%29_-_Resultados
+2011-02-09_fluminense-bra_argentinos-juniors,argentinos-juniors,Franco Niell,44,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-09_fluminense-bra_argentinos-juniors,argentinos-juniors,Franco Niell,70,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-09_fluminense-bra_argentinos-juniors,fluminense-bra,Rafael Moura,57,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-09_fluminense-bra_argentinos-juniors,fluminense-bra,Rafael Moura,73,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-02-11_rosario-central_almirante-brown,almirante-brown,Daniel Bazán Vera,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-02-12_colon_quilmes,colon,* Esteban Oscar Fuertes,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-12_colon_quilmes,colon,* Esteban Oscar Fuertes,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-12_san-lorenzo_gimnasia-la-plata,gimnasia-la-plata,Juan Neira,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-02-12_san-lorenzo_gimnasia-la-plata,san-lorenzo,Juan Carlos Menseguez,17,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
+2011-02-15_velez-sarsfield_caracas-ven,velez-sarsfield,David Ramírez,59,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-15_velez-sarsfield_caracas-ven,velez-sarsfield,Juan Manuel Martínez,83,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-15_velez-sarsfield_caracas-ven,velez-sarsfield,Maximiliano Moralez,44,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Roger Galera Flores,17,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Wallyson,1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Wallyson,82,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Walter Montillo,38,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Walter Montillo,58,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-17_godoy-cruz_liga-de-quito-ecu,godoy-cruz,Carlos Andrés Sánchez,16,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-17_godoy-cruz_liga-de-quito-ecu,godoy-cruz,Nicolás Sánchez,59,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-17_godoy-cruz_liga-de-quito-ecu,liga-de-quito-ecu,Néicer Reasco,53,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-02-18_banfield_colon,banfield,* Jorge Achucarro,6,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-18_banfield_colon,colon,* Esteban Oscar Fuertes,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-19_san-martin-san-juan_rosario-central,san-martin-san-juan,Cristian Grabinski,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -6163,6 +6584,14 @@ match_id,team_id,player,minute,kind,source_ref
 2011-02-19_san-martin-san-juan_rosario-central,san-martin-san-juan,Sebastián Penco,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-02-21_godoy-cruz_san-lorenzo,san-lorenzo,Juan Carlos Menseguez,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-02-21_godoy-cruz_san-lorenzo,san-lorenzo,Nahuel Benítez,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
+2011-02-23_estudiantes-de-la-plata_deportes-tolima-col,estudiantes-de-la-plata,Pablo Barrientos,44,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_argentinos-juniors_america-mex,america-mex,Daniel Montenegro,27,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_argentinos-juniors_america-mex,argentinos-juniors,Cristian Sánchez Prette,90+3,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_argentinos-juniors_america-mex,argentinos-juniors,Santiago Salcedo,45,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_argentinos-juniors_america-mex,argentinos-juniors,Santiago Salcedo,73,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_independiente_penarol-uru,independiente,Andrés Silvera,85,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_independiente_penarol-uru,independiente,Cristian Pellerano,70,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-02-24_independiente_penarol-uru,independiente,Facundo Parra,46,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-02-25_colon_gimnasia-la-plata,colon,* Gabriel Graciani,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-25_colon_gimnasia-la-plata,gimnasia-la-plata,* Juan Ángel Neira,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-02-25_colon_gimnasia-la-plata,gimnasia-la-plata,* Juan Ángel Neira,6,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -6173,6 +6602,21 @@ match_id,team_id,player,minute,kind,source_ref
 2011-02-26_san-lorenzo_racing-club,racing-club,Teófilo Gutiérrez,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-02-26_san-lorenzo_racing-club,racing-club,Teófilo Gutiérrez,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-02-26_san-lorenzo_racing-club,san-lorenzo,Jonathan Bottinelli,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
+2011-03-01_godoy-cruz_penarol-uru,godoy-cruz,Rubén Ramírez,30,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-01_godoy-cruz_penarol-uru,penarol-uru,Juan Manuel Olivera,1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-01_godoy-cruz_penarol-uru,penarol-uru,Juan Manuel Olivera,41,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-01_godoy-cruz_penarol-uru,penarol-uru,Luis Aguiar,67,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-02_nacional-uru_argentinos-juniors,argentinos-juniors,Franco Niell,21,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Miller Bolaños,52,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Patricio Urrutia,78,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Paúl Ambrosi,10,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,universidad-catolica-chi,Francisco Pizarro,90,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,universidad-catolica-chi,Lucas Pratto,1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,universidad-catolica-chi,Lucas Pratto,87,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,universidad-catolica-chi,Tomás Costa,73,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,velez-sarsfield,Augusto Fernández,21,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,velez-sarsfield,Emiliano Papa,45+1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-03_velez-sarsfield_universidad-catolica-chi,velez-sarsfield,Fernando Ortiz,20,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-03-04_all-boys_san-lorenzo,san-lorenzo,Juan Carlos Menseguez,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-03-04_all-boys_san-lorenzo,san-lorenzo,Juan Manuel Salgueiro,90+2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-03-04_all-boys_san-lorenzo,san-lorenzo,Pablo Velázquez,88,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
@@ -6184,35 +6628,82 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-07_san-martin-tucuman_rosario-central,rosario-central,Antonio César Medina,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-07_san-martin-tucuman_rosario-central,san-martin-tucuman,Gabriel Bustos,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-07_san-martin-tucuman_rosario-central,san-martin-tucuman,Miguel Fernández,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-03-09_guarani-par_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro González,53,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-09_guarani-par_estudiantes-de-la-plata,estudiantes-de-la-plata,Pablo Barrientos,50,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-09_guarani-par_estudiantes-de-la-plata,guarani-par,Pablo Nicolás Caballero,43,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_independiente_godoy-cruz,godoy-cruz,Ariel Rojas,32,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_independiente_godoy-cruz,godoy-cruz,Hernán Fredes,28,en contra,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_independiente_godoy-cruz,godoy-cruz,Rubén Ramírez,56,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_independiente_godoy-cruz,independiente,Facundo Parra,15,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_union-espanola-chi_velez-sarsfield,union-espanola-chi,Braulio Leal,25,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_union-espanola-chi_velez-sarsfield,union-espanola-chi,Martín Ligüera,3,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-10_union-espanola-chi_velez-sarsfield,velez-sarsfield,David Ramírez,68,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-03-12_san-lorenzo_boca-juniors,san-lorenzo,Aureliano Torres,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-03-13_colon_racing-club,racing-club,* Gabriel Hauche,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-13_colon_racing-club,racing-club,* Pablo Lugüercio,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-13_colon_racing-club,racing-club,* Teófilo Gutiérrez,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-13_colon_racing-club,racing-club,* Teófilo Gutiérrez,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-13_rosario-central_patronato,rosario-central,Luciano Figueroa,14,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-03-15_argentinos-juniors_nacional-uru,nacional-uru,Santiago García,33,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Hernán Rodrigo López,1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Hernán Rodrigo López,18,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Hernán Rodrigo López,58,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Leandro González,24,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Leandro González,81,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-17_estudiantes-de-la-plata_guarani-par,guarani-par,Julián Benítez,79,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-03-19_all-boys_colon,colon,* Federico Higuaín,20,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-19_all-boys_colon,colon,* Iván Moreno y Fabianesi,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-03-19_rosario-central_atletico-rafaela,atletico-rafaela,Alexis Nicolás Castro,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-03-23_godoy-cruz_independiente,godoy-cruz,Rubén Ramírez,33,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-23_godoy-cruz_independiente,independiente,Matías Defederico,1,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-24_velez-sarsfield_union-espanola-chi,union-espanola-chi,Leandro Delgado,33,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-24_velez-sarsfield_union-espanola-chi,velez-sarsfield,Emiliano Papa,23,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-24_velez-sarsfield_union-espanola-chi,velez-sarsfield,Santiago Silva,68,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-03-26_cai_rosario-central,cai,José Loncón,55,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-26_cai_rosario-central,cai,Nicolás Bubas,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-26_cai_rosario-central,cai,Nicolás Bubas,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-26_cai_rosario-central,rosario-central,Luciano Figueroa,26,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-03-26_olimpo_san-lorenzo,san-lorenzo,Juan Manuel Salgueiro,73,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-2011_de_San_Lorenzo_de_Almagro
 2011-03-27_colon_boca-juniors,boca-juniors,* Juan Román Riquelme,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2011-03-30_deportes-tolima-col_estudiantes-de-la-plata,deportes-tolima-col,Félix Noguera,30,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-30_deportes-tolima-col_estudiantes-de-la-plata,estudiantes-de-la-plata,Federico Fernández,23,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-31_penarol-uru_godoy-cruz,godoy-cruz,Guillermo Daniel Rodríguez,57,en contra,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-31_penarol-uru_godoy-cruz,penarol-uru,Juan Manuel Olivera,42,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-03-31_penarol-uru_godoy-cruz,penarol-uru,Nicolás Freitas,70,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-04-03_san-lorenzo_colon,colon,* Lucas Acosta,20,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-03_san-lorenzo_colon,colon,* Lucas Acosta,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-03_san-lorenzo_colon,san-lorenzo,* Giancarlo Carmona,91,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-04_rosario-central_ferro-carril-oeste,rosario-central,Federico Carrizo,66,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-04-04_rosario-central_ferro-carril-oeste,rosario-central,Luciano Figueroa,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-04-04_rosario-central_ferro-carril-oeste,rosario-central,Rafael Marcelo Delgado,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-04-05_independiente_liga-de-quito-ecu,independiente,Leonel Núñez,23,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-05_independiente_liga-de-quito-ecu,liga-de-quito-ecu,Julián Velázquez,57,en contra,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-06_america-mex_argentinos-juniors,america-mex,Daniel Márquez,82,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-06_america-mex_argentinos-juniors,america-mex,Vicente Matías Vuoso,72,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-06_america-mex_argentinos-juniors,argentinos-juniors,Franco Niell,48,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-04-09_colon_olimpo,olimpo,* Marcos Litre,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-09_colon_olimpo,olimpo,* Néstor Bareiro,17,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-09_deportivo-merlo_rosario-central,deportivo-merlo,Pablo Rodríguez,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-04-12_liga-de-quito-ecu_godoy-cruz,liga-de-quito-ecu,Hernán Barcos,58,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-12_liga-de-quito-ecu_godoy-cruz,liga-de-quito-ecu,Luis Bolaños,47,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-12_penarol-uru_independiente,independiente,Facundo Parra,33,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Gilberto da Silva Melo,82,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Thiago Ribeiro,10,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Wallyson,45,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-14_caracas-ven_velez-sarsfield,velez-sarsfield,Maximiliano Moralez,20,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-14_caracas-ven_velez-sarsfield,velez-sarsfield,Santiago Silva,46,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-14_caracas-ven_velez-sarsfield,velez-sarsfield,Santiago Silva,54,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-04-17_colon_velez-sarsfield,colon,* Iván Moreno y Fabianesi,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-17_colon_velez-sarsfield,velez-sarsfield,* Víctor Zapata,94,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-17_rosario-central_chacarita-juniors,chacarita-juniors,Leonardo Sánchez,11,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-04-17_rosario-central_chacarita-juniors,rosario-central,Federico Vismara,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
 2011-04-17_rosario-central_chacarita-juniors,rosario-central,Fernando Coniglio,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2011-04-20_argentinos-juniors_fluminense-bra,argentinos-juniors,Gustavo Oberman,54,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-20_argentinos-juniors_fluminense-bra,argentinos-juniors,Santiago Salcedo,25,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Fred,40,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Fred,88,penal,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Júlio César Coelho de Moraes Júnior,17,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
+2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Rafael Moura,68,gol,https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Second_Stage
 2011-04-23_estudiantes-de-la-plata_colon,colon,* Damián Díaz,94,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-23_estudiantes-de-la-plata_colon,colon,* Esteban Oscar Fuertes,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2011-04-25_independiente-rivadavia_rosario-central,rosario-central,Fernando Coniglio,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -14412,6 +14903,8 @@ match_id,team_id,player,minute,kind,source_ref
 2018-02-23_olimpo_arsenal-sarandi,arsenal-sarandi,Sebastián Lomónaco,57,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2017-18_%28Argentina%29_-_Resultados
 2018-02-23_olimpo_arsenal-sarandi,olimpo,Franco Troyansky,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2017-18_%28Argentina%29_-_Resultados
 2018-02-23_olimpo_arsenal-sarandi,olimpo,Luis Vila,46,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2017-18_%28Argentina%29_-_Resultados
+2018-02-24_atletico-rafaela_independiente-rivadavia,atletico-rafaela,Cristian Martín,20,gol,https://en.wikipedia.org/wiki/2018_U-20_Copa_Libertadores
+2018-02-24_atletico-rafaela_independiente-rivadavia,independiente-rivadavia,Walce Da Silva,90,gol,https://en.wikipedia.org/wiki/2018_U-20_Copa_Libertadores
 2018-02-24_defensa-y-justicia_patronato,defensa-y-justicia,Nahuel Molina Lucero,76,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2017-18_%28Argentina%29_-_Resultados
 2018-02-24_lanus_rosario-central,lanus,Lautaro Acosta,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2017-18_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-02-24_lanus_rosario-central,rosario-central,Mauricio Martínez,62,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2017-18_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -16566,6 +17059,8 @@ match_id,team_id,player,minute,kind,source_ref
 2019-10-11_river-plate_almagro,river-plate,Rafael Santos Borré,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_River_Plate_season
 2019-10-13_mitre-santiago-del-estero_deportivo-moron,deportivo-moron,Emiliano Mayola,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Deportivo_Mor%C3%B3n
 2019-10-13_mitre-santiago-del-estero_deportivo-moron,mitre-santiago-del-estero,José Luis Torres,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Deportivo_Mor%C3%B3n
+2019-10-15_chacarita-juniors_deportivo-riestra,chacarita-juniors,José Moya,85,gol,https://en.wikipedia.org/wiki/2019_Copa_Colombia
+2019-10-15_chacarita-juniors_deportivo-riestra,deportivo-riestra,Christian Rivera,34,gol,https://en.wikipedia.org/wiki/2019_Copa_Colombia
 2019-10-16_central-cordoba-sde_estudiantes-de-la-plata,central-cordoba-sde,Gervasio Núñez,73,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
 2019-10-16_colon_estudiantes-buenos-aires,colon,* Fernando Zuqui,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2019-10-16_colon_estudiantes-buenos-aires,colon,* Fernando Zuqui,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -17449,6 +17944,7 @@ match_id,team_id,player,minute,kind,source_ref
 2021-04-18_colon_godoy-cruz,colon,* Luis Miguel Rodríguez,56,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2021-04-18_colon_godoy-cruz,godoy-cruz,* M. Ojeda,52,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2021-04-18_colon_godoy-cruz,godoy-cruz,* M. Ojeda,70,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2021-04-19_tigre_deportivo-maipu,tigre,Francisco Fydriszewski,38,gol,https://es.wikipedia.org/wiki/Anexo%3AGrupo_D_de_la_Copa_Sudamericana_2021
 2021-04-20_12-de-octubre-par_rosario-central,12-de-octubre-par,Pablo Velázquez,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-04-20_argentinos-juniors_nacional-uru,argentinos-juniors,Carmelo Algarañaz,90+5,gol,https://en.wikipedia.org/wiki/2021_Copa_Libertadores_group_stage
 2021-04-20_argentinos-juniors_nacional-uru,argentinos-juniors,Fernando Saucedo,53,gol,https://en.wikipedia.org/wiki/2021_Copa_Libertadores_group_stage
@@ -17695,13 +18191,18 @@ match_id,team_id,player,minute,kind,source_ref
 2021-07-11_almagro_deportivo-moron,almagro,Gonzalo Jaque,57,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Deportivo_Mor%C3%B3n
 2021-07-11_almagro_deportivo-moron,almagro,Nicolás Servetto,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Deportivo_Mor%C3%B3n
 2021-07-11_almagro_deportivo-moron,deportivo-moron,Tobías Zárate,64,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Deportivo_Mor%C3%B3n
+2021-07-12_deportivo-riestra_deportivo-maipu,deportivo-maipu,Leonardo Augusto dos Santos Pereira,19,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Sudamericana_2021
+2021-07-13_sao-paulo-bra_racing-club,racing-club,Enzo Copetti,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-13_sao-paulo-bra_racing-club,sao-paulo-bra,Vitor Bueno,35,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
 2021-07-13_villa-san-carlos_patronato,patronato,Nicolás Delgadillo,73,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Copa_Argentina
+2021-07-14_defensa-y-justicia_flamengo-bra,flamengo-bra,Michael Richard Delgado de Oliveira,21,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
 2021-07-14_river-plate_argentinos-juniors,argentinos-juniors,Gabriel Hauche,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate
 2021-07-14_river-plate_argentinos-juniors,river-plate,Matías Suárez,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate
 2021-07-14_san-telmo_banfield,san-telmo,Thomas Amilivia,81,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Copa_Argentina
 2021-07-14_sporting-cristal-per_arsenal-sarandi,arsenal-sarandi,Nicolás Mazzola,70,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
 2021-07-14_sporting-cristal-per_arsenal-sarandi,sporting-cristal-per,Alejandro Hohberg,90,penal,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
 2021-07-14_sporting-cristal-per_arsenal-sarandi,sporting-cristal-per,Alejandro Hohberg,90+8,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
+2021-07-14_velez-sarsfield_barcelona-ecu,velez-sarsfield,Juan Martín Lucero,7,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
 2021-07-15_deportivo-tachira-ven_rosario-central,deportivo-tachira-ven,Douglar Angarita,90+4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-07-15_deportivo-tachira-ven_rosario-central,deportivo-tachira-ven,José Luis Granados,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-07-15_deportivo-tachira-ven_rosario-central,rosario-central,Alan Marinelli,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -17720,11 +18221,24 @@ match_id,team_id,player,minute,kind,source_ref
 2021-07-19_godoy-cruz_rosario-central,godoy-cruz,Bruno Leyes,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-07-19_godoy-cruz_rosario-central,godoy-cruz,Ezequiel Bullaude,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-07-19_godoy-cruz_rosario-central,rosario-central,Milton Caraglio,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
+2021-07-20_racing-club_sao-paulo-bra,racing-club,Marcelo Javier Correa,63,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-20_racing-club_sao-paulo-bra,sao-paulo-bra,Emiliano Rigoni,44,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-20_racing-club_sao-paulo-bra,sao-paulo-bra,Emiliano Rigoni,57,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-20_racing-club_sao-paulo-bra,sao-paulo-bra,Marco Vinícius Oliveira Alencar,48,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
 2021-07-20_sarmiento-junin_temperley,temperley,Facundo Pumpido,67,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Copa_Argentina
 2021-07-21_argentinos-juniors_river-plate,river-plate,Braian Romero,34,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate
 2021-07-21_argentinos-juniors_river-plate,river-plate,Braian Romero,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate
 2021-07-21_arsenal-sarandi_sporting-cristal-per,arsenal-sarandi,Lucas Albertengo,52,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
 2021-07-21_arsenal-sarandi_sporting-cristal-per,sporting-cristal-per,Christofer Gonzáles,85,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
+2021-07-21_barcelona-ecu_velez-sarsfield,barcelona-ecu,Adonis Preciado,24,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_barcelona-ecu_velez-sarsfield,barcelona-ecu,Gabriel Cortez,69,penal,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_barcelona-ecu_velez-sarsfield,barcelona-ecu,Jonathan Perlaza,80,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_barcelona-ecu_velez-sarsfield,velez-sarsfield,Juan Martín Lucero,47,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_flamengo-bra_defensa-y-justicia,defensa-y-justicia,Raúl Loaiza,41,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_flamengo-bra_defensa-y-justicia,flamengo-bra,Giorgian de Arrascaeta,66,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_flamengo-bra_defensa-y-justicia,flamengo-bra,Rodrigo Caio,9,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_flamengo-bra_defensa-y-justicia,flamengo-bra,Victor Vinícius Coelho dos Santos,83,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
+2021-07-21_flamengo-bra_defensa-y-justicia,flamengo-bra,Victor Vinícius Coelho dos Santos,90+4,gol,https://es.wikipedia.org/wiki/Anexo%3AOctavos_de_final_de_la_Copa_Libertadores_2021
 2021-07-22_independiente_santos-bra,independiente,Fernando Guerrero,4,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
 2021-07-22_independiente_santos-bra,santos-bra,Tomás Cuello,52,gol,https://en.wikipedia.org/wiki/2021_Copa_Sudamericana_final_stages
 2021-07-22_rosario-central_deportivo-tachira-ven,rosario-central,Emiliano Vecchio,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -18080,6 +18594,7 @@ match_id,team_id,player,minute,kind,source_ref
 2021-12-18_river-plate_colon,river-plate,* J. Carrascal,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2021-12-18_river-plate_colon,river-plate,* J. Álvarez,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2021-12-18_river-plate_colon,river-plate,* J. Álvarez,58,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2022-02-10_newells-old-boys_defensa-y-justicia,newells-old-boys,Joaquín Pacheco,35,en contra,https://en.wikipedia.org/wiki/2022_U-20_Copa_Libertadores
 2022-02-11_arsenal-sarandi_rosario-central,arsenal-sarandi,Sebastián Lomónaco,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Rosario_Central
 2022-02-11_arsenal-sarandi_rosario-central,rosario-central,Marco Ruben,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Rosario_Central
 2022-02-12_union-santa-fe_river-plate,union-santa-fe,Mauro Luna Diale,57,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
@@ -18513,6 +19028,8 @@ match_id,team_id,player,minute,kind,source_ref
 2022-05-30_deportivo-moron_deportivo-riestra,deportivo-riestra,Sebastián Sáez,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_de_Uni%C3%B3n_Espa%C3%B1ola
 2022-06-04_atletico-tucuman_colon,atletico-tucuman,* Menéndez,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-06-04_atletico-tucuman_colon,colon,* Facundo Farías,34,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2022-06-04_san-lorenzo_independiente,independiente,*Lugo,90+3,gol,https://en.wikipedia.org/wiki/2022_Copa_Ecuador
+2022-06-04_san-lorenzo_independiente,san-lorenzo,Janner Corozo,59,gol,https://en.wikipedia.org/wiki/2022_Copa_Ecuador
 2022-06-05_boca-juniors_arsenal-sarandi,arsenal-sarandi,Mauro Pittón,27,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-06-05_boca-juniors_arsenal-sarandi,boca-juniors,Agustín Sández,14,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-06-05_boca-juniors_arsenal-sarandi,boca-juniors,Sebastián Villa,16,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -18527,6 +19044,8 @@ match_id,team_id,player,minute,kind,source_ref
 2022-06-12_colon_union-santa-fe,colon,* Ramón Ábila,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-06-12_colon_union-santa-fe,union-santa-fe,* Alvez,90+2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-06-12_colon_union-santa-fe,union-santa-fe,* Luna Diale,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2022-06-12_deportivo-madryn_belgrano,belgrano,*J. Ayoví,67,penal,https://en.wikipedia.org/wiki/2022_Copa_Ecuador
+2022-06-12_deportivo-madryn_belgrano,deportivo-madryn,Lucas Mancinelli,57,gol,https://en.wikipedia.org/wiki/2022_Copa_Ecuador
 2022-06-14_talleres_newells-old-boys,newells-old-boys,Ramiro Sordo,0,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
 2022-06-15_boca-juniors_tigre,boca-juniors,Darío Benedetto,10,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-06-15_boca-juniors_tigre,boca-juniors,Darío Benedetto,76,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -19041,6 +19560,9 @@ match_id,team_id,player,minute,kind,source_ref
 2023-04-09_boca-juniors_colon,boca-juniors,Óscar Romero,75,gol,https://en.wikipedia.org/wiki/2023_Club_Atl%C3%A9tico_Boca_Juniors_season
 2023-04-09_boca-juniors_colon,colon,Ramón Ábila,0,gol,https://en.wikipedia.org/wiki/2023_Club_Atl%C3%A9tico_Boca_Juniors_season
 2023-04-09_boca-juniors_colon,colon,Ramón Ábila,90,gol,https://en.wikipedia.org/wiki/2023_Club_Atl%C3%A9tico_Boca_Juniors_season
+2023-04-09_chaco-for-ever_deportivo-riestra,chaco-for-ever,*Altamirano,8,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
+2023-04-09_chaco-for-ever_deportivo-riestra,chaco-for-ever,Alfredo Ábalos,80,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
+2023-04-09_chaco-for-ever_deportivo-riestra,deportivo-riestra,*Díaz,57,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
 2023-04-09_huracan_river-plate,river-plate,Esequiel Barco,59,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-04-09_huracan_river-plate,river-plate,Salomón Rondón,10,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-04-09_huracan_river-plate,river-plate,Salomón Rondón,16,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
@@ -19314,8 +19836,11 @@ match_id,team_id,player,minute,kind,source_ref
 2023-06-22_river-plate_instituto,river-plate,Ignacio Martín Fernández,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-06-22_river-plate_instituto,river-plate,Lucas Beltrán,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-06-22_river-plate_instituto,river-plate,Nicolás de la Cruz Arcosa,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
+2023-06-24_deportivo-madryn_tristan-suarez,deportivo-madryn,*Ramírez,49,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
 2023-06-24_lanus_talleres,lanus,Cristian Lema,70,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Talleres
 2023-06-24_lanus_talleres,lanus,Leandro Nicolás Díaz,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Talleres
+2023-06-25_brown-adrogue_deportivo-riestra,brown-adrogue,Matías Palavecino,74,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
+2023-06-25_brown-adrogue_deportivo-riestra,deportivo-riestra,*Dubó,54,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
 2023-06-25_rosario-central_colon,colon,Eric Meza,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Rosario_Central
 2023-06-25_rosario-central_colon,rosario-central,Alejo Véliz,56,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2023-06-27_atletico-nacional-col_patronato,patronato,Cristian González,81,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_group_stage
@@ -19486,6 +20011,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-08-20_argentinos-juniors_river-plate,argentinos-juniors,Marco Di Cesare,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-08-20_argentinos-juniors_river-plate,river-plate,Agustín Palavecino,26,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-08-20_argentinos-juniors_river-plate,river-plate,Esequiel Barco,40,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
+2023-08-20_gimnasia-jujuy_deportivo-maipu,gimnasia-jujuy,Damián Pizarro,25,gol,https://en.wikipedia.org/wiki/2023_Copa_Chile
 2023-08-22_corinthians-bra_estudiantes-de-la-plata,corinthians-bra,Gil,17,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-23_botafogo-bra_defensa-y-justicia,botafogo-bra,Gabriel Pires,56,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-23_botafogo-bra_defensa-y-justicia,defensa-y-justicia,Nicolás Tripichio,78,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
@@ -19544,6 +20070,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-09-19_central-cordoba-sde_boca-juniors,boca-juniors,Lucas Janson,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Boca_Juniors
 2023-09-19_rosario-central_independiente,independiente,Javier Báez,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Rosario_Central
 2023-09-19_rosario-central_independiente,rosario-central,Jaminton Campaz,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Rosario_Central
+2023-09-20_barracas-central_banfield,barracas-central,*Castillo,,gol,https://en.wikipedia.org/wiki/2023_Copa_Uruguay
 2023-09-21_argentinos-juniors_talleres,argentinos-juniors,Jáminton Campaz,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Talleres
 2023-09-21_argentinos-juniors_talleres,argentinos-juniors,Lucas Villalba,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Talleres
 2023-09-21_argentinos-juniors_talleres,argentinos-juniors,Luciano Gondou,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Talleres
@@ -19583,6 +20110,8 @@ match_id,team_id,player,minute,kind,source_ref
 2023-10-11_chaco-for-ever_defensa-y-justicia,defensa-y-justicia,Gastón Togni,66,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
 2023-10-13_huracan_estudiantes-de-la-plata,estudiantes-de-la-plata,Santiago Ascacíbar,41,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
 2023-10-13_huracan_estudiantes-de-la-plata,estudiantes-de-la-plata,Souto,11,en contra,https://en.wikipedia.org/wiki/2023_Copa_Argentina
+2023-10-15_deportivo-madryn_mitre-santiago-del-estero,mitre-santiago-del-estero,*Amarilla,57,gol,https://en.wikipedia.org/wiki/2023_Copa_Paraguay
+2023-10-15_deportivo-madryn_mitre-santiago-del-estero,mitre-santiago-del-estero,Néstor Camacho,45,penal,https://en.wikipedia.org/wiki/2023_Copa_Paraguay
 2023-10-15_talleres_boca-juniors,boca-juniors,Edinson Cavani,57,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Boca_Juniors
 2023-10-15_talleres_boca-juniors,talleres,Gastón Benavídez,22,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Boca_Juniors
 2023-10-19_colon_river-plate,colon,Rubén Botta,25,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
@@ -19794,6 +20323,7 @@ match_id,team_id,player,minute,kind,source_ref
 2024-03-03_boca-juniors_belgrano,boca-juniors,Edinson Cavani,73,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-03-03_boca-juniors_belgrano,boca-juniors,Edinson Cavani,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-03-03_estudiantes-rio-cuarto_colon,estudiantes-rio-cuarto,'''A. Muñoa,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2024-03-03_gimnasia-y-tiro_defensores-unidos,gimnasia-y-tiro,Wallace Yan,9,gol,https://en.wikipedia.org/wiki/2024_U-20_Copa_Libertadores
 2024-03-05_velez-sarsfield_rosario-central,velez-sarsfield,Abiel Osorio,87,gol,https://en.wikipedia.org/wiki/2024_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
 2024-03-06_river-plate_independiente-rivadavia,river-plate,Miguel Borja,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_River_Plate
 2024-03-06_river-plate_independiente-rivadavia,river-plate,Miguel Borja,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_River_Plate
@@ -20109,6 +20639,8 @@ match_id,team_id,player,minute,kind,source_ref
 2024-05-26_independiente_velez-sarsfield,independiente,Gabriel Ávalos,63,gol,https://en.wikipedia.org/wiki/2024_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
 2024-05-26_independiente_velez-sarsfield,velez-sarsfield,Claudio Aquino,32,penal,https://en.wikipedia.org/wiki/2024_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
 2024-05-26_sarmiento-junin_independiente-rivadavia,independiente-rivadavia,Renzo López,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Independiente_del_Valle
+2024-05-27_atletico-tucuman_platense,atletico-tucuman,*Barreto,77,penal,https://en.wikipedia.org/wiki/2024_Copa_Paraguay
+2024-05-27_atletico-tucuman_platense,platense,*Silveira,5,gol,https://en.wikipedia.org/wiki/2024_Copa_Paraguay
 2024-05-28_argentinos-juniors_nacional-par,argentinos-juniors,Pablo Chavarría,45,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_group_stage
 2024-05-28_argentinos-juniors_nacional-par,argentinos-juniors,Pablo Chavarría,45+3,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_group_stage
 2024-05-28_argentinos-juniors_nacional-par,nacional-par,Rafael Santos Borré,39,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_group_stage
@@ -20174,9 +20706,15 @@ match_id,team_id,player,minute,kind,source_ref
 2024-06-19_boca-juniors_almirante-brown,boca-juniors,Miguel Merentiel,45+2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-06-23_defensores-unidos_colon,defensores-unidos,Javier Velázquez,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2024-06-23_defensores-unidos_colon,defensores-unidos,Rodrigo Juárez,70,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2024-06-23_deportivo-maipu_chacarita-juniors,chacarita-juniors,*Pérez,42,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
+2024-06-23_deportivo-maipu_chacarita-juniors,chacarita-juniors,*Vargas,48,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
 2024-06-30_colon_atlanta,atlanta,Juan Cañete,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2024-06-30_san-martin-tucuman_deportivo-maipu,deportivo-maipu,*Troncoso,16,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
+2024-06-30_san-martin-tucuman_deportivo-maipu,san-martin-tucuman,*Cortés,45+3,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
+2024-06-30_san-martin-tucuman_deportivo-maipu,san-martin-tucuman,Camilo Melivilú,90+7,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
 2024-07-08_rosario-central_barracas-central,barracas-central,Jhonatan Candia,45+2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Rosario_Central
 2024-07-14_patronato_colon,patronato,Diego Martínez,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2024-07-14_san-martin-san-juan_deportivo-maipu,san-martin-san-juan,Carlos Palacios,60,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
 2024-07-16_rosario-central_internacional-bra,rosario-central,Jáminton Campaz,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Rosario_Central
 2024-07-17_estudiantes-de-la-plata_central-cordoba-sde,central-cordoba-sde,Rodrigo Atencio,13,gol,https://en.wikipedia.org/wiki/2024_Copa_Argentina
 2024-07-17_estudiantes-de-la-plata_central-cordoba-sde,central-cordoba-sde,Rodrigo Atencio,50,gol,https://en.wikipedia.org/wiki/2024_Copa_Argentina
@@ -20483,6 +21021,8 @@ match_id,team_id,player,minute,kind,source_ref
 2024-11-17_san-martin-san-juan_all-boys,san-martin-san-juan,Maximiliano Casa,90+10,gol,https://en.wikipedia.org/wiki/2024_Primera_Nacional
 2024-11-17_san-martin-tucuman_san-telmo,san-martin-tucuman,Juan Orellana,20,gol,https://en.wikipedia.org/wiki/2024_Primera_Nacional
 2024-11-17_san-martin-tucuman_san-telmo,san-martin-tucuman,Junior Arias,9,gol,https://en.wikipedia.org/wiki/2024_Primera_Nacional
+2024-11-18_defensa-y-justicia_deportivo-riestra,defensa-y-justicia,Patricio Rubio,47,gol,https://en.wikipedia.org/wiki/2024_Copa_Chile
+2024-11-18_defensa-y-justicia_deportivo-riestra,deportivo-riestra,Joaquín Larrivey,26,penal,https://en.wikipedia.org/wiki/2024_Copa_Chile
 2024-11-20_boca-juniors_union-santa-fe,boca-juniors,Milton Giménez,4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-11-20_estudiantes-de-la-plata_rosario-central,estudiantes-de-la-plata,José Sosa,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Rosario_Central
 2024-11-20_estudiantes-de-la-plata_rosario-central,rosario-central,Jaminton Campaz,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -22032,6 +22572,8 @@ match_id,team_id,player,minute,kind,source_ref
 2026-03-22_boca-juniors_instituto,boca-juniors,Tomás Aranda,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_Boca_Juniors
 2026-03-22_estudiantes-rio-cuarto_river-plate,river-plate,Gonzalo Montiel,69,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_River_Plate
 2026-03-22_estudiantes-rio-cuarto_river-plate,river-plate,Maxi Salas,99,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_River_Plate
+2026-03-22_guemes_agropecuario,agropecuario,Alan Santos,66,gol,https://en.wikipedia.org/wiki/2026_U-20_Copa_Libertadores
+2026-03-22_guemes_agropecuario,guemes,Sebastián Vargas,89,gol,https://en.wikipedia.org/wiki/2026_U-20_Copa_Libertadores
 2026-03-22_san-telmo_colon,san-telmo,Franco Tisera,73,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2026-03-22_san-telmo_colon,san-telmo,Joel González,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2026-03-22_san-telmo_colon,san-telmo,Joel González,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2026_del_Club_Atl%C3%A9tico_Col%C3%B3n
