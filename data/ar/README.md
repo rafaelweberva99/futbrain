@@ -44,6 +44,8 @@ y se avisa.
 
 ## Plantilla de mapeo del Excel (completar cuando llegue)
 
+> Descartado (13-12-2026): el Excel de davooxeneize no se usa como fuente. Se deja la plantilla como referencia.
+
 | Columna del Excel | → Columna canónica | Transformación |
 |---|---|---|
 | _por definir_ | `date` | p.ej. `dd/mm/aaaa` → `aaaa-mm-dd`; fechas seriales de Excel → ISO |

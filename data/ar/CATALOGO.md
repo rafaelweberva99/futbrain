@@ -229,7 +229,8 @@ Reglas de normalización comunes:
 ## 6. Decisiones pendientes
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
-2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
+2. **Excel de davooxeneize** — *descartado (13-12-2026)*: no se usa como fuente de datos. La importación de
+   historiales personales (`scripts/import-historial.ts`) sigue disponible para cualquier usuario.
    - *Id de la fuente — decidido (13-12-2026)*: `sources.json` usa `ar-historico`, porque los partidos cargados
      salen de Wikipedia, RSSSF y rhinoah, no del Excel; antes figuraban como `excel-davooxeneize`. En una base vieja,
      borrar una vez los goles con `source = 'excel-davooxeneize'` antes de volver a cargar (los partidos se
@@ -286,7 +287,7 @@ contra RSSSF (llave por llave, penales incluidos). La Supercopa se revisó por o
 el mismo número de partidos salvo los huecos de abajo) y con los campeones conocidos de cada temporada. Validación: los 508 partidos jugados de Primera 2026
 coinciden en fecha y marcador con Promiedos.
 
-**Huecos conocidos** (a completar desde RSSSF/Wikipedia o con el Excel de davooxeneize):
+**Huecos conocidos** (a completar desde RSSSF/Wikipedia):
 - B Nacional 1990-2007, 10 partidos sin resultado: 9 suspendidos sin resultado final en RSSSF
   (Douglas Haig–Aldosivi 1998-11-26, All Boys–Nueva Chicago 1999-03-20, Quilmes–Nueva Chicago 1999-11-06,
   Villa Mitre–Gimnasia (J) 2000-12-03, Platense–All Boys 2001-03-11, San Martín (M)–Platense 2001-04-29,
@@ -314,8 +315,8 @@ coinciden en fecha y marcador con Promiedos.
 - Los 62 clubes de categorías menores que aparecen en la Copa Argentina se crean automáticamente,
   sin ciudad ni colores.
 
-El Excel de davooxeneize se integra en el **último paso**, sobre el catálogo y las fuentes públicas ya
-cargadas: servirá para completar y contrastar, no como base.
+El Excel de davooxeneize quedó **descartado como fuente** (13-12-2026); lo que sigue describe su formato, que es
+el que lee la importación de historiales personales.
 
 **Qué es el Excel (visto en una captura, 11-12-2026).** «HISTORIAL MIO EN CANCHA»: no es una base de
 partidos sino el historial personal de un hincha de Boca, una fila por partido al que fue, con las columnas
