@@ -1,8 +1,8 @@
 {
   "csv": {
-    "id": "excel-davooxeneize",
-    "name": "Planilla aportada por davooxeneize (exportada a CSV en data/ar/matches/)",
+    "id": "ar-historico",
+    "name": "Partidos de Argentina desde 1990: Wikipedia, RSSSF y rhinoah/futbol-argentino-data (CSV en data/ar/matches/)",
     "country": "ARG",
-    "license": "Pendiente de confirmar con quien aporta los datos antes de versionar los CSV o publicarlos."
+    "license": "CC BY-SA 4.0, con atribución a los autores de RSSSF (ver data/ar/matches/LICENCIA.md). goals/3-promiedos.csv no tiene licencia declarada: es local y no se publica. El Excel de davooxeneize se suma solo cuando confirme la licencia."
   }
 }

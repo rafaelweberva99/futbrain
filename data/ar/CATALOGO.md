@@ -230,6 +230,12 @@ Reglas de normalización comunes:
 
 1. **Licencia rhinoah (CC BY-SA 4.0)**: obliga a atribuir y a publicar los datos derivados bajo la misma licencia.
 2. **Licencia del Excel de davooxeneize** (sigue pendiente; ver README).
+   - *Id de la fuente — decidido (13-12-2026)*: `sources.json` usa `ar-historico`, porque los partidos cargados
+     salen de Wikipedia, RSSSF y rhinoah, no del Excel; antes figuraban como `excel-davooxeneize`. En una base vieja,
+     borrar una vez los goles con `source = 'excel-davooxeneize'` antes de volver a cargar (los partidos se
+     actualizan solos).
+   - *Clausura 2026 completo (13-12-2026)*: final del 12-12, Rosario Central 0-0 River (2-4 en penales), de
+     Wikipedia. La final del Reducido 2026 (Colón–Deportivo Madryn) se juega el 13-12 y todavía no está.
 3. **Resultados de tribunal distintos por equipo** — *decidido (11-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990; San Lorenzo–Huracán, Apertura 1997; Almagro–Boca, Clausura 2005; en los tres perdieron los dos equipos). El esquema no cambia.
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
