@@ -20,7 +20,11 @@ import { parseCsv } from "../src/lib/ingest/csv.ts";
 import { readCsvMatches } from "../src/lib/ingest/matchesCsv.ts";
 import { applyCorrections, loadCorrections } from "../src/lib/ingest/quality.ts";
 
-const { csv: cfg } = readJson<{ csv: { id: string; country: string } }>("sources.json");
+// fromSeason (opcional): el sitio solo muestra temporadas desde ese año; las anteriores quedan en los CSV
+// (incompletas) y se cargan cuando se baje el valor.
+const { csv: cfg } = readJson<{ csv: { id: string; country: string; fromSeason?: number } }>("sources.json");
+const fromSeason = cfg.fromSeason ?? 0;
+let older = 0;
 const matchesDir = path.join(dataDir(), "matches");
 const files = existsSync(matchesDir) ? readdirSync(matchesDir).filter((f) => f.endsWith(".csv")).sort() : [];
 if (!files.length) {
@@ -66,6 +70,10 @@ try {
 
     let loaded = 0;
     for (const m of parsed.matches) {
+      if (m.season < fromSeason) {
+        older++;
+        continue;
+      }
       const home = teamId(m.home, m.homeCountry);
       const away = teamId(m.away, m.awayCountry);
       const id = matchId(m.date, home, away);
@@ -111,6 +119,7 @@ try {
       if (Number(mark.run(id, cfg.id).changes)) verified++;
       else missing.push(id);
     }
+    missing.splice(0, missing.length, ...missing.filter((id) => Number(id.slice(0, 4)) >= fromSeason));
     if (missing.length) console.warn(`verified.csv: ${missing.length} ids no están en la base: ${missing.slice(0, 10).join(", ")}${missing.length > 10 ? ", …" : ""}`);
   }
   // Goles: <DATA_DIR>/goals/*.csv (match_id,team_id,player,minute,kind,source_ref), ver scripts/ar/wiki_goals.py y rsssf_goals.py; cada lado de un partido (los goles de un equipo) sale del primer archivo por orden alfabético que lo tenga.
@@ -146,6 +155,7 @@ try {
 
 const corrections = loadCorrections();
 const applied = applyCorrections(db, corrections, (n) => resolver.resolve(n));
+if (older) console.log(`\n${older} partidos anteriores a la temporada ${fromSeason} no se cargan (sources.json → fromSeason).`);
 console.log(`\nTotal: ${total} partidos cargados; ${errorCount} filas con errores; ${applied} de ${corrections.length} correcciones aplicadas; ${pruned} partidos obsoletos borrados; ${verified} verificados con segunda fuente; ${goalsLoaded} goles.`);
 if (unknownTeams.size) {
   console.log(`${unknownTeams.size} clubes fuera del catálogo (creados automáticamente; agrega alias en ${path.relative(process.cwd(), dataDir())}/catalog/teams.json si corresponde):`);
