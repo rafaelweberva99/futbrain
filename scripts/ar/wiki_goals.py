@@ -210,12 +210,21 @@ def boxes(text):
         yield date, team_name(t1), team_name(t2), score, g1, g2
 
 
+GENERIC = re.compile(r'\b(club|atletico|atlético|asociacion|asociación|deportivo|deportiva|social|sportivo|cultural|'
+                     r'biblioteca|y|de|del|la|el|ca|cd|cs|ac|fc|sc|futbol|fútbol)\b', re.I)
+
+
+def core(s):
+    """Nombre sin palabras genéricas: «Club Atlético Lanús» → «lanus» (antes «clubat…» igualaba a cualquier club)."""
+    return key(GENERIC.sub(' ', strip_links(s)))
+
+
 def same(written, names):
-    w = key(written)
+    w = core(written)
     if len(w) < 3:
         return False
     for n in names:
-        n = key(n)
+        n = core(n)
         if n and (w[:6] in n or n[:6] in w):
             return True
     return False
