@@ -4,7 +4,7 @@ Entrada: JSONL del rastreo (uno por partido: n, d, t, sc, ev=[[tipo, minuto, equ
 Tipos: 1 gol, 3 gol de penal, 2 gol en contra (equipo = el beneficiado). Se ignoran tandas de penales.
 Cruce con la base: fecha ±1 día, ambos equipos reconocidos por nombre (o uno + resultado idéntico, y se aprende
 el otro). Un lado solo se escribe si sus goles suman exactamente el marcador de la base.
-Promiedos no declara licencia: el CSV resultante NO se versiona (ver .gitignore).
+Términos de Promiedos (página «Legal»): su información se puede compartir citando la fuente (ver data/ar/matches/LICENCIA.md).
 Uso: python3 scripts/ar/promiedos_goals.py <crawl.jsonl> <db> <out.csv>
 """
 import csv, json, re, sqlite3, sys, unicodedata, collections

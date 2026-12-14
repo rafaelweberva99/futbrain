@@ -185,7 +185,8 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
   (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
   iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.
-- `goals/3-promiedos.csv` (**local, no se versiona**: Promiedos no declara licencia) lo genera
+- `goals/3-promiedos.csv` (se versiona: los términos de Promiedos permiten compartir su información citando la
+  fuente; ver `matches/LICENCIA.md`) lo genera
   `scripts/ar/promiedos_goals.py` (`python3 -I scripts/ar/promiedos_goals.py <rastreo.jsonl> data/ar/galeriastats-ar.db
   data/ar/goals/3-promiedos.csv`) desde el gamecenter de `api.promiedos.com.ar` (encabezado `X-VER`). Eventos: tipo 1
   gol, 3 penal, 2 en contra (el equipo es el beneficiado); 9 = gol anulado y 7 = penal errado se ignoran, igual que
@@ -200,14 +201,14 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
 - Cobertura (lados con goles cuyos goleadores están completos), al 12-12-2026, con los tres archivos: 33 895 de
   48 592 (70 %). Por temporada: 2011-2026, 93-100 %; Primera 1999-2008, 50-66 %; B Nacional 1999-2006, 41-89 %. Sin
   fuente partido a partido (ni Wikipedia, ni RSSSF, ni Promiedos): B Nacional 1990-1998 y 2007-2009, Primera
-  1991-1994 y 2009. Sin el archivo local de Promiedos la base queda cerca de 46 %.
+  1991-1994 y 2009. Sin el archivo de Promiedos la base queda cerca de 46 %.
 
 ## 5. Plan de carga por fuente
 
 | Tramo | Fuente principal | Testigo / relleno | Notas |
 |---|---|---|---|
 | Primera 1990-91 → 2026 | `rhinoah/futbol-argentino-data` (CC BY-SA 4.0) **si se aprueba la licencia** | RSSSF `argNN` (1990-2010), `cache.wfb.txt` `ar.1` (1990-2024) | Falta Fecha 4 de 2019-20 y finales 2016 en rhinoah → rellenar con wfb. Sin penales antes de 2025 → completar desde RSSSF/Wikipedia |
-| Primera 2026 | Promiedos (ya cargado localmente, no versionado) + Wikipedia | rhinoah | |
+| Primera 2026 | Promiedos + Wikipedia | rhinoah | |
 | B Nacional 1990-91 → 2006-07 | RSSSF `arg2-NN` (parser propio, **cargado**) | Wikipedia, `cache.wfb.txt` `ar.2.nacional` | 1998-99 y 1999-00 solo con rango de fechas por ronda → fecha aproximada |
 | Primera Nacional 2007-08 → 2026 | rhinoah | RSSSF `argYYYY#second`, ESPN `arg.2` (solo validación) | |
 | Copa de la Liga 2019-2024 | rhinoah | RSSSF, Wikipedia | wfb no las tiene |

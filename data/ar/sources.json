@@ -3,6 +3,6 @@
     "id": "ar-historico",
     "name": "Partidos de Argentina desde 1990: Wikipedia, RSSSF y rhinoah/futbol-argentino-data (CSV en data/ar/matches/)",
     "country": "ARG",
-    "license": "CC BY-SA 4.0, con atribución a los autores de RSSSF (ver data/ar/matches/LICENCIA.md). goals/3-promiedos.csv no tiene licencia declarada: es local y no se publica."
+    "license": "CC BY-SA 4.0, con atribución a los autores de RSSSF (ver data/ar/matches/LICENCIA.md). Los goleadores de goals/3-promiedos.csv son de Promiedos, que permite compartir su información citando la fuente."
   }
 }

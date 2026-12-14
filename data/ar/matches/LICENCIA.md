@@ -25,11 +25,14 @@
   sudamericanas (URL en `source_ref`), con los mismos autores y condiciones que los partidos de RSSSF de arriba
   (Osvaldo Gorgazzi, Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo y
   colaboradores). Se publican bajo CC BY-SA 4.0 junto con el resto.
-- `../goals/3-promiedos.csv` (goleadores, si existe localmente): derivado del gamecenter de Promiedos, que no
-  declara licencia. No se versiona ni se publica (`.gitignore`); hace falta su permiso antes de desplegarlo.
+- `../goals/3-promiedos.csv` (goleadores 2010-2026): del gamecenter de [Promiedos](https://www.promiedos.com.ar/)
+  (id del partido en `source_ref`). Sus términos (página «Legal», leída el 14-12-2026) dicen: «La información
+  contenida en Promiedos puede ser compartida libremente, incluyendo "capturas de pantalla", siempre y cuando sea
+  citada su fuente». Se cita a Promiedos aquí y en la página de fuentes del sitio. Son hechos (jugador, minuto,
+  tipo de gol), sin textos ni imágenes del sitio.
 - `../verified.csv`: solo ids de partidos de esta base y el nombre del testigo que los confirma (ESPN,
   RSSSF o Promiedos); no copia datos de esos sitios.
-- `promiedos-*.csv` (si existe localmente): no se versiona; Promiedos no declara licencia.
+- `promiedos-*.csv` (si existe): resultados de Promiedos, con las mismas condiciones que `../goals/3-promiedos.csv` (citar la fuente).
 
 **Atribución que debe mostrar el sitio** (pie de página o página "Fuentes"). Ya está en el sitio: con
 `SITE_COUNTRY=ar` (o `DATA_DIR=data/ar`) el pie de página y `/datos` la muestran, desde `src/lib/site.ts`:
@@ -37,6 +40,6 @@
 > Datos de partidos: [rhinoah/futbol-argentino-data](https://github.com/rhinoah/futbol-argentino-data),
 > Wikipedia en español e inglés y RSSSF (Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo,
 > Miguel Alvim Gonzalez, José Luis Pierrend,
-> Osvaldo Gorgazzi y colaboradores), bajo licencia CC BY-SA 4.0.
+> Osvaldo Gorgazzi y colaboradores) y Promiedos (goleadores 2010-2026), bajo licencia CC BY-SA 4.0.
 
 Cualquier versión modificada de estos datos que se publique va con la misma licencia.

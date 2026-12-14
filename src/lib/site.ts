@@ -244,6 +244,12 @@ const AR: SiteConfig = {
       detail:
         "B Nacional 1990-2007, Supercopa, Máster, Copa de Oro, liguillas y goleadores de Primera, B Nacional y copas: Pablo Ciullini, Javier Roimiser, Juan Pablo Andrés, Gurgen Mahari, Julio Bovi Diogo, Miguel Alvim Gonzalez, José Luis Pierrend, Erik Garin, Osvaldo Gorgazzi y colaboradores.",
     },
+    {
+      name: "Promiedos",
+      url: "https://www.promiedos.com.ar/",
+      detail:
+        "Goleadores y minutos de los partidos de 2010 a 2026 (Primera, Primera Nacional, Copa Argentina, Copa de la Liga y copas). Fuente: Promiedos, cuyos términos permiten compartir su información citándola.",
+    },
   ],
   license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/deed.es" },
 };
