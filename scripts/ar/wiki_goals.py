@@ -106,11 +106,33 @@ def strip_links(s):
     return s.strip()
 
 
-def parse_date(s):
+def parse_date(s, years=()):
     try:
-        return _parse_date(s)
+        return _parse_date(s) or _partial_date(s, years)
     except ValueError:   # fecha imposible en la ficha (31 de junio): se descarta
         return None
+
+
+def _partial_date(s, years):
+    """«11 de febrero» sin año (anexos de resultados de es.wiki): el año sale del título del artículo; en una
+    temporada de dos años, julio-diciembre es el primero y enero-junio el segundo."""
+    if not years:
+        return None
+    m = re.search(r'(\d{1,2})(?:\s+de)?\s+([a-záéíóú]+)', strip_links(s).lower())
+    mon = m and (MONTHS.get(m.group(2)) or MONTHS_ES.get(key(m.group(2))))
+    if not mon:
+        return None
+    return dt.date(years[0] if mon >= 7 or len(years) == 1 else years[-1], mon, int(m.group(1)))
+
+
+def title_years(name):
+    """Años del título: «Torneo Clausura 2011» → (2011,); «… 2012-13 …» → (2012, 2013)."""
+    m = re.search(r'((?:19|20)\d{2})\s*[-–]\s*(\d{2,4})', name)
+    if m:
+        a, b = int(m.group(1)), m.group(2)
+        return (a, int(b) if len(b) == 4 else a // 100 * 100 + int(b))
+    ys = sorted({int(y) for y in re.findall(r'(?<!\d)((?:19|20)\d{2})(?!\d)', name)})
+    return tuple(ys[:2])
 
 
 def _parse_date(s):
@@ -145,7 +167,7 @@ def team_name(s):
     return [plain]
 
 
-GOAL_TPL = re.compile(r'\{\{\s*(goal|pengoal|penalty goal|ogoal|own goal|gol|gol en contra|gol penal)\s*((?:\|[^{}]*)?)\}\}', re.I)
+GOAL_TPL = re.compile(r'\{\{\s*(goal|pengoal|penalty goal|ogoal|own goal|gol|gol en contra|gol penal|penalti)\s*((?:\|[^{}]*)?)\}\}', re.I)
 
 
 def parse_goals(field):
@@ -160,6 +182,7 @@ def parse_goals(field):
             player = re.sub(r'^:?[a-z]{2,3}:', '', re.sub(r'\s*\(.*?\)', '', link.group(1))).strip(' *:#')   # sin «pt:» de interwiki
         else:
             player = strip_links(item.split('{{', 1)[0]).strip(' ,*:#')
+        player = re.sub(r'[\u0591-\u05c7\u200b-\u200f\u00ad]', '', player).strip()   # signos invisibles pegados al nombre
         if not player or '|' in player or ']' in player:
             continue
         for tm in GOAL_TPL.finditer(item):
@@ -176,9 +199,9 @@ def parse_goals(field):
                 pairs = [('', '')]
             for minute, note in pairs:
                 n = note.lower()
-                if kind_tpl in ('ogoal', 'own goal', 'gol en contra') or re.search(r'\bo\.?\s?g\b|en contra|\bp\.?\s?p\b|propia', n):
+                if kind_tpl in ('ogoal', 'own goal', 'gol en contra') or re.search(r'\bo\.?\s?g\b|\ba\.\s?g\.?|en contra|\bp\.?\s?p\b|propia', n):
                     kind = 'en contra'
-                elif kind_tpl in ('pengoal', 'penalty goal', 'gol penal') or re.search(r'pen|p\.', n):
+                elif kind_tpl in ('pengoal', 'penalty goal', 'gol penal', 'penalti') or re.search(r'pen|p\.|^p$', n):
                     kind = 'penal'
                 else:
                     kind = 'gol'
@@ -194,15 +217,17 @@ def parse_score(s):
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
-def boxes(text):
+def boxes(text, years=()):
     for body in templates(text, ['football box collapsible', 'footballbox collapsible', 'football box', 'footballbox', 'partido']):
         p = split_params(body)
+        if 'score' not in p and 'score1' in p and 'score2' in p:
+            p['score'] = f"{p['score1']}–{p['score2']}"
         if not {'team1', 'team2', 'score'} <= p.keys() and not ({'local', 'resultado'} <= p.keys() and ({'visita', 'visitante'} & p.keys())):
             continue
         t1 = p.get('team1', p.get('local', ''))
         t2 = p.get('team2', p.get('visita', p.get('visitante', '')))
         score = parse_score(p.get('score', p.get('resultado', '')))
-        date = parse_date(p.get('date', p.get('fecha', '')))
+        date = parse_date(p.get('date', p.get('fecha', '')), years)
         if not score or not date:
             continue
         g1 = parse_goals(p.get('goals1', p.get('goleslocal', '')))
@@ -249,7 +274,7 @@ def main():
             text = open(os.path.join(d, fn), encoding='utf-8').read()
             url_file = os.path.join(d, fn[:-5] + '.url')
             ref = open(url_file).read().strip() if os.path.exists(url_file) else fn[:-5]
-            for date, n1, n2, (s1, s2), g1, g2 in boxes(text):
+            for date, n1, n2, (s1, s2), g1, g2 in boxes(text, title_years(fn[:-5].replace('_', ' '))):
                 stats['fichas'] += 1
                 ok1, ok2 = len(g1) == s1, len(g2) == s2
                 if not ok1 and not ok2:

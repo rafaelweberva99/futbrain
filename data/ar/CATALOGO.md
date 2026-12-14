@@ -168,6 +168,12 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
     Liga, Supercopas y Recopa.
   Wikipedia no tiene goleadores partido a partido de Primera 1991-1995 y 2009, de la Liga Profesional 2019-2024 (salvo
   en los artículos de algunos clubes) ni de la Primera Nacional (solo liguillas y finales).
+  Los anexos de resultados de es.wiki (`Anexo:Torneo Clausura 2011 (Argentina) - Resultados`…) usan `{{Partidos}}`
+  con la fecha sin año: el año sale del título (en una temporada 2012-13, julio-diciembre es 2012 y enero-junio
+  2013). «a.g.» es gol en contra y el gol figura en la columna del equipo beneficiado. Los clubes se comparan sin
+  palabras genéricas («Club Atlético», «Deportivo»…): antes «Club Atlético X» igualaba a cualquier club.
+  `goals/1b-wikipedia-manual.csv`: unos pocos lados leídos a mano de Wikipedia (relatos de anexos de temporada,
+  partidos reprogramados) que el script no puede cruzar.
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
   por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`
