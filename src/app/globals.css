@@ -145,3 +145,19 @@ td.num, th.num { text-align: right; }
 .scorer-goals { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
 .scorer-list li.own .scorer-name { font-style: italic; color: var(--muted); }
 @media (max-width: 560px) { .scorer-list li { grid-template-columns: 24px 1fr 40px; } .scorer-bar { display: none; } }
+
+/* Finales: el resultado ocupa el ancho y la etiqueta Ganada/Perdida no se parte de línea */
+.final-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 6px 0; }
+.final-row > span:first-child { min-width: 0; }
+.final-row .pill { flex-shrink: 0; white-space: nowrap; }
+/* Listas largas plegadas (goleadores y partidos) */
+details.more { margin-top: 10px; }
+details.more > summary { cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.9rem; padding: 6px 0; list-style: none; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "▸ "; }
+details.more[open] > summary::before { content: "▾ "; }
+.club-main { align-items: start; }
+/* En media columna (página del club): nombre con más espacio, penales debajo del nombre */
+.club-main .scorer-list li { grid-template-columns: 24px minmax(0, 1fr) 90px 36px; }
+.club-main .scorer-name .muted { display: block; }
+.club-main .scorer-name .sep { display:none }

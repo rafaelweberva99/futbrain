@@ -2,11 +2,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDb } from "@/lib/db/client.ts";
 import { decidedOutcome, effectiveness, involves, recordFor } from "@/lib/domain/stats.ts";
+import { scorersSeen } from "@/lib/domain/goals.ts";
+import { goalsForMatches } from "@/lib/repo/goals.ts";
 import { listClubMatches } from "@/lib/repo/matches.ts";
 import { getTeam, listRivalries } from "@/lib/repo/teams.ts";
 import { ClubBadge } from "@/components/ClubBadge.tsx";
 import { pct, recordLine, scoreLine } from "@/components/format.ts";
 import { RecordBar } from "@/components/RecordBar.tsx";
+import { ScorersCard } from "@/components/ScorersCard.tsx";
 
 type Params = Promise<{ id: string }>;
 
@@ -22,6 +25,9 @@ export default async function ClubPage({ params }: { params: Params }) {
   const seasons = [...new Set(matches.map((m) => m.season))].sort((a, b) => b - a);
   const finals = matches.filter((m) => m.isFinal);
   const rivalries = listRivalries(db).filter((r) => r.teamA === club.id || r.teamB === club.id);
+  const scorers = scorersSeen(goalsForMatches(db, matches.map((m) => m.id)), matches, club.id);
+  const firstSeason = seasons.at(-1);
+  const goalsTotal = scorers.scorers.reduce((n, s) => n + s.goals, 0);
 
   return (
     <div className="stack">
@@ -56,41 +62,62 @@ export default async function ClubPage({ params }: { params: Params }) {
         </div>
       </section>
 
-      <section className="grid grid-2">
-        <div className="card">
-          <h2>Clásicos (historial completo)</h2>
-          {rivalries.length === 0 && <p className="muted">Sin clásicos registrados.</p>}
-          {rivalries.map((r) => {
-            const rival = r.teamA === club.id ? r.teamB : r.teamA;
-            const rec = recordFor(matches.filter((m) => involves(m, rival)), club.id);
-            return (
-              <div key={r.id} style={{ marginBottom: 12 }}>
-                <div className="row" style={{ justifyContent: "space-between" }}>
-                  <strong>{r.name}</strong>
-                  <span className="muted small">
-                    {rec.played} PJ · {recordLine(rec)} · {pct(effectiveness(rec))}
+      <section className="grid grid-2 club-main">
+        {scorers.withData > 0 ? (
+          <ScorersCard
+            title={`Goleadores${firstSeason ? ` desde ${firstSeason}` : ""}`}
+            scorers={scorers}
+            summary={`${goalsTotal} goles en ${scorers.withData} de ${scorers.total} partidos con detalle`}
+            emptyText="Sin goles con detalle."
+            missingNote={
+              scorers.withData < scorers.total
+                ? `${scorers.total - scorers.withData === 1 ? "1 partido todavía no tiene" : `${scorers.total - scorers.withData} partidos todavía no tienen`} el detalle de goles cargado.`
+                : undefined
+            }
+          />
+        ) : (
+          <div className="card">
+            <h2>Goleadores</h2>
+            <p className="muted">Todavía no hay partidos de este club con el detalle de goles cargado.</p>
+          </div>
+        )}
+        <div className="stack">
+          {rivalries.length > 0 && (
+            <div className="card">
+              <h2>Clásicos</h2>
+              {rivalries.map((r) => {
+                const rival = r.teamA === club.id ? r.teamB : r.teamA;
+                const rec = recordFor(matches.filter((m) => involves(m, rival)), club.id);
+                return (
+                  <div key={r.id} style={{ marginBottom: 12 }}>
+                    <div className="row" style={{ justifyContent: "space-between" }}>
+                      <strong>{r.name}</strong>
+                      <span className="muted small">
+                        {rec.played} PJ · {recordLine(rec)} · {pct(effectiveness(rec))}
+                      </span>
+                    </div>
+                    <RecordBar record={rec} />
+                  </div>
+                );
+              })}
+            </div>
+          )}
+          <div className="card">
+            <h2>Finales</h2>
+            {finals.length === 0 && <p className="muted">Sin finales registradas.</p>}
+            {finals.map((m) => {
+              const o = decidedOutcome(m, club.id);
+              return (
+                <div key={m.id} className="final-row">
+                  <span>
+                    {m.homeTeamName} {scoreLine(m)} {m.awayTeamName}
+                    <span className="muted small"> · {m.tournament}</span>
                   </span>
+                  {o && <span className={`pill ${o}`}>{OUTCOME_LABEL[o]}</span>}
                 </div>
-                <RecordBar record={rec} />
-              </div>
-            );
-          })}
-        </div>
-        <div className="card">
-          <h2>Finales</h2>
-          {finals.length === 0 && <p className="muted">Sin finales registradas.</p>}
-          {finals.map((m) => {
-            const o = decidedOutcome(m, club.id);
-            return (
-              <div key={m.id} className="row" style={{ justifyContent: "space-between", padding: "4px 0" }}>
-                <span>
-                  {m.homeTeamName} {scoreLine(m)} {m.awayTeamName}
-                  <span className="muted small"> · {m.tournament}</span>
-                </span>
-                {o && <span className={`pill ${o}`}>{OUTCOME_LABEL[o]}</span>}
-              </div>
-            );
-          })}
+              );
+            })}
+          </div>
         </div>
       </section>
 
