@@ -5889,6 +5889,12 @@ match_id,team_id,player,minute,kind,source_ref
 2009-12-13_velez-sarsfield_rosario-central,rosario-central,Emilio Zelaya,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-12-13_velez-sarsfield_rosario-central,rosario-central,Gonzalo Castillejos,51,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-12-13_velez-sarsfield_rosario-central,velez-sarsfield,Hernán Galíndez,71,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-12-15_pohang-steelers-kor_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Benítez,45+2,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-15_pohang-steelers-kor_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Benítez,53,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-15_pohang-steelers-kor_estudiantes-de-la-plata,pohang-steelers-kor,Denílson,71,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-19_estudiantes-de-la-plata_barcelona-esp,barcelona-esp,Lionel Messi,110,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-19_estudiantes-de-la-plata_barcelona-esp,barcelona-esp,Pedro,89,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
+2009-12-19_estudiantes-de-la-plata_barcelona-esp,estudiantes-de-la-plata,Mauro Boselli,37,gol,https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup
 2010-01-26_colon_universidad-catolica-chi,colon,Esteban Fuertes,66,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
 2010-01-26_colon_universidad-catolica-chi,colon,Facundo Bertoglio,69,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
 2010-01-26_colon_universidad-catolica-chi,colon,Federico Nieto,5,gol,https://en.wikipedia.org/wiki/2010_Copa_Libertadores_First_Stage
@@ -8904,6 +8910,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-08-18_san-lorenzo_estudiantes-de-la-plata,estudiantes-de-la-plata,Román Martínez,78,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-08-19_godoy-cruz_atletico-rafaela,godoy-cruz,Emanuel Insúa,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-08-19_godoy-cruz_atletico-rafaela,godoy-cruz,Mauro Óbolo,4,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-08-19_olimpo_defensa-y-justicia,defensa-y-justicia,Carlos Rearte,66,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-08-19_racing-club_independiente,racing-club,José Sand,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2012-08-19_racing-club_independiente,racing-club,José Sand,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2012-08-19_tigre_river-plate,river-plate,Carlos Andrés Sánchez,16,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
@@ -8982,6 +8989,10 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,44,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,90+2,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-02_godoy-cruz_independiente,independiente,Cristian Tula,35,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2012-09-02_olimpo_aldosivi,olimpo,Damián Musto,37,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-09-02_olimpo_aldosivi,olimpo,Fernando Gutiérrez,65,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-09-02_olimpo_aldosivi,olimpo,Gustavo Bou,38,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-09-02_olimpo_aldosivi,olimpo,Nahuel Benítez,45,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-09-02_tigre_san-lorenzo,san-lorenzo,Luis Aguiar,22,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-02_tigre_san-lorenzo,tigre,Diego Castaño,18,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-03_quilmes_argentinos-juniors,argentinos-juniors,Leandro Barrera,73,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9012,6 +9023,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-09_river-plate_newells-old-boys,river-plate,David Trezeguet,20,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-09-09_river-plate_newells-old-boys,river-plate,Rodrigo Mora,23,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-09-09_river-plate_newells-old-boys,river-plate,Rogelio Funes Mori,67,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
+2012-09-10_gimnasia-la-plata_olimpo,gimnasia-la-plata,Facundo Pereyra,66,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-09-10_gimnasia-la-plata_olimpo,olimpo,Fernando Gutiérrez,4,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-09-10_lanus_godoy-cruz,lanus,Mauricio Pereyra,4,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-10_lanus_godoy-cruz,lanus,Paolo Goltz,53,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-10_union-santa-fe_tigre,tigre,Diego Ftacla,23,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9043,6 +9056,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-22_argentinos-juniors_union-santa-fe,union-santa-fe,Diego Barisone,82,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-22_argentinos-juniors_union-santa-fe,union-santa-fe,Diego Jara,51,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-22_argentinos-juniors_union-santa-fe,union-santa-fe,Pablo Magnín,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-09-22_deportivo-merlo_olimpo,deportivo-merlo,Jonathan Blanco,71,en contra,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-09-22_independiente_all-boys,all-boys,Iván Borghello,83,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-09-22_independiente_all-boys,independiente,Ernesto Farías,83,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-09-22_rosario-central_atletico-tucuman,atletico-tucuman,Gabriel Méndez,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -9100,6 +9114,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-30_arsenal-sarandi_river-plate,river-plate,Rogelio Funes Mori,90+1,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-09-30_boca-juniors_san-martin-san-juan,boca-juniors,Rolando Schiavi,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_boca-juniors_san-martin-san-juan,san-martin-san-juan,Mauro Bogado,33,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-09-30_olimpo_sarmiento-junin,olimpo,Damián Musto,67,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,28,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,49,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_union-santa-fe_independiente,union-santa-fe,Federico Chiapello,72,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9122,6 +9137,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-10-07_belgrano_boca-juniors,belgrano,Sergio Rodríguez Budes,22,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-10-07_belgrano_boca-juniors,belgrano,Víctor Aquino,46,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-10-07_belgrano_boca-juniors,boca-juniors,Santiago Silva,3,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-10-07_boca-unidos_olimpo,olimpo,Leonardo Gil,45,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-10-07_independiente_atletico-rafaela,independiente,Luciano Leguizamón,11,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-10-07_independiente_atletico-rafaela,independiente,Osmar Ferreyra,69,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-10-07_newells-old-boys_velez-sarsfield,newells-old-boys,Maxi Rodríguez,0,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9134,10 +9150,18 @@ match_id,team_id,player,minute,kind,source_ref
 2012-10-08_rosario-central_independiente-rivadavia,independiente-rivadavia,Víctor Píriz Alves,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2012-10-08_rosario-central_independiente-rivadavia,rosario-central,Diego Lagos,83,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2012-10-08_rosario-central_independiente-rivadavia,rosario-central,Jesús Méndez,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
+2012-10-13_olimpo_huracan,huracan,Eduardo Domínguez,5,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-13_olimpo_huracan,huracan,Jerónimo Barrales,57,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-13_olimpo_huracan,olimpo,David Vega,39,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-13_olimpo_huracan,olimpo,Gustavo Bou,20,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-13_olimpo_huracan,olimpo,Gustavo Bou,52,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-10-19_argentinos-juniors_independiente,independiente,Julián Velázquez,66,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-10-19_arsenal-sarandi_colon,arsenal-sarandi,Jorge Alberto Ortíz,90+3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2012-10-19_arsenal-sarandi_colon,arsenal-sarandi,Lisandro Ezequiel López,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2012-10-20_all-boys_belgrano,all-boys,Mauro Matos,65,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-10-20_banfield_olimpo,olimpo,Gustavo Bou,48,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-20_banfield_olimpo,olimpo,Nahuel Benítez,76,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-20_banfield_olimpo,olimpo,Néstor Moiraghi,67,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-10-20_tigre_velez-sarsfield,velez-sarsfield,Alejandro Ariel Cabral,83,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-10-20_union-santa-fe_san-martin-san-juan,san-martin-san-juan,Humberto Osorio Botello,45+2,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-10-20_union-santa-fe_san-martin-san-juan,san-martin-san-juan,Mauro Bogado,37,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9176,6 +9200,9 @@ match_id,team_id,player,minute,kind,source_ref
 2012-10-27_velez-sarsfield_racing-club,velez-sarsfield,Lucas Pratto,15,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2012-10-28_belgrano_union-santa-fe,belgrano,César Pereyra,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-10-28_lanus_argentinos-juniors,lanus,Mario Ignacio Regueiro,57,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-10-28_olimpo_nueva-chicago,nueva-chicago,Christian Gómez,66,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-28_olimpo_nueva-chicago,olimpo,Gustavo Bou,75,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-10-28_olimpo_nueva-chicago,olimpo,Leonardo Gil,54,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-10-28_river-plate_boca-juniors,boca-juniors,Santiago Silva,76,penal,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-10-28_river-plate_boca-juniors,boca-juniors,Walter Erviti,90+1,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-10-28_river-plate_boca-juniors,river-plate,Leonardo Ponzio,2,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
@@ -9203,6 +9230,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-11-03_boca-juniors_san-lorenzo,boca-juniors,Leandro Paredes,4,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-03_boca-juniors_san-lorenzo,boca-juniors,Rolando Schiavi,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-03_boca-juniors_san-lorenzo,san-lorenzo,Matías Mirabaje,7,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-11-03_instituto_olimpo,olimpo,Gustavo Bou,82,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-11-03_union-santa-fe_estudiantes-de-la-plata,estudiantes-de-la-plata,Duván Zapata,9,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-03_union-santa-fe_estudiantes-de-la-plata,estudiantes-de-la-plata,Jonathan Schunke,60,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-03_union-santa-fe_estudiantes-de-la-plata,union-santa-fe,Diego Jara,47,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9242,6 +9270,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-11-10_san-lorenzo_all-boys,san-lorenzo,Denis Stracqualursi,71,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-10_san-lorenzo_all-boys,san-lorenzo,Luis Aguiar,87,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-10_san-lorenzo_all-boys,san-lorenzo,Walter Kannemann,62,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-11-11_atletico-tucuman_olimpo,atletico-tucuman,Gabriel Méndez,90+5,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-11-11_atletico-tucuman_olimpo,atletico-tucuman,Luis Miguel Rodríguez,31,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-11-11_lanus_tigre,lanus,Guido Pizarro,18,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-11_lanus_tigre,lanus,Javier Hernán García,38,en contra,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-11_lanus_tigre,lanus,Matias Fritzler,80,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9269,6 +9299,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-11-16_rosario-central_gimnasia-jujuy,rosario-central,Javier Toledo,82,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2012-11-17_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Duván Zapata,29,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-17_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Guido Carrillo,75,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-11-17_olimpo_patronato,olimpo,Leonardo Gil,58,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-11-17_olimpo_patronato,patronato,Leonardo Samuel Acosta,90,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-11-17_san-lorenzo_atletico-rafaela,san-lorenzo,Denis Stracqualursi,25,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-18_arsenal-sarandi_godoy-cruz,arsenal-sarandi,Emilio Zelaya,5,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-18_arsenal-sarandi_godoy-cruz,arsenal-sarandi,Emilio Zelaya,80,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9290,6 +9322,7 @@ match_id,team_id,player,minute,kind,source_ref
 2012-11-19_racing-club_quilmes,racing-club,Martín Pérez Guedes,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2012-11-19_racing-club_quilmes,racing-club,Ricardo Centurión,32,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2012-11-21_crucero-del-norte_rosario-central,rosario-central,Nicolás Romat,51,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
+2012-11-23_independiente-rivadavia_olimpo,olimpo,Matías Soto Torres,63,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-11-24_argentinos-juniors_san-lorenzo,argentinos-juniors,Gustavo Oberman,70,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-24_argentinos-juniors_san-lorenzo,san-lorenzo,Denis Stracqualursi,13,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-11-24_argentinos-juniors_san-lorenzo,san-lorenzo,Julio Buffarini,41,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9356,6 +9389,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-12-08_boca-juniors_godoy-cruz,boca-juniors,Guillermo Matías Fernández,63,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-12-08_boca-juniors_godoy-cruz,boca-juniors,Nicolás Blandi,90+2,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-12-08_boca-juniors_godoy-cruz,godoy-cruz,Armando Cooper,59,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-12-09_douglas-haig_olimpo,olimpo,Cristian Villanueva,37,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2012-12-09_douglas-haig_olimpo,olimpo,Juan Sánchez Sotelo,20,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-12-09_independiente_colon,colon,Emmanuel Gigliotti,47,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-12-09_independiente_colon,colon,Emmanuel Gigliotti,51,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-12-09_independiente_colon,independiente,Ernesto Farías,63,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9368,6 +9403,11 @@ match_id,team_id,player,minute,kind,source_ref
 2013-01-22_tigre_deportivo-anzoategui-ven,deportivo-anzoategui-ven,Jeremías Caggiano,38,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
 2013-01-22_tigre_deportivo-anzoategui-ven,tigre,Gabriel Peñalba,66,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
 2013-01-22_tigre_deportivo-anzoategui-ven,tigre,Leandro Leguizamón,76,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
+2013-01-27_olimpo_aldosivi,aldosivi,Ignacio Malcorra,62,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-01-27_olimpo_aldosivi,olimpo,Adrián Nahuel Martínez,43,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-01-27_olimpo_aldosivi,olimpo,Juan Sánchez Sotelo,60,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-01-27_olimpo_aldosivi,olimpo,Juan Sánchez Sotelo,71,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-01-27_olimpo_aldosivi,olimpo,Nahuel Benítez,48,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-01-29_deportivo-anzoategui-ven_tigre,tigre,Ezequiel Maggiolo,88,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
 2013-01-29_deportivo-anzoategui-ven_tigre,tigre,Federico Santander,74,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
 2013-01-29_deportivo-anzoategui-ven_tigre,tigre,Rubén Botta,8,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_first_stage
@@ -9399,6 +9439,8 @@ match_id,team_id,player,minute,kind,source_ref
 2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,16,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,77,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-10_independiente_newells-old-boys,newells-old-boys,Pablo Javier Pérez,82,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-02-10_olimpo_ferro-carril-oeste,olimpo,Juan Sánchez Sotelo,90,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-02-10_olimpo_ferro-carril-oeste,olimpo,Marcelo Vega,69,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-11_lanus_colon,lanus,Ismael Blanco,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2013-02-11_lanus_colon,lanus,Mario Regueiro,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2013-02-11_lanus_colon,lanus,Silvio Romero,44,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -9418,6 +9460,7 @@ match_id,team_id,player,minute,kind,source_ref
 2013-02-15_racing-club_argentinos-juniors,racing-club,Luciano Vietto,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
 2013-02-16_colon_san-martin-san-juan,colon,Emmanuel Gigliotti,58,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2013-02-16_colon_san-martin-san-juan,san-martin-san-juan,Jorge Luis Luna,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2013-02-16_defensa-y-justicia_olimpo,defensa-y-justicia,Cristian Milla,1,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-16_godoy-cruz_union-santa-fe,godoy-cruz,Alexis Nicolás Castro,28,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-16_godoy-cruz_union-santa-fe,godoy-cruz,Rodrigo Salinas,88,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-16_godoy-cruz_union-santa-fe,union-santa-fe,Andrés Franzoia,1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9441,6 +9484,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-02-21_deportivo-lara-ven_newells-old-boys,deportivo-lara-ven,Jesús Javier Gómez,6,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-02-21_deportivo-lara-ven_newells-old-boys,deportivo-lara-ven,Marlon Antonio Fernández,50,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-02-21_deportivo-lara-ven_newells-old-boys,newells-old-boys,Marcos Cáceres,90+2,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
+2013-02-21_olimpo_guillermo-brown,guillermo-brown,Diego Giménez,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-02-21_olimpo_guillermo-brown,olimpo,Leonardo Gil,79,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-02-21_olimpo_guillermo-brown,olimpo,Nahuel Benítez,33,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-21_tigre_libertad-par,libertad-par,Jorge Daniel González Marquet,88,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-02-21_tigre_libertad-par,libertad-par,Sergio Aquino,54,penal,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-02-22_argentinos-juniors_arsenal-sarandi,argentinos-juniors,Leandro Barrera,85,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9468,6 +9514,7 @@ match_id,team_id,player,minute,kind,source_ref
 2013-02-24_river-plate_tigre,tigre,Alejandro Donatti,55,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-02-24_river-plate_tigre,tigre,Matías Pérez García,90+6,penal,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-02-25_huracan_rosario-central,rosario-central,Federico Carrizo,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
+2013-02-25_olimpo_gimnasia-jujuy,olimpo,Fernando Gutiérrez,16,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-25_san-martin-san-juan_newells-old-boys,newells-old-boys,Fabián Muñoz,46,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-25_san-martin-san-juan_newells-old-boys,san-martin-san-juan,Diego Alejandro García,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-02-26_arsenal-sarandi_atletico-mineiro-bra,arsenal-sarandi,Julio César Furch,2,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
@@ -9491,6 +9538,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-03-01_quilmes_atletico-rafaela,quilmes,Cristian Menéndez,67,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-03-01_quilmes_atletico-rafaela,quilmes,Fabricio Fontanini,86,en contra,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-03-01_quilmes_atletico-rafaela,quilmes,Martín Cauteruccio,74,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-03-02_aldosivi_olimpo,olimpo,Carlos Recalde,80,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-03-02_aldosivi_olimpo,olimpo,Juan Sánchez Sotelo,76,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-03-02_aldosivi_olimpo,olimpo,Leandro González,36,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-03-02_arsenal-sarandi_independiente,arsenal-sarandi,Lisandro Ezequiel López,44,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-03-02_colon_estudiantes-de-la-plata,colon,Emmanuel Gigliotti,23,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-03-02_colon_estudiantes-de-la-plata,colon,Facundo Curuchet,83,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9534,6 +9584,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-03-09_union-santa-fe_all-boys,union-santa-fe,Guillermo Cosaro,52,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-03-10_atletico-rafaela_boca-juniors,atletico-rafaela,Juan Eduardo Eluchans,26,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-03-10_atletico-rafaela_boca-juniors,boca-juniors,Nicolás Blandi,83,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-03-10_olimpo_gimnasia-la-plata,gimnasia-la-plata,Franco Mussis,11,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-03-10_olimpo_gimnasia-la-plata,gimnasia-la-plata,Ignacio Martín Fernández,46,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-03-10_olimpo_gimnasia-la-plata,gimnasia-la-plata,Osvaldo Barsottini,9,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-03-10_river-plate_colon,colon,Emmanuel Gigliotti,75,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-03-10_river-plate_colon,river-plate,David Trezeguet,12,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-03-10_river-plate_colon,river-plate,Leonardo Ponzio,34,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
@@ -9623,6 +9676,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-04-02_deportes-iquique-chi_velez-sarsfield,velez-sarsfield,Sebastián Domínguez,7,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-02_palmeiras-bra_tigre,palmeiras-bra,Caio Danilo Lursen Tuponi,19,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-02_palmeiras-bra_tigre,palmeiras-bra,Charles Fernando Basílio da Silva,53,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
+2013-04-02_sarmiento-junin_olimpo,olimpo,Gustavo Bou,69,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-04-02_sarmiento-junin_olimpo,olimpo,Juan Sánchez Sotelo,36,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-04-02_sarmiento-junin_olimpo,olimpo,Juan Sánchez Sotelo,9,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-04-03_atletico-mineiro-bra_arsenal-sarandi,arsenal-sarandi,Darío Benedetto,85,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-03_atletico-mineiro-bra_arsenal-sarandi,arsenal-sarandi,Diego Braghieri,40,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-03_atletico-mineiro-bra_arsenal-sarandi,atletico-mineiro-bra,Alecsandro,90+3,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
@@ -9646,6 +9702,7 @@ match_id,team_id,player,minute,kind,source_ref
 2013-04-07_newells-old-boys_colon,colon,Emmanuel Gigliotti,51,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-04-07_newells-old-boys_colon,colon,Emmanuel Gigliotti,55,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-04-07_newells-old-boys_colon,newells-old-boys,Horacio Orzán,57,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-04-07_olimpo_boca-unidos,boca-unidos,Franco Daniel Flores,88,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-04-07_racing-club_river-plate,river-plate,Leandro González Pírez,12,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-04-07_racing-club_river-plate,river-plate,Manuel Lanzini,89,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-04-08_arsenal-sarandi_estudiantes-de-la-plata,arsenal-sarandi,Martín Rolle,87,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9662,6 +9719,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-04-11_olimpia-par_newells-old-boys,olimpia-par,Juan Carlos Ferreyra,78,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-11_olimpia-par_newells-old-boys,olimpia-par,Juan Manuel Salgueiro,32,penal,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
 2013-04-11_olimpia-par_newells-old-boys,olimpia-par,Juan Manuel Salgueiro,75,gol,https://en.wikipedia.org/wiki/2013_Copa_Libertadores_second_stage
+2013-04-12_huracan_olimpo,huracan,Federico Mancinelli,14,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-04-12_huracan_olimpo,olimpo,Gustavo Bou,27,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-04-12_huracan_olimpo,olimpo,Juan Sánchez Sotelo,88,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-04-12_independiente_union-santa-fe,independiente,Adrián Fernández,4,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-04-12_independiente_union-santa-fe,union-santa-fe,Brahian Alemán,80,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-04-13_lanus_all-boys,all-boys,Ángel Vildozo,67,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9782,6 +9842,8 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-05_tigre_independiente,independiente,Adrián Fernández,8,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-06_arsenal-sarandi_newells-old-boys,arsenal-sarandi,Darío Benedetto,16,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-06_arsenal-sarandi_newells-old-boys,arsenal-sarandi,Darío Benedetto,6,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-06_olimpo_instituto,instituto,Pablo Burzio,86,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-06_olimpo_instituto,olimpo,Leonardo Gil,6,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-05-08_velez-sarsfield_tigre,tigre,Kevin Itabel,6,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-08_velez-sarsfield_tigre,tigre,Leandro Leguizamón,50,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-08_velez-sarsfield_tigre,velez-sarsfield,Federico Insúa,19,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9809,6 +9871,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-12_san-martin-san-juan_argentinos-juniors,san-martin-san-juan,Claudio Riaño,81,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-12_san-martin-san-juan_argentinos-juniors,san-martin-san-juan,Jorge Luna,48,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-13_estudiantes-de-la-plata_union-santa-fe,estudiantes-de-la-plata,Duván Zapata,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-13_olimpo_atletico-tucuman,atletico-tucuman,Luis Miguel Rodríguez,4,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-13_olimpo_atletico-tucuman,olimpo,Marcelo Vega,31,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-13_olimpo_atletico-tucuman,olimpo,Matías Soto Torres,8,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-05-15_corinthians-bra_boca-juniors,boca-juniors,Juan Román Riquelme,24,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2013
 2013-05-15_corinthians-bra_boca-juniors,corinthians-bra,Paulinho,50,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2013
 2013-05-15_velez-sarsfield_newells-old-boys,newells-old-boys,Ignacio Scocco,40,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2013
@@ -9824,6 +9889,7 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-18_godoy-cruz_velez-sarsfield,godoy-cruz,José Luis Fernández,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-18_godoy-cruz_velez-sarsfield,godoy-cruz,Nicolás Castro,57,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-18_godoy-cruz_velez-sarsfield,velez-sarsfield,Facundo Ferreyra,87,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-18_patronato_olimpo,patronato,Mauricio Carrasco,8,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-05-18_quilmes_newells-old-boys,newells-old-boys,Ignacio Scocco,8,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-18_quilmes_newells-old-boys,quilmes,Miguel Caneo,87,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-19_all-boys_san-lorenzo,san-lorenzo,Gonzalo Verón,74,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9844,6 +9910,11 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-20_argentinos-juniors_belgrano,belgrano,Fernando Andrés Márquez,31,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-20_argentinos-juniors_belgrano,belgrano,Lucas Melano,10,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-20_argentinos-juniors_belgrano,belgrano,Martín Darío Zapata,60,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-22_godoy-cruz_olimpo,godoy-cruz,Rodrigo Salinas,37,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-22_godoy-cruz_olimpo,godoy-cruz,Rodrigo Salinas,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-22_godoy-cruz_olimpo,godoy-cruz,Rodrigo Salinas,82,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-22_godoy-cruz_olimpo,olimpo,Carlos Recalde,5,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-22_godoy-cruz_olimpo,olimpo,Jonathan Blanco,90,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-05-24_colon_all-boys,colon,Emmanuel Gigliotti,76,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-24_colon_all-boys,colon,Facundo Curuchet,90+3,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-24_velez-sarsfield_quilmes,velez-sarsfield,Facundo Ferreyra,18,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9866,6 +9937,8 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-27_arsenal-sarandi_tigre,arsenal-sarandi,Lisandro Ezequiel López,34,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-27_arsenal-sarandi_tigre,tigre,Diego Ftacla,63,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-27_arsenal-sarandi_tigre,tigre,Federico Santander,17,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-27_olimpo_independiente-rivadavia,olimpo,Leonardo Gil,7,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-05-27_olimpo_independiente-rivadavia,olimpo,Nahuel Benítez,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-05-27_san-lorenzo_union-santa-fe,san-lorenzo,Alan Ruiz,87,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-27_san-lorenzo_union-santa-fe,san-lorenzo,Franco Jara,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-27_san-lorenzo_union-santa-fe,san-lorenzo,Gonzalo Verón,15,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9887,6 +9960,10 @@ match_id,team_id,player,minute,kind,source_ref
 2013-06-03_all-boys_newells-old-boys,all-boys,Jonathan Ferrari,36,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-03_all-boys_newells-old-boys,all-boys,Maximiliano Coronel,60,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-03_all-boys_newells-old-boys,newells-old-boys,Milton Casco,77,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-06-03_almirante-brown_olimpo,almirante-brown,Cristian Gabriel Chávez,89,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-06-03_almirante-brown_olimpo,olimpo,Juan Sánchez Sotelo,54,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-06-03_almirante-brown_olimpo,olimpo,Juan Sánchez Sotelo,80,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2013-06-03_almirante-brown_olimpo,olimpo,Nahuel Benítez,64,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-06-03_tigre_san-martin-san-juan,san-martin-san-juan,Claudio Riaño,12,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-03_tigre_san-martin-san-juan,san-martin-san-juan,Claudio Riaño,65,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-03_tigre_san-martin-san-juan,san-martin-san-juan,Gastón Caprari,23,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -9917,6 +9994,7 @@ match_id,team_id,player,minute,kind,source_ref
 2013-06-10_san-lorenzo_argentinos-juniors,argentinos-juniors,Lucas Nahuel Rodríguez,24,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-10_san-lorenzo_argentinos-juniors,san-lorenzo,Ángel Correa,57,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-15_argentinos-juniors_colon,argentinos-juniors,Juan Anangonó,55,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-06-15_crucero-del-norte_olimpo,crucero-del-norte,Ernesto Raúl Álvarez Fleitas,44,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-06-15_independiente_san-lorenzo,san-lorenzo,Ángel Correa,59,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-06-15_rosario-central_deportivo-merlo,rosario-central,Javier Toledo,58,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2013-06-15_san-martin-san-juan_estudiantes-de-la-plata,san-martin-san-juan,Jorge Luna,18,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
@@ -13234,6 +13312,7 @@ match_id,team_id,player,minute,kind,source_ref
 2015-11-01_boca-juniors_tigre,boca-juniors,Luciano Fabián Monzón,41,gol,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Boca_Juniors_season
 2015-11-01_san-lorenzo_temperley,san-lorenzo,Martín Cauteruccio,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2015-11-01_san-lorenzo_temperley,san-lorenzo,Nicolás Blandi,92,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
+2015-11-02_argentinos-juniors_olimpo,olimpo,Jonathan Blanco,45+2,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2015-11-04_rosario-central_boca-juniors,boca-juniors,Andrés Chávez,89,gol,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Boca_Juniors_season
 2015-11-04_rosario-central_boca-juniors,boca-juniors,Nicolás Lodeiro,55,penal,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Boca_Juniors_season
 2015-11-05_river-plate_huracan,huracan,Cristian Espinoza,14,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
@@ -13242,6 +13321,9 @@ match_id,team_id,player,minute,kind,source_ref
 2015-11-07_colon_gimnasia-la-plata,gimnasia-la-plata,Javier Mendoza,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2015-11-07_estudiantes-de-la-plata_union-santa-fe,estudiantes-de-la-plata,Jonathan Schunke,30,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2015-11-07_estudiantes-de-la-plata_union-santa-fe,estudiantes-de-la-plata,Juan Manuel Sánchez Miño,14,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Uni%C3%B3n
+2015-11-07_olimpo_banfield,banfield,Maximiliano Calzada,3,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2015-11-07_olimpo_banfield,banfield,Sergio Vittor,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2015-11-07_olimpo_banfield,olimpo,Joel Amoroso,14,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2015-11-08_atletico-rafaela_san-lorenzo,san-lorenzo,Nicolás Blandi,16,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2015-11-08_independiente_velez-sarsfield,independiente,Diego Matías Rodríguez,90+8,penal,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Independiente_season
 2015-11-08_river-plate_newells-old-boys,newells-old-boys,Ignacio Scocco,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_River_Plate
@@ -13266,6 +13348,7 @@ match_id,team_id,player,minute,kind,source_ref
 2015-11-20_union-santa-fe_aldosivi,aldosivi,José Sand,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2015-11-20_union-santa-fe_aldosivi,aldosivi,José Sand,65,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2015-11-20_union-santa-fe_aldosivi,union-santa-fe,Emanuel Brítez,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Uni%C3%B3n
+2015-11-23_quilmes_olimpo,olimpo,Joel Amoroso,74,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2015-11-25_gimnasia-mendoza_guillermo-brown,gimnasia-mendoza,Yair Marín,105+1,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
 2015-11-25_gimnasia-mendoza_guillermo-brown,guillermo-brown,Marcos Rivadero,105+4,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
 2015-11-26_huracan_river-plate,huracan,Patricio Toranzo,2,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
@@ -13273,6 +13356,7 @@ match_id,team_id,player,minute,kind,source_ref
 2015-11-26_huracan_river-plate,river-plate,Rodrigo Mora,68,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
 2015-11-26_huracan_river-plate,river-plate,Rodrigo Mora,81,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2015
 2015-11-28_colon_belgrano,belgrano,Fernando Márquez,5,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2015-11-28_olimpo_estudiantes-de-la-plata,estudiantes-de-la-plata,Gastón Fernández,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2015-11-29_independiente_racing-club,racing-club,Gustavo Bou,37,gol,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Independiente_season
 2015-11-29_independiente_racing-club,racing-club,Óscar Romero,40,gol,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Independiente_season
 2015-11-29_ramon-santamarina_patronato,patronato,Quiroga,39,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
@@ -13281,6 +13365,10 @@ match_id,team_id,player,minute,kind,source_ref
 2015-11-29_ramon-santamarina_patronato,ramon-santamarina,Tucker,84,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
 2015-12-05_belgrano_colon,belgrano,Mauro Obolo,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2015-12-05_belgrano_colon,colon,Pablo Ledesma,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2015_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Alvaro Pereira,48,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Ezequiel Cerutti,56,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Gastón Fernández,41,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Juan Sánchez Miño,46,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2015-12-06_patronato_ramon-santamarina,patronato,Garrido,56,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
 2015-12-06_patronato_ramon-santamarina,patronato,Minetti,73,gol,https://en.wikipedia.org/wiki/2015_Primera_B_Nacional
 2015-12-06_racing-club_independiente,independiente,Cristian Rodríguez,66,gol,https://en.wikipedia.org/wiki/2015_Club_Atl%C3%A9tico_Independiente_season
@@ -13444,6 +13532,7 @@ match_id,team_id,player,minute,kind,source_ref
 2016-02-20_boca-juniors_newells-old-boys,boca-juniors,Rodrigo Bentancur,0,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Boca_Juniors_season
 2016-02-20_boca-juniors_newells-old-boys,boca-juniors,Sebastián Palacios,72,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Boca_Juniors_season
 2016-02-20_boca-juniors_newells-old-boys,newells-old-boys,Maximiliano Leonel Rodríguez,56,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Boca_Juniors_season
+2016-02-20_gimnasia-la-plata_olimpo,gimnasia-la-plata,Facundo Oreja,87,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2016-02-20_san-lorenzo_velez-sarsfield,san-lorenzo,Julio Buffarini,73,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2016-02-20_san-lorenzo_velez-sarsfield,san-lorenzo,Mauro Matos,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2016-02-20_san-lorenzo_velez-sarsfield,san-lorenzo,Nicolás Blandi,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
@@ -13498,6 +13587,9 @@ match_id,team_id,player,minute,kind,source_ref
 2016-02-28_colon_rosario-central,rosario-central,Marco Ruben,65,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2016-02-28_gimnasia-jujuy_almagro,almagro,Belluschi,69,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2016_%28Argentina%29_-_Resultados
 2016-02-28_gimnasia-jujuy_almagro,gimnasia-jujuy,Abila,90+3,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2016_%28Argentina%29_-_Resultados
+2016-02-28_olimpo_arsenal-sarandi,arsenal-sarandi,Gonzalo Bazán,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2016-02-28_olimpo_arsenal-sarandi,olimpo,Franco Troyansky,84,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2016-02-28_olimpo_arsenal-sarandi,olimpo,Néstor Moiraghi,78,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2016-02-28_racing-club_boca-juniors,racing-club,Roger Martínez,9,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Boca_Juniors_season
 2016-02-29_ramon-santamarina_ferro-carril-oeste,ramon-santamarina,Nahuel Luján,11,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Ferro_Carril_Oeste_%28f%C3%BAtbol%29
 2016-02-29_ramon-santamarina_ferro-carril-oeste,ramon-santamarina,Nahuel Luján,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Ferro_Carril_Oeste_%28f%C3%BAtbol%29
@@ -13512,6 +13604,8 @@ match_id,team_id,player,minute,kind,source_ref
 2016-03-04_central-cordoba-sde_all-boys,all-boys,Maximiliano Salas,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_All_Boys
 2016-03-04_central-cordoba-sde_all-boys,central-cordoba-sde,Carlos Herrera,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_All_Boys
 2016-03-04_central-cordoba-sde_all-boys,central-cordoba-sde,Carlos Herrera,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_All_Boys
+2016-03-04_quilmes_olimpo,olimpo,Walter Acuña,6,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2016-03-04_quilmes_olimpo,quilmes,Daniel Imperiale,8,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2016-03-05_independiente_colon,colon,Víctor Figueroa,23,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-05_independiente_colon,independiente,Emiliano Rigoni,89,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-05_independiente_colon,independiente,Germán Denis,11,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
@@ -13558,6 +13652,8 @@ match_id,team_id,player,minute,kind,source_ref
 2016-03-12_banfield_independiente,independiente,Diego Vera,38,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-12_banfield_independiente,independiente,Martín Benítez,63,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-12_banfield_independiente,independiente,Nicolás Tagliafico,34,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
+2016-03-12_olimpo_belgrano,olimpo,Joel Amoroso,56,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2016-03-12_olimpo_belgrano,olimpo,Pablo Míguez,86,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2016-03-12_san-lorenzo_arsenal-sarandi,arsenal-sarandi,G. Ferreyra,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2016-03-12_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Mariano Barbieri,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2016-03-13_colon_river-plate,colon,Alan Ruiz,32,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -13592,6 +13688,7 @@ match_id,team_id,player,minute,kind,source_ref
 2016-03-19_colon_union-santa-fe,union-santa-fe,Emanuel Brítez,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2016-03-19_colon_union-santa-fe,union-santa-fe,Franco Soldano,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2016-03-19_colon_union-santa-fe,union-santa-fe,Ignacio Malcorra,68,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2016_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2016-03-19_godoy-cruz_olimpo,godoy-cruz,Santiago García,16,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2016-03-19_independiente_patronato,independiente,Germán Denis,45,penal,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-19_independiente_patronato,independiente,Víctor Cuesta,77,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
 2016-03-19_independiente_patronato,patronato,Mauricio Carrasco,34,gol,https://en.wikipedia.org/wiki/2016_Club_Atl%C3%A9tico_Independiente_season
@@ -16852,6 +16949,7 @@ match_id,team_id,player,minute,kind,source_ref
 2018-08-25_tigre_san-martin-san-juan,tigre,Diego Alberto Morales,49,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-08-25_tigre_san-martin-san-juan,tigre,Juan Ignacio Cavallaro,24,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-08-26_lanus_aldosivi,aldosivi,Matías Pisano,15,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2018-08-26_olimpo_sarmiento-junin,sarmiento-junin,Nicolás Orsini,66,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-08-26_rosario-central_san-martin-tucuman,rosario-central,Fernando Zampedri,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-08-26_rosario-central_san-martin-tucuman,rosario-central,Washington Camacho,32,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-08-26_velez-sarsfield_banfield,banfield,Darío Cvitanich,78,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -16884,6 +16982,9 @@ match_id,team_id,player,minute,kind,source_ref
 2018-08-31_san-martin-san-juan_huracan,huracan,Carlos Araujo,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-08-31_san-martin-san-juan_huracan,san-martin-san-juan,Martín Bravo,29,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-01_banfield_patronato,banfield,Enzo Kalinski,30,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2018-09-01_brown-adrogue_olimpo,brown-adrogue,Alberto Stegman,13,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-09-01_brown-adrogue_olimpo,brown-adrogue,Braian Guille,42,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-09-01_brown-adrogue_olimpo,brown-adrogue,Maximiliano Resquín,90,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-09-01_defensa-y-justicia_belgrano,belgrano,Juan Brunetta,5,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-01_defensa-y-justicia_belgrano,defensa-y-justicia,Matías Nicolás Rojas,58,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-01_san-lorenzo_river-plate,river-plate,Juan Fernando Quintero,40,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
@@ -16941,6 +17042,9 @@ match_id,team_id,player,minute,kind,source_ref
 2018-09-15_river-plate_san-martin-san-juan,san-martin-san-juan,Facundo Erpen,52,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
 2018-09-16_godoy-cruz_san-lorenzo,godoy-cruz,Gabriel Ávalos,90+2,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-16_lanus_racing-club,racing-club,Jonatan Cristaldo,57,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
+2018-09-16_olimpo_ferro-carril-oeste,ferro-carril-oeste,Enzo Roberto Díaz,90,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-09-16_olimpo_ferro-carril-oeste,olimpo,Axel Rodríguez,45,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-09-16_olimpo_ferro-carril-oeste,olimpo,Lautaro Belleggia,62,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-09-16_patronato_gimnasia-la-plata,gimnasia-la-plata,Santiago Silva,25,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-16_patronato_gimnasia-la-plata,gimnasia-la-plata,Santiago Silva,31,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-16_union-santa-fe_talleres,talleres,Junior Arias,30,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
@@ -16978,6 +17082,7 @@ match_id,team_id,player,minute,kind,source_ref
 2018-09-23_boca-juniors_river-plate,river-plate,Pity Martínez,14,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2018-09-23_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Santiago Silva,47,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-09-23_gimnasia-la-plata_rosario-central,rosario-central,Leonardo Gil,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
+2018-09-23_nueva-chicago_olimpo,nueva-chicago,Diego Martínez,42,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-09-23_quilmes_almagro,almagro,Joaquín Susvielles,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Quilmes_Atl%C3%A9tico_Club
 2018-09-23_san-martin-san-juan_atletico-tucuman,atletico-tucuman,Guillermo Acosta,52,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-09-23_san-martin-san-juan_atletico-tucuman,atletico-tucuman,Luis Miguel Rodríguez,70,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17010,6 +17115,8 @@ match_id,team_id,player,minute,kind,source_ref
 2018-09-30_boca-juniors_colon,boca-juniors,Lisandro Magallán,15,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2018-09-30_boca-juniors_colon,boca-juniors,Mauro Zárate,32,penal,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2018-09-30_boca-juniors_colon,colon,Gonzalo Bueno,86,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
+2018-09-30_olimpo_guillermo-brown,olimpo,Axel Rodríguez,32,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-09-30_olimpo_guillermo-brown,olimpo,Ezequiel Vidal,42,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-09-30_patronato_talleres,patronato,Facundo Barceló,72,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
 2018-09-30_patronato_talleres,patronato,Mauricio Sperduti,13,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
 2018-09-30_patronato_talleres,talleres,Nahuel Bustos,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
@@ -17130,6 +17237,8 @@ match_id,team_id,player,minute,kind,source_ref
 2018-10-28_atletico-tucuman_independiente,independiente,Fernando Gaibor,35,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-10-28_banfield_estudiantes-de-la-plata,estudiantes-de-la-plata,Fernando Zuqui,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-10-28_banfield_estudiantes-de-la-plata,estudiantes-de-la-plata,Mariano Pavone,73,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2018-10-28_olimpo_los-andes,los-andes,Gustavo Turraca,85,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-10-28_olimpo_los-andes,olimpo,Axel Rodríguez,8,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-10-28_patronato_rosario-central,patronato,Facundo Barcelo,22,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-10-28_patronato_rosario-central,patronato,Facundo Barcelo,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-10-28_patronato_rosario-central,rosario-central,Germán Herrera,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -17216,6 +17325,8 @@ match_id,team_id,player,minute,kind,source_ref
 2018-11-12_huracan_godoy-cruz,godoy-cruz,Gabriel Ávalos,80,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-11-12_huracan_godoy-cruz,huracan,Andrés Chávez,31,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-11-12_huracan_godoy-cruz,huracan,Lucas Gamba,45+1,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2018-11-12_olimpo_almagro,olimpo,Axel Rodríguez,81,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-11-12_olimpo_almagro,olimpo,Nicolás Arrechea,42,en contra,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-11-12_patronato_san-martin-tucuman,patronato,Facundo Barceló,21,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-11-12_patronato_san-martin-tucuman,patronato,Facundo Barceló,35,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-11-12_patronato_san-martin-tucuman,patronato,Mauricio Sperduti,26,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17243,6 +17354,9 @@ match_id,team_id,player,minute,kind,source_ref
 2018-11-23_rosario-central_estudiantes-de-la-plata,rosario-central,Fernando Zampedri,13,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-11-23_rosario-central_estudiantes-de-la-plata,rosario-central,Washington Camacho,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2018-11-25_aldosivi_newells-old-boys,aldosivi,Mariano Bíttolo,32,en contra,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2018-11-25_platense_olimpo,olimpo,Axel Rodríguez,2,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-11-25_platense_olimpo,platense,Agustín Palavecino,51,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-11-25_platense_olimpo,platense,Brian Abel Luciatti,25,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-11-25_union-santa-fe_velez-sarsfield,velez-sarsfield,Lucas Robertone,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2018-11-25_union-santa-fe_velez-sarsfield,velez-sarsfield,Nicolás Domínguez,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2018-11-26_defensa-y-justicia_tigre,defensa-y-justicia,Matías Nicolás Rojas,5,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17270,6 +17384,8 @@ match_id,team_id,player,minute,kind,source_ref
 2018-12-02_aldosivi_san-lorenzo,san-lorenzo,Adolfo Gaich,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-02_aldosivi_san-lorenzo,san-lorenzo,Gianluca Ferrari,62,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-02_independiente_boca-juniors,boca-juniors,Teófilo Gutiérrez,22,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2018
+2018-12-02_olimpo_gimnasia-mendoza,gimnasia-mendoza,Lucas Baldunciel,47,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2018-12-02_olimpo_gimnasia-mendoza,olimpo,Ezequiel Vidal,36,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-12-02_river-plate_gimnasia-la-plata,gimnasia-la-plata,Matías Gómez,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
 2018-12-02_river-plate_gimnasia-la-plata,river-plate,Matías Moya,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
 2018-12-02_river-plate_gimnasia-la-plata,river-plate,Rafael Borré,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
@@ -17304,6 +17420,7 @@ match_id,team_id,player,minute,kind,source_ref
 2018-12-08_san-lorenzo_estudiantes-de-la-plata,estudiantes-de-la-plata,Mariano Pavone,87,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-08_san-lorenzo_estudiantes-de-la-plata,san-lorenzo,Rubén Botta,48,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-08_union-santa-fe_banfield,banfield,Marcelo Torres,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
+2018-12-08_villa-dalmine_olimpo,villa-dalmine,Federico Jourdan,26,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2018-12-09_argentinos-juniors_aldosivi,aldosivi,Emiliano Amor,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-09_argentinos-juniors_aldosivi,aldosivi,Leonel Galeano,14,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2018-12-09_argentinos-juniors_aldosivi,argentinos-juniors,Alexis Mac Allister,47,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17397,6 +17514,7 @@ match_id,team_id,player,minute,kind,source_ref
 2019-02-02_quilmes_temperley,temperley,Leonardo Di Lorenzo,62,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Quilmes_Atl%C3%A9tico_Club
 2019-02-03_boca-juniors_godoy-cruz,boca-juniors,Darío Benedetto,13,penal,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-02-03_boca-juniors_godoy-cruz,boca-juniors,Mauro Zárate,90+2,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
+2019-02-03_olimpo_agropecuario,olimpo,Luca Orozco,80,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-02-03_racing-club_huracan,huracan,Carlos Auzqui,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
 2019-02-03_racing-club_huracan,racing-club,Jonatan Cristaldo,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
 2019-02-03_racing-club_huracan,racing-club,Leonardo Sigali,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
@@ -17429,6 +17547,8 @@ match_id,team_id,player,minute,kind,source_ref
 2019-02-09_independiente_union-santa-fe,independiente,Fernando Gaibor,74,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2019-02-09_independiente_union-santa-fe,independiente,Yeimar Gómez Andrade,41,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2019-02-09_independiente_union-santa-fe,union-santa-fe,Mauro Pittón,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
+2019-02-10_arsenal-sarandi_olimpo,arsenal-sarandi,Aníbal Leguizamón,17,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-02-10_arsenal-sarandi_olimpo,arsenal-sarandi,Leandro Garate,84,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-02-10_belgrano_boca-juniors,belgrano,Federico Lértora,81,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-02-10_belgrano_boca-juniors,boca-juniors,Lisandro López,15,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-02-10_godoy-cruz_san-martin-tucuman,godoy-cruz,Miguel Merentiel,76,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17463,6 +17583,7 @@ match_id,team_id,player,minute,kind,source_ref
 2019-02-17_boca-juniors_lanus,boca-juniors,Emmanuel Mas,54,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-02-17_boca-juniors_lanus,boca-juniors,Mauro Zárate,59,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-02-17_boca-juniors_lanus,lanus,José Sand,58,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
+2019-02-17_olimpo_defensores-de-belgrano,defensores-de-belgrano,Marcos Gimenez,3,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-02-17_rosario-central_tigre,tigre,Federico González,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2019-02-17_rosario-central_tigre,tigre,Lucas Janson,38,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Rosario_Central
 2019-02-18_argentinos-juniors_estudiantes-de-la-plata,argentinos-juniors,Elías Gómez,9,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17547,6 +17668,10 @@ match_id,team_id,player,minute,kind,source_ref
 2019-03-02_san-martin-tucuman_lanus,lanus,Lautaro Acosta,54,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-02_san-martin-tucuman_lanus,san-martin-tucuman,Lucas Javier Acevedo,52,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-03_gimnasia-la-plata_independiente,gimnasia-la-plata,Lorenzo Faravelli,52,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2019-03-03_olimpo_ramon-santamarina,olimpo,Ezequiel Vidal,57,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-03_olimpo_ramon-santamarina,olimpo,Matías Gallegos,20,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-03_olimpo_ramon-santamarina,olimpo,Said Llambay,26,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-03_olimpo_ramon-santamarina,ramon-santamarina,Fernando Telechea,22,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-03-03_patronato_huracan,patronato,Federico Bravo,56,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-03_racing-club_estudiantes-de-la-plata,racing-club,Darío Cvitanich,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
 2019-03-03_talleres_colon,talleres,D. Moreno,57,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -17600,6 +17725,10 @@ match_id,team_id,player,minute,kind,source_ref
 2019-03-10_huracan_san-martin-tucuman,san-martin-tucuman,Nicolás Giménez,50,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-10_independiente_aldosivi,independiente,Jonathan Menéndez,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-10_independiente_aldosivi,independiente,Pedro Pablo Hernández,90,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2019-03-10_instituto_olimpo,instituto,Mateo Klimowicz,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-10_instituto_olimpo,instituto,Pablo Vegetti,14,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-10_instituto_olimpo,instituto,Pablo Vegetti,25,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-10_instituto_olimpo,instituto,Pablo Vegetti,51,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-03-11_defensa-y-justicia_banfield,banfield,Nicolás Bertolo,19,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-11_defensa-y-justicia_banfield,banfield,Nicolás Bertolo,80,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-11_defensa-y-justicia_banfield,defensa-y-justicia,Nicolás Emanuel Fernández,12,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17635,6 +17764,8 @@ match_id,team_id,player,minute,kind,source_ref
 2019-03-16_union-santa-fe_lanus,union-santa-fe,Franco Troyansky,13,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
 2019-03-16_velez-sarsfield_atletico-tucuman,velez-sarsfield,Agustín Bouzat,43,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-16_velez-sarsfield_atletico-tucuman,velez-sarsfield,Pablo Galdames Millán,90,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2019-03-17_olimpo_temperley,temperley,Pablo Magnín,10,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-17_olimpo_temperley,temperley,Roberto Brum,90,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-03-17_patronato_defensa-y-justicia,patronato,Gabriel Carabajal,52,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-17_patronato_defensa-y-justicia,patronato,Germán Berterame,77,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-17_river-plate_independiente,river-plate,Ignacio Scocco,69,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_River_Plate
@@ -17670,6 +17801,13 @@ match_id,team_id,player,minute,kind,source_ref
 2019-03-23_godoy-cruz_deportivo-armenio,deportivo-armenio,Ortiz,26,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
 2019-03-23_godoy-cruz_deportivo-armenio,godoy-cruz,Victorio Ramis,90+1,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
 2019-03-23_godoy-cruz_deportivo-armenio,godoy-cruz,Victorio Ramis,90+2,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
+2019-03-24_mitre-santiago-del-estero_olimpo,mitre-santiago-del-estero,Daniel González,45,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,mitre-santiago-del-estero,Leandro Navarro,37,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,mitre-santiago-del-estero,Pablo Martín Ruiz,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,olimpo,Enzo Coacci,55,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,olimpo,Gabriel Graciani,85,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,olimpo,Matías Gallegos,53,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-24_mitre-santiago-del-estero_olimpo,olimpo,Matías Gallegos,75,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-03-24_newells-old-boys_villa-mitre,newells-old-boys,Alexis Rodríguez,52,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
 2019-03-24_newells-old-boys_villa-mitre,villa-mitre,Herrera,6,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
 2019-03-24_newells-old-boys_villa-mitre,villa-mitre,L. López,43,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Copa_Argentina
@@ -17707,6 +17845,9 @@ match_id,team_id,player,minute,kind,source_ref
 2019-03-31_lanus_belgrano,lanus,Guillermo Acosta,90+2,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-31_lanus_belgrano,lanus,José Sand,4,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
 2019-03-31_lanus_belgrano,lanus,Marcelino Moreno,63,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2019-03-31_olimpo_chacarita-juniors,chacarita-juniors,Juan Cruz González,63,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-31_olimpo_chacarita-juniors,olimpo,Leandro Lacunza,11,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-03-31_olimpo_chacarita-juniors,olimpo,Leandro Lacunza,37,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-03-31_tigre_racing-club,racing-club,Augusto Solari,57,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
 2019-03-31_tigre_racing-club,tigre,L. Rodríguez,90+4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Racing_Club
 2019-04-01_estudiantes-de-la-plata_san-martin-tucuman,estudiantes-de-la-plata,Jonathan Schunke,51,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17732,6 +17873,7 @@ match_id,team_id,player,minute,kind,source_ref
 2019-04-04_argentinos-juniors_estudiantes-de-merida-ven,argentinos-juniors,Edson Rivas,23,en contra,https://en.wikipedia.org/wiki/2019_Copa_Sudamericana_first_stage
 2019-04-04_libertad-par_rosario-central,libertad-par,Jorge Eduardo Recalde,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Atl%C3%A9tico_Rosario_Central
 2019-04-04_libertad-par_rosario-central,libertad-par,Matías Espinoza,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2019-20_del_Club_Atl%C3%A9tico_Rosario_Central
+2019-04-05_deportivo-moron_olimpo,deportivo-moron,Gastón Germán González,55,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-04-06_aldosivi_boca-juniors,aldosivi,Cristian Gabriel Chávez,39,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-04-06_aldosivi_boca-juniors,boca-juniors,Mauro Zárate,12,gol,https://en.wikipedia.org/wiki/2018%E2%80%9319_Club_Atl%C3%A9tico_Boca_Juniors_season
 2019-04-06_banfield_newells-old-boys,banfield,Agustín Urzi,56,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
@@ -17797,6 +17939,11 @@ match_id,team_id,player,minute,kind,source_ref
 2019-04-13_belgrano_lanus,belgrano,Leonardo Sequeira,11,gol,https://en.wikipedia.org/wiki/2019_Copa_de_la_Superliga
 2019-04-13_belgrano_lanus,lanus,Facundo Quignon,86,gol,https://en.wikipedia.org/wiki/2019_Copa_de_la_Superliga
 2019-04-13_belgrano_lanus,lanus,Marcelino Moreno,7,gol,https://en.wikipedia.org/wiki/2019_Copa_de_la_Superliga
+2019-04-13_olimpo_independiente-rivadavia,independiente-rivadavia,Federico Castro,11,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-04-13_olimpo_independiente-rivadavia,independiente-rivadavia,Federico Castro,35,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-04-13_olimpo_independiente-rivadavia,independiente-rivadavia,Mauricio Asenjo,48,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-04-13_olimpo_independiente-rivadavia,olimpo,Marcelo Argüello,23,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2019-04-13_olimpo_independiente-rivadavia,olimpo,Salvador Sánchez,1,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2019-04-13_san-martin-san-juan_talleres,san-martin-san-juan,Emanuel Dening,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
 2019-04-13_san-martin-san-juan_talleres,san-martin-san-juan,Humberto Osorio,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Talleres
 2019-04-13_san-martin-tucuman_union-santa-fe,san-martin-tucuman,Lucas Acevedo,90+1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2018-19_del_Club_Atl%C3%A9tico_Uni%C3%B3n
@@ -19590,6 +19737,8 @@ match_id,team_id,player,minute,kind,source_ref
 2021-07-29_central-cordoba-sde_talleres,talleres,Enzo Díaz,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Talleres
 2021-07-29_gimnasia-la-plata_rosario-central,gimnasia-la-plata,Leonardo Morales,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Rosario_Central
 2021-07-31_colon_godoy-cruz,colon,Cristian Ferreira,67,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2021-07-31_platense_independiente,independiente,Rodrigo Bernal González,53,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
+2021-07-31_platense_independiente,platense,Diego Iván Ledesma,55,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2021-08-01_deportivo-moron_ferro-carril-oeste,deportivo-moron,Alan Schönfeld,8,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Deportivo_Mor%C3%B3n
 2021-08-01_river-plate_huracan,huracan,Nicolás Silva,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate
 2021-08-01_river-plate_huracan,river-plate,Braian Romero,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2021_del_Club_Atl%C3%A9tico_River_Plate

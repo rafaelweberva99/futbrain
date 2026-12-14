@@ -1,9 +1,66 @@
 match_id,team_id,player,minute,kind,source_ref
+2009-08-22_san-lorenzo_atletico-tucuman,atletico-tucuman,Deivis Barone,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-08-22_san-lorenzo_atletico-tucuman,san-lorenzo,Gonzalo Bergessio,2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-08-22_san-lorenzo_atletico-tucuman,san-lorenzo,Juan Carlos Menseguez,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-08-22_san-lorenzo_atletico-tucuman,san-lorenzo,Pablo Pintos,92,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-08-29_godoy-cruz_san-lorenzo,godoy-cruz,Daniel Vega,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-08-29_godoy-cruz_san-lorenzo,san-lorenzo,Alejandro Darío Gómez,89,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-02_san-lorenzo_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,28,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-02_san-lorenzo_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Benítez,35,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-02_san-lorenzo_estudiantes-de-la-plata,san-lorenzo,Leandro Romagnoli,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-02_san-lorenzo_estudiantes-de-la-plata,san-lorenzo,Sebastián González,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-26_tigre_san-lorenzo,san-lorenzo,Fabián Bordagaray,29,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-26_tigre_san-lorenzo,san-lorenzo,Juan Carlos Menseguez,46,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-26_tigre_san-lorenzo,san-lorenzo,Juan Carlos Menseguez,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-26_tigre_san-lorenzo,tigre,Leandro Lázzaro,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-09-26_tigre_san-lorenzo,tigre,Damián Leyes,32,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-09_chacarita-juniors_san-lorenzo,san-lorenzo,Diego Rivero,19,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-09_chacarita-juniors_san-lorenzo,san-lorenzo,Alejandro Darío Gómez,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-12_river-plate_independiente,river-plate,Marcelo Gallardo,90,penal,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-10-25_colon_san-lorenzo,colon,Federico Nieto,5,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-25_colon_san-lorenzo,colon,Federico Nieto,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-25_colon_san-lorenzo,san-lorenzo,Marcelo Goux,75,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-28_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Franco Jara,4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-28_san-lorenzo_arsenal-sarandi,arsenal-sarandi,Cristian Tula,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-28_san-lorenzo_arsenal-sarandi,san-lorenzo,Diego Rivero,14,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-28_san-lorenzo_arsenal-sarandi,san-lorenzo,Gonzalo Rovira,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-28_san-lorenzo_arsenal-sarandi,san-lorenzo,Alejandro Darío Gómez,85,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-29_argentinos-juniors_river-plate,argentinos-juniors,Néstor Ortigoza,90,penal,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-10-31_gimnasia-la-plata_san-lorenzo,gimnasia-la-plata,José Vizcarra,22,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-31_gimnasia-la-plata_san-lorenzo,gimnasia-la-plata,Rubén Maldonado,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-31_gimnasia-la-plata_san-lorenzo,san-lorenzo,Juan Carlos Menseguez,39,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-10-31_gimnasia-la-plata_san-lorenzo,san-lorenzo,Pablo Pintos,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-08_san-lorenzo_banfield,banfield,Sebastián Fernández,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-15_san-lorenzo_independiente,independiente,Darío Gandín,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-15_san-lorenzo_independiente,independiente,Martín Gómez,75,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-15_san-lorenzo_independiente,independiente,Leonel Nuñez,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-21_huracan_san-lorenzo,san-lorenzo,Renato Civelli,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-21_huracan_san-lorenzo,san-lorenzo,Juan Manuel Torres,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-29_san-lorenzo_boca-juniors,san-lorenzo,Gastón Aguirre,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-29_san-lorenzo_boca-juniors,san-lorenzo,Gastón Aguirre,20,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-11-29_san-lorenzo_boca-juniors,san-lorenzo,Fabián Bordagaray,52,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-05_argentinos-juniors_san-lorenzo,argentinos-juniors,Facundo Coria,55,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-05_argentinos-juniors_san-lorenzo,argentinos-juniors,Gustavo Oberman,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-05_argentinos-juniors_san-lorenzo,san-lorenzo,Pablo Pintos,19,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-09_san-lorenzo_lanus,lanus,Gastón Aguirre,82,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-10_river-plate_racing-club,river-plate,Diego Buonanotte,31,penal,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-12-10_river-plate_racing-club,river-plate,Matías Abelairas,40,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-12-13_newells-old-boys_san-lorenzo,san-lorenzo,Fabián Bordagaray,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2009-12-13_newells-old-boys_san-lorenzo,san-lorenzo,Fabián Bordagaray,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-2010_de_San_Lorenzo_de_Almagro
+2010-05-23_ramon-santamarina_cai,cai,Mauro Villegas,25,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-23_ramon-santamarina_cai,cai,Jorge Piñero da Silva,90+3,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-23_ramon-santamarina_cai,ramon-santamarina,Nahuel Santos,31,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-23_ramon-santamarina_cai,ramon-santamarina,Emanuel Giménez,62,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-30_cai_ramon-santamarina,cai,Mauro Villegas,3,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-30_cai_ramon-santamarina,cai,Mauro Villegas,48,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-30_cai_ramon-santamarina,cai,Lucas Villafáñez,75,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-30_cai_ramon-santamarina,cai,Jorge Piñero da Silva,78,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
+2010-05-30_cai_ramon-santamarina,cai,Ignacio Malcorra,88,gol,https://es.wikipedia.org/wiki/Torneo_Argentino_A_2009-10
 2011-11-24_estudiantes-de-la-plata_union-vk,estudiantes-de-la-plata,Sergio Modon,4,gol,https://es.wikipedia.org/wiki/Anexo%3ATreintaidosavos_de_final_de_la_Copa_Argentina_2011-12
 2011-11-24_estudiantes-de-la-plata_union-vk,estudiantes-de-la-plata,Guido Carrillo,31,gol,https://es.wikipedia.org/wiki/Anexo%3ATreintaidosavos_de_final_de_la_Copa_Argentina_2011-12
 2011-11-24_estudiantes-de-la-plata_union-vk,union-vk,Silvio Molina,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATreintaidosavos_de_final_de_la_Copa_Argentina_2011-12
 2013-02-03_independiente_tigre,independiente,Martín Benítez,68,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2013-02-03_independiente_tigre,tigre,Rubén Botta,39,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2013-03-13_talleres_belgrano,talleres,Gastón Bottino,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
-2013-05-09_talleres_sportivo-belgrano,talleres,Agustín Díaz,1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
 2013-05-09_talleres_sportivo-belgrano,sportivo-belgrano,Lucas Farías,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
+2013-05-09_talleres_sportivo-belgrano,talleres,Agustín Díaz,1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
