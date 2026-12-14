@@ -172,6 +172,10 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   con la fecha sin año: el año sale del título (en una temporada 2012-13, julio-diciembre es 2012 y enero-junio
   2013). «a.g.» es gol en contra y el gol figura en la columna del equipo beneficiado. Los clubes se comparan sin
   palabras genéricas («Club Atlético», «Deportivo»…): antes «Club Atlético X» igualaba a cualquier club.
+  Partidos suspendidos y completados otro día (Boca–River y Banfield–Argentinos del Clausura 2010, Vélez–San
+  Lorenzo y Huracán–Estudiantes del Clausura 2011, entre otros; RSSSF los marca «abandoned … remaining N'»): la base
+  conserva la fecha original y Wikipedia da la del final, así que sus goles se cargan a mano. Estudiantes–Banfield
+  del Apertura 2011 no se jugó el 21-11-2011 sino el 4-2-2012 (RSSSF y Wikipedia): corregido en el CSV.
   `goals/1b-wikipedia-manual.csv`: unos pocos lados leídos a mano de Wikipedia (relatos de anexos de temporada,
   partidos reprogramados) que el script no puede cruzar.
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos

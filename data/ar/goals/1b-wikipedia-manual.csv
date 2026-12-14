@@ -64,3 +64,22 @@ match_id,team_id,player,minute,kind,source_ref
 2013-03-13_talleres_belgrano,talleres,Gastón Bottino,68,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
 2013-05-09_talleres_sportivo-belgrano,sportivo-belgrano,Lucas Farías,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
 2013-05-09_talleres_sportivo-belgrano,talleres,Agustín Díaz,1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Talleres
+2012-02-04_estudiantes-de-la-plata_banfield,estudiantes-de-la-plata,Mauro Boselli,65,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Apertura_2011_(Argentina)_-_Resultados
+2012-02-04_estudiantes-de-la-plata_banfield,estudiantes-de-la-plata,Gabriel Mercado,86,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Apertura_2011_(Argentina)_-_Resultados
+2012-02-04_estudiantes-de-la-plata_banfield,banfield,Hernán Rodrigo López,9,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Apertura_2011_(Argentina)_-_Resultados
+2011-03-20_velez-sarsfield_san-lorenzo,velez-sarsfield,Santiago Silva,71,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2011_(Argentina)_-_Resultados
+2011-03-20_velez-sarsfield_san-lorenzo,velez-sarsfield,Augusto Fernández,84,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2011_(Argentina)_-_Resultados
+2011-05-21_huracan_estudiantes-de-la-plata,estudiantes-de-la-plata,Juan Pablo Pereyra,5,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2011_(Argentina)_-_Resultados
+2011-05-21_huracan_estudiantes-de-la-plata,estudiantes-de-la-plata,Hernán Rodrigo López,28,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2011_(Argentina)_-_Resultados
+2011-05-21_huracan_estudiantes-de-la-plata,estudiantes-de-la-plata,Matías Sarulyte,36,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2011_(Argentina)_-_Resultados
+2010-02-03_banfield_argentinos-juniors,banfield,Sebastián Fernández Miglierina,16,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-02-03_banfield_argentinos-juniors,banfield,Marcelo Quinteros,29,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-02-03_banfield_argentinos-juniors,banfield,Rubén Ramírez,50,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-02-15_argentinos-juniors_newells-old-boys,argentinos-juniors,Ismael Sosa,74,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-02-15_argentinos-juniors_newells-old-boys,newells-old-boys,Jorge Achucarro,86,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-03-07_newells-old-boys_godoy-cruz,newells-old-boys,Joaquín Boghossian,39,penal,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-03-07_newells-old-boys_godoy-cruz,newells-old-boys,Joaquín Boghossian,49,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-03-07_newells-old-boys_godoy-cruz,godoy-cruz,Jairo Castillo,32,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-03-21_boca-juniors_river-plate,boca-juniors,Gary Medel,13,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-03-21_boca-juniors_river-plate,boca-juniors,Gary Medel,48,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
+2010-04-02_atletico-tucuman_racing-club,racing-club,Sebastián Grazzini,46,gol,https://es.wikipedia.org/wiki/Anexo:Torneo_Clausura_2010_(Argentina)_-_Resultados
