@@ -237,7 +237,7 @@ Reglas de normalización comunes:
      borrar una vez los goles con `source = 'excel-davooxeneize'` antes de volver a cargar (los partidos se
      actualizan solos).
    - *Clausura 2026 completo (13-12-2026)*: final del 12-12, Rosario Central 0-0 River (2-4 en penales), de
-     Wikipedia. La final del Reducido 2026 (Colón–Deportivo Madryn) se juega el 13-12 y todavía no está.
+     Wikipedia. Final del Reducido 2026: ida del 13-12 (Colón 1-1 Deportivo Madryn, con goleadores) cargada a mano desde Wikipedia; falta la vuelta.
 3. **Resultados de tribunal distintos por equipo** — *decidido (11-12-2026)*: no se cargan; quedan como nota en «Huecos conocidos» (Boca–San Lorenzo, Apertura 1990; San Lorenzo–Huracán, Apertura 1997; Almagro–Boca, Clausura 2005; en los tres perdieron los dos equipos). El esquema no cambia.
 4. **Sede neutral y alargue**: ¿se agregan columnas `neutral` y `aet` al esquema? Afecta también a Chile, así que requiere cambio de esquema compartido.
 5. **Catálogo de clubes**: `catalog/teams.json` tiene 110 clubes, todos los que jugaron Primera o la
