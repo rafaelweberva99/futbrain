@@ -64,3 +64,17 @@ y se avisa.
   la versión argentina necesita nombre, diseño y textos propios.
 
 Ver también [CATALOGO.md](CATALOGO.md): competiciones, torneos por temporada 1990–2026, reglas de casos especiales y plan de carga por fuente.
+
+## Despliegue de la versión argentina (pasos para quien tenga acceso a Vercel)
+
+Verificado el 14-12-2026: `next build` compila con estas variables y `/datos` lista las cinco fuentes
+(rhinoah, Wikipedia en español e inglés, RSSSF y Promiedos).
+
+1. En Vercel, un **proyecto nuevo** sobre este repositorio (no tocar el proyecto de Chile), con:
+   `SITE_COUNTRY=ar`, `DATA_DIR=data/ar`, `DATABASE_PATH=data/ar/galeriastats-ar.db`.
+2. Antes de desplegar, regenerar la base: `npm run data:ingest:ar` (la `.db` no se versiona: hay que
+   generarla en el build, p. ej. con el comando de build `npm run data:ingest:ar && next build`).
+3. Ojo: la base es SQLite en un archivo. En Vercel el sistema de archivos es de solo lectura, así que el registro
+   de hinchas y las asistencias no se pueden guardar ahí; para eso hace falta una base persistente (Postgres/Neon,
+   que solo cambia `src/lib/repo`) o un servidor con disco.
+4. Dominio: el que corresponda a la versión argentina (TabloStats).
