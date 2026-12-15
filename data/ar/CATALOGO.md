@@ -219,6 +219,11 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   1998-99 y 2007-08 a 2009-10 no los traen, y Wikipedia tampoco (los artículos de temporada solo tienen tablas y
   finales). Un corchete sin cerrar en la página no se extiende a los renglones sin sangría, y la fecha de
   `Round N [Aug 14]` sirve para elegir entre partidos repetidos.
+  Generar contra una base con todas las temporadas (`fromSeason` bajo), no contra la del sitio. El lector acepta
+  «Saviola (2, 1 pen)», «90+» sin descuento, «82'Coria», «Morínigo90+», el minuto antes del nombre y erratas como
+  «Palaci0»/«pèn»; ante dos candidatos prefiere el de la temporada de la página (agosto a junio).
+  `RSSSF_DEBUG=1` lista en stderr los corchetes ilegibles, sin partido o ambiguos. Las 3 líneas de Racing de Córdoba
+  de noviembre de 1999 (`arg2-00`, que la llama solo «Racing») se conservan a mano al final del archivo.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha
   (si el club no hizo goles, no falta nada) y dice cuántos no lo tienen. RSSSF a veces da solo el apellido o
   iniciales: el carnet suma «Palermo» o «Guillermo B.S.» al nombre completo cuando es el único que encaja.

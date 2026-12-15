@@ -45,7 +45,7 @@ DATE_DM = re.compile(r'^\s*(\d{1,2})\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|
 DATE_MD = re.compile(r'^\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*:', re.I)
 OG = re.compile(r'\(o\.\)|\b(o\.?\s?g\.?|o/g|own goal|own|en contra|e/c|pp)\b|\d(og|o\.g\.)\b|\(og\)', re.I)
 PEN = re.compile(r'\b(pen\.?|p|pk|penalty|penal)\b|\d\s?(pen|p)\b|\(pen\)|\(p\)', re.I)
-MINUTE = r"\d{1,3}(?:\s?\+\s?\d{1,2})?'?"
+MINUTE = r"\d{1,3}(?:\s?\+\s?\d{0,2})?'?"   # «90+» sin descuento también
 KIND_SUFFIX = r"(?:\s?(?:pen|p|og|o\.g\.|o/g|en|\(pen\)|\(p\)|\(og\)))?"
 
 
@@ -91,7 +91,7 @@ def kind_of_name(text):
 
 def clean_minute(text):
     m = re.match(r"\s*(\d{1,3})(?:\s?\+\s?(\d{1,2}))?", text)
-    return (m.group(1) + (f'+{m.group(2)}' if m.group(2) else '')) if m else ''
+    return (m.group(1) + (f'+{m.group(2)}' if m.group(2) else ('+' if re.match(r"\s*\d{1,3}\s?\+", text) else ''))) if m else ''
 
 
 NOTE_NAME = re.compile(r'\b(remaining|score|allowed|stand|played|abandoned|awarded|originally|suspended|replay|minutes)\b', re.I)
@@ -104,8 +104,22 @@ def clean_player(s):
     return s
 
 
+def expand_counts(text):
+    """«Saviola (2, 1 pen)» → «Saviola pen, Saviola»: la coma dentro del paréntesis partía el renglón."""
+    def rep(m):
+        name, n, k = m.group(1).strip(), int(m.group(2)), int(m.group(3))
+        if k > n:
+            return m.group(0)
+        return ', '.join([name + ' pen'] * k + [name] * (n - k))
+    return re.sub(r"([^,;\-\[\]()\d]+?)\s*\((\d)\s*,\s*(\d)\s*pen\.?\)", rep, text)
+
+
 def parse_side(text):
     """«Euller 12, 36, Oseas 15 pen, Sanvicente o/g, Crespo(2), 8' and 88' Carrario» → [(jugador, minuto, tipo)]."""
+    text = expand_counts(text.replace("''", "'"))
+    text = re.sub(r"(\d)'(?=[A-Za-zÁ-úÑñ])", r"\1' ", text)          # «82'Coria»
+    text = re.sub(r"\b([A-ZÁ-Ú][a-záéíóúñ]+)0\b", r"\1o", text)                 # «Palaci0»
+    text = re.sub(r"([a-záéíóúñ])(\d)", r"\1 \2", text).replace('pèn', 'pen')   # «Morínigo90+», «90pèn»
     goals, pending, last = [], [], None
     for item in re.split(r',|\band\b(?=\s*\d)', text):
         s = item.strip()
@@ -123,7 +137,8 @@ def parse_side(text):
             name = clean_player(m.group(2))
             if not name:
                 return None
-            goals += [(name, mi, k) for mi, k in pending] + [(name, clean_minute(m.group(1)), kind_of(m.group(1)))]
+            k1 = kind_of(m.group(1))
+            goals += [(name, mi, k) for mi, k in pending] + [(name, clean_minute(m.group(1)), k1 if k1 != 'gol' else kind_of_name(m.group(2)))]
             pending, last = [], name
             continue
         if pending:
@@ -256,6 +271,10 @@ def main():
             continue
         ref = url_of(name)
         pool = [r for y in range(win[0], win[1] + 1) for r in matches.get(y, [])]
+        # argYY y arg2-YY suelen ser la temporada de agosto a junio que termina en YY; algunas páginas traen
+        # además partidos de fuera (por eso la ventana es de tres años), pero ante dos candidatos gana el de adentro
+        season_win = ((f'{win[0]}-06-15', f'{win[0] + 1}-08-31')
+                      if re.fullmatch(r'arg(2-)?\d\d\.txt', name) else None)
         by_pair = collections.defaultdict(list)
         for r in pool:
             by_pair[(r[2], r[3])].append(r)
@@ -279,6 +298,8 @@ def main():
                 gb = parse_side(b) if b is not None else []
                 if ga is None or gb is None:
                     stats['ilegibles'] += 1
+                    if os.environ.get('RSSSF_DEBUG'):
+                        print('ilegible', name, match_text.strip(), groups, file=sys.stderr)
                     continue
                 options = [(ga, gb)] if not one_side else [(ga, []), ([], ga)]
                 hits = []
@@ -296,6 +317,8 @@ def main():
                                 hits.append((r, gh, gv))
                 if not hits:
                     stats['sin partido en la base'] += 1
+                    if os.environ.get('RSSSF_DEBUG'):
+                        print('sin partido', name, match_text.strip(), len(ga), len(gb), sorted(present), file=sys.stderr)
                     continue
                 if len(hits) > 1 and day:
                     month, d = day
@@ -314,8 +337,16 @@ def main():
                     hits.sort(key=dist)
                     if dist(hits[0]) <= 3 and (len(hits) == 1 or dist(hits[1]) > dist(hits[0])):
                         hits = hits[:1]
+                    elif len({h[0][0] for h in hits}) > 1 and dist(hits[0]) <= 20 and dist(hits[1]) >= 60:
+                        hits = hits[:1]   # fecha de contexto algo corrida, pero el otro candidato es de otra temporada
+                if len({h[0][0] for h in hits}) > 1 and season_win:
+                    inside = [h for h in hits if season_win[0] <= h[0][1] <= season_win[1]]
+                    if len({h[0][0] for h in inside}) == 1:
+                        hits = inside
                 if len({h[0][0] for h in hits}) != 1:
                     stats['ambiguos'] += 1
+                    if os.environ.get('RSSSF_DEBUG'):
+                        print('ambiguo', name, match_text.strip(), day, [h[0][0] for h in hits], file=sys.stderr)
                     continue
                 r, gh, gv = hits[0]
                 goals_by_match[r[0]] = [(r[0], r[2], *g, ref) for g in gh] + [(r[0], r[3], *g, ref) for g in gv]
