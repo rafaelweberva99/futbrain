@@ -208,6 +208,12 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Sudamericana (`dij`), supercopas y Recopa. Al 12-12-2026: 43 384 ids consultados, 16 972 partidos terminados, 15 402
   cruzados con la base, 19 607 lados completos. Promiedos tiene detalle desde 2010; los equipos se identifican por su
   `url_name` (el nombre visible es ambiguo: «Estudiantes» es Buenos Aires o Río Cuarto).
+  En la B Nacional 2011-12 Promiedos rotula varios partidos de Atlético Tucumán como `san-martin-de-tucuman`
+  (San Martín jugaba el Argentino A; mismas fechas, rivales y resultados): el script los corrige con `LABEL_FIX`,
+  acotado a esa liga y temporada. Esa temporada Promiedos no tiene 50 de los 380 partidos y en otros le faltan
+  goleadores; no hay otra fuente permitida, así que quedan 82 lados sin detalle (89 %; el River de la B está completo).
+  Atlanta–Quilmes de la Copa Argentina 2011-12 fue el 15-03-2012 (rhinoah y ESPN; Wikipedia dice 17-03): sus goles
+  van en `1b-wikipedia-manual.csv`.
 - Cobertura (lados con goles cuyos goleadores están completos), al 12-12-2026, con los tres archivos: 33 895 de
   48 592 (70 %). Por temporada: 2011-2026, 93-100 %; Primera 1999-2008, 50-66 %; B Nacional 1999-2006, 41-89 %. Sin
   fuente partido a partido (ni Wikipedia, ni RSSSF, ni Promiedos): B Nacional 1990-1998 y 2007-2009, Primera
@@ -290,6 +296,9 @@ el lector de las páginas está en `scripts/ar/rsssf_b.py`).
 | `wikipedia-copa-de-la-superliga-2019.csv` | 49 | Copa de la Superliga 2019 completa (convertida con `eswiki_copa_to_csv.py copa-de-la-liga`, prefijo `CSL_`) |
 | `rsssf-liguillas-1991-1992.csv` | 21 | Liguilla Pre-Libertadores 1991 (cuartos y semifinales), Serie de campeones 1992 River–Newell's (3 partidos) y Octogonal 1992 (cuartos y semifinales); las finales están en `wikipedia-especiales.csv` |
 | `wikipedia-intercontinentales.csv` | 62 | Recopa, Intercontinental, Mundial de Clubes, Interamericana, Suruga |
+
+El sitio carga desde la temporada 2011 (`fromSeason` en `sources.json`; 2011 = Apertura 2011, Clausura 2012 y B
+Nacional 2011-12, la de River): los CSV conservan todo y `ingest-csv.ts` salta lo anterior.
 
 Total en la base: 36 080 partidos, 0 errores. Las copas Conmebol se validaron así: Libertadores 2008-2026 y
 Sudamericana 2005-2026, partido a partido contra ESPN (mismo número de partidos por año; las únicas diferencias

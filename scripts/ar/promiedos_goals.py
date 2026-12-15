@@ -32,9 +32,19 @@ def ids_for(name):
         if len(name2id.get(k, ())) == 1: return next(iter(name2id[k]))
     return None
 
+# Errores de etiqueta de Promiedos, acotados a liga y período: en la B Nacional 2011-12 varios partidos de
+# Atlético Tucumán figuran como "san-martin-de-tucuman" (San Martín jugaba el Argentino A; mismas fechas,
+# rivales y resultados que Atlético Tucumán en Wikipedia).
+LABEL_FIX = [('ebj', '2011-08-01', '2012-06-30', 'san-martin-de-tucuman', 'atletico-tucuman', 'Atlético Tucumán')]
+def iso(d): return f'{d[6:10]}-{d[3:5]}-{d[:2]}'
+
 games = {}
 for l in open(src):
     r = json.loads(l)
+    for lg, d0, d1, bad, good, label in LABEL_FIX:
+        if r.get('lg') == lg and r.get('tu') and d0 <= iso(r.get('d') or '00-00-0000') <= d1:
+            r['tu'] = [good if u == bad else u for u in r['tu']]
+            r['t'] = [label if u == good else t for t, u in zip(r['t'], r['tu'])]
     if r.get('st') == 3 and 'ev' in r and r.get('tu') and r.get('sc') and None not in r['sc']:
         games[r['n']] = r
 learned = {}

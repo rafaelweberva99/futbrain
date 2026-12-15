@@ -362,6 +362,11 @@ match_id,team_id,player,minute,kind,source_ref
 2011-09-18_patronato_gimnasia-jujuy,patronato,Diego Romero,54,gol,promiedos:bijeig
 2011-09-18_patronato_gimnasia-jujuy,patronato,Hector Alvarez,80,gol,promiedos:bijeig
 2011-09-18_patronato_gimnasia-jujuy,gimnasia-jujuy,Pablo Saucedo,25,gol,promiedos:bijeig
+2011-09-18_atletico-tucuman_boca-unidos,atletico-tucuman,Mariano Martinez,40,gol,promiedos:bijeih
+2011-09-18_atletico-tucuman_boca-unidos,atletico-tucuman,Diego Barrado,90,penal,promiedos:bijeih
+2011-09-18_atletico-tucuman_boca-unidos,boca-unidos,Leonardo Baroni,44,gol,promiedos:bijeih
+2011-09-18_atletico-tucuman_boca-unidos,boca-unidos,Aldo Visconti,73,gol,promiedos:bijeih
+2011-09-18_atletico-tucuman_boca-unidos,boca-unidos,Cristian Nuñez,90,penal,promiedos:bijeih
 2011-09-29_godoy-cruz_universitario-per,godoy-cruz,Gonzalo Cabrera,89,gol,promiedos:bijhab
 2011-09-29_godoy-cruz_universitario-per,universitario-per,Raúl Ruidíaz,81,gol,promiedos:bijhab
 2011-09-23_quilmes_huracan,quilmes,Facundo Diz,63,gol,promiedos:bijhfd
@@ -399,10 +404,13 @@ match_id,team_id,player,minute,kind,source_ref
 2011-10-01_patronato_boca-unidos,boca-unidos,Aldo Visconti,12,penal,promiedos:bjaieb
 2011-10-01_patronato_boca-unidos,boca-unidos,Aldo Visconti,65,gol,promiedos:bjaieb
 2011-10-01_patronato_boca-unidos,boca-unidos,Leonardo Baroni,88,gol,promiedos:bjaieb
+2011-09-30_atletico-tucuman_independiente-rivadavia,independiente-rivadavia,Marcos Britez Ojeda,90,penal,promiedos:bjaied
 2011-09-29_defensa-y-justicia_instituto,defensa-y-justicia,Victor Piriz Alves,11,gol,promiedos:bjaieg
 2011-09-29_defensa-y-justicia_instituto,instituto,Ezequiel Videla,6,gol,promiedos:bjaieg
 2011-09-29_defensa-y-justicia_instituto,instituto,Paulo Dybala,38,gol,promiedos:bjaieg
 2011-09-29_defensa-y-justicia_instituto,instituto,Claudio Fileppi,48,penal,promiedos:bjaieg
+2011-10-04_quilmes_atletico-tucuman,quilmes,Pablo Garnier,25,gol,promiedos:bjbadc
+2011-10-04_quilmes_atletico-tucuman,quilmes,Martin Cauteruccio,76,gol,promiedos:bjbadc
 2011-10-05_deportivo-merlo_aldosivi,deportivo-merlo,Maximiliano Barreiro,10,gol,promiedos:bjbade
 2011-10-05_deportivo-merlo_aldosivi,aldosivi,Ivan Furios,75,gol,promiedos:bjbade
 2011-10-05_independiente-rivadavia_rosario-central,independiente-rivadavia,Diego Caballero,42,gol,promiedos:bjbadf
@@ -412,6 +420,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-10-04_gimnasia-jujuy_defensa-y-justicia,gimnasia-jujuy,Nicolas Minici,73,gol,promiedos:bjbadi
 2011-10-04_gimnasia-jujuy_defensa-y-justicia,gimnasia-jujuy,Leonardo Ferreyra,90,gol,promiedos:bjbadi
 2011-10-05_almirante-brown_patronato,almirante-brown,Daniel Vega,6,penal,promiedos:bjbadj
+2011-10-10_atletico-tucuman_deportivo-merlo,atletico-tucuman,Federico Barrionuevo,6,gol,promiedos:bjbfci
 2011-10-10_patronato_independiente-rivadavia,patronato,Leopoldo Gutierrez,50,gol,promiedos:bjbfcj
 2011-10-10_patronato_independiente-rivadavia,patronato,Leopoldo Gutierrez,65,gol,promiedos:bjbfcj
 2011-10-10_patronato_independiente-rivadavia,independiente-rivadavia,Cristian Fabbiani,29,gol,promiedos:bjbfcj
@@ -426,6 +435,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-10-18_huracan_aldosivi,huracan,Hernan Gonzalez,3,gol,promiedos:bjcdbh
 2011-10-18_huracan_aldosivi,huracan,Martin Lopez,43,penal,promiedos:bjcdbh
 2011-10-18_huracan_aldosivi,huracan,Luciano Nieto,88,gol,promiedos:bjcdbh
+2011-10-18_ferro-carril-oeste_atletico-tucuman,ferro-carril-oeste,Sebastian Navarro,43,gol,promiedos:bjcdbi
 2011-10-15_independiente-rivadavia_chacarita-juniors,independiente-rivadavia,Diego Caballero,66,gol,promiedos:bjcdbj
 2011-10-19_arsenal-sarandi_olimpia-par,arsenal-sarandi,Cristian Trombetta,17,gol,promiedos:bjdahd
 2011-10-19_arsenal-sarandi_olimpia-par,arsenal-sarandi,Emilio Jose Zelaya,20,gol,promiedos:bjdahd
