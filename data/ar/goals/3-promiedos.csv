@@ -91,6 +91,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Paul Vicente Ambrosi Zambrano,11,gol,promiedos:bfheai
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Luis Alberto Bolanos Leon,53,gol,promiedos:bfheai
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Patricio Urrutia,79,gol,promiedos:bfheai
+2011-02-24_atletico-rafaela_san-martin-san-juan,san-martin-san-juan,Poggi,81,gol,promiedos:bfibif
 2011-02-27_boca-unidos_tiro-federal,boca-unidos,Leonardo Baroni,76,gol,promiedos:bfibig
 2011-02-26_deportivo-merlo_aldosivi,aldosivi,Enrique Seccafien,28,gol,promiedos:bfibij
 2011-02-26_deportivo-merlo_aldosivi,aldosivi,Matias Gigli,33,gol,promiedos:bfibij
@@ -244,7 +245,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-05-07_union-santa-fe_san-martin-san-juan,union-santa-fe,Matias Quiroga,60,gol,promiedos:bhafgj
 2011-05-07_union-santa-fe_san-martin-san-juan,san-martin-san-juan,Andres Alderete,19,gol,promiedos:bhafgj
 2011-05-07_union-santa-fe_san-martin-san-juan,san-martin-san-juan,Damian Canuto,23,gol,promiedos:bhafgj
-2011-05-09_boca-unidos_atletico-rafaela,atletico-rafaela,Federico Gonzalez (,27,gol,promiedos:bhajfg
+2011-05-09_boca-unidos_atletico-rafaela,atletico-rafaela,Federico Gonzalez,27,gol,promiedos:bhajfg
 2011-05-22_quilmes_racing-club,quilmes,Martin Cauteruccio,55,gol,promiedos:bhbfhb
 2011-05-22_quilmes_racing-club,quilmes,Miguel Caneo,75,gol,promiedos:bhbfhb
 2011-05-22_velez-sarsfield_gimnasia-la-plata,velez-sarsfield,Sebastian Silva,25,gol,promiedos:bhbfhc
@@ -296,6 +297,9 @@ match_id,team_id,player,minute,kind,source_ref
 2011-06-05_gimnasia-jujuy_rosario-central,rosario-central,Federico Carrizo,26,gol,promiedos:bhdghb
 2011-06-05_gimnasia-jujuy_rosario-central,rosario-central,Rafael Delgado,35,gol,promiedos:bhdghb
 2011-06-05_gimnasia-jujuy_rosario-central,rosario-central,Javier Toledo,61,gol,promiedos:bhdghb
+2011-06-06_instituto_deportivo-merlo,instituto,Valeri,81,gol,promiedos:bhdiec
+2011-06-06_instituto_deportivo-merlo,deportivo-merlo,Lopez,7,gol,promiedos:bhdiec
+2011-06-06_instituto_deportivo-merlo,deportivo-merlo,Furios,67,gol,promiedos:bhdiec
 2011-06-11_chacarita-juniors_instituto,chacarita-juniors,damian Toledo,66,gol,promiedos:bheadi
 2011-06-11_chacarita-juniors_instituto,chacarita-juniors,Josh Angelo,86,gol,promiedos:bheadi
 2011-06-11_ferro-carril-oeste_tiro-federal,ferro-carril-oeste,Federico Lertora,43,gol,promiedos:bheadj
@@ -359,6 +363,8 @@ match_id,team_id,player,minute,kind,source_ref
 2011-09-11_independiente-rivadavia_ferro-carril-oeste,independiente-rivadavia,Diego Caballero,50,penal,promiedos:bihifc
 2011-09-20_banfield_olimpo,banfield,Maximiliano Laso,56,gol,promiedos:biibcf
 2011-09-20_banfield_olimpo,olimpo,Martin Rolle,26,gol,promiedos:biibcf
+2011-09-17_ferro-carril-oeste_quilmes,ferro-carril-oeste,Federico Lertora,31,penal,promiedos:bijehi
+2011-09-17_chacarita-juniors_instituto,instituto,Leandro Coronel,85,gol,promiedos:bijeia
 2011-09-18_patronato_gimnasia-jujuy,patronato,Diego Romero,54,gol,promiedos:bijeig
 2011-09-18_patronato_gimnasia-jujuy,patronato,Hector Alvarez,80,gol,promiedos:bijeig
 2011-09-18_patronato_gimnasia-jujuy,gimnasia-jujuy,Pablo Saucedo,25,gol,promiedos:bijeig
@@ -1266,6 +1272,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-22_san-lorenzo_velez-sarsfield,san-lorenzo,Denis Stracqualursi,26,gol,promiedos:cgciaf
 2012-09-22_san-lorenzo_velez-sarsfield,velez-sarsfield,Facundo Ferreyra,14,gol,promiedos:cgciaf
 2012-09-22_san-lorenzo_velez-sarsfield,velez-sarsfield,Facundo Ferreyra,64,gol,promiedos:cgciaf
+2012-09-22_aldosivi_independiente-rivadavia,independiente-rivadavia,Damian Toledo,32,gol,promiedos:cgciag
+2012-09-22_aldosivi_independiente-rivadavia,independiente-rivadavia,Sebastian Longo,34,gol,promiedos:cgciag
 2012-09-24_boca-unidos_banfield,boca-unidos,Galarza,6,gol,promiedos:cgciah
 2012-09-24_boca-unidos_banfield,boca-unidos,Marcelo Mosset,69,en contra,promiedos:cgciah
 2012-09-23_defensa-y-justicia_douglas-haig,defensa-y-justicia,Rolando Garcia Guerreno,83,gol,promiedos:cgciai
@@ -3913,6 +3921,7 @@ match_id,team_id,player,minute,kind,source_ref
 2014-09-28_colon_douglas-haig,colon,Pavon,90,gol,promiedos:fffbic
 2014-09-28_colon_douglas-haig,douglas-haig,Oruea.,89,gol,promiedos:fffbic
 2014-09-28_huracan_all-boys,all-boys,Marcelo Bustamante,53,gol,promiedos:fffbid
+2014-09-27_patronato_crucero-del-norte,crucero-del-norte,Andrés Andrade,16,gol,promiedos:fffbif
 2014-09-26_sarmiento-junin_union-santa-fe,sarmiento-junin,Maximiliano Nuñez,8,gol,promiedos:fffbig
 2014-09-26_sarmiento-junin_union-santa-fe,sarmiento-junin,Maximiliano Nuñez,65,gol,promiedos:fffbig
 2014-09-26_sarmiento-junin_union-santa-fe,union-santa-fe,Gamba,44,gol,promiedos:fffbig
@@ -3948,6 +3957,10 @@ match_id,team_id,player,minute,kind,source_ref
 2014-10-19_huracan_sarmiento-junin,huracan,Rodrigo Erramuspe,28,gol,promiedos:fffcbj
 2014-10-19_huracan_sarmiento-junin,sarmiento-junin,Hector Cuevas,10,gol,promiedos:fffcbj
 2014-10-19_huracan_sarmiento-junin,sarmiento-junin,Scatolaro,75,gol,promiedos:fffcbj
+2014-10-18_independiente-rivadavia_sportivo-belgrano,independiente-rivadavia,Castorino,1,gol,promiedos:fffcca
+2014-10-18_independiente-rivadavia_sportivo-belgrano,independiente-rivadavia,Alan Lorenzo,57,gol,promiedos:fffcca
+2014-10-18_independiente-rivadavia_sportivo-belgrano,independiente-rivadavia,Gautier,88,gol,promiedos:fffcca
+2014-10-18_independiente-rivadavia_sportivo-belgrano,sportivo-belgrano,Suarez,76,gol,promiedos:fffcca
 2014-10-19_instituto_san-martin-san-juan,instituto,Mazzola,22,gol,promiedos:fffccb
 2014-10-19_instituto_san-martin-san-juan,instituto,Jorge Velazquez,92,penal,promiedos:fffccb
 2014-10-19_temperley_patronato,temperley,Brandan,51,gol,promiedos:fffccc
@@ -7208,6 +7221,12 @@ match_id,team_id,player,minute,kind,source_ref
 2016-03-08_sporting-cristal-per_huracan,sporting-cristal-per,Santiago Silva,56,penal,promiedos:jgcgia
 2016-03-08_sporting-cristal-per_huracan,huracan,Ramón Ábila,57,gol,promiedos:jgcgia
 2016-03-08_sporting-cristal-per_huracan,huracan,Ramón Ábila,77,gol,promiedos:jgcgia
+2016-04-05_huracan_sporting-cristal-per,huracan,Ramón Ábila,24,gol,promiedos:jgcgid
+2016-04-05_huracan_sporting-cristal-per,huracan,Ramón Ábila,30,gol,promiedos:jgcgid
+2016-04-05_huracan_sporting-cristal-per,huracan,Alejandro Romero,68,gol,promiedos:jgcgid
+2016-04-05_huracan_sporting-cristal-per,huracan,Ezequiel Miralles,84,gol,promiedos:jgcgid
+2016-04-05_huracan_sporting-cristal-per,sporting-cristal-per,Santiago Silva,16,gol,promiedos:jgcgid
+2016-04-05_huracan_sporting-cristal-per,sporting-cristal-per,Horacio Calcaterra,43,gol,promiedos:jgcgid
 2016-03-15_san-lorenzo_gremio-bra,san-lorenzo,Nestor Ortigoza,3,penal,promiedos:jgcgje
 2016-03-15_san-lorenzo_gremio-bra,gremio-bra,Lincoln,90,gol,promiedos:jgcgje
 2016-04-12_toluca-mex_san-lorenzo,toluca-mex,Fernando Uribe,81,gol,promiedos:jgcgjg
@@ -7271,6 +7290,7 @@ match_id,team_id,player,minute,kind,source_ref
 2016-06-01_nueva-chicago_central-cordoba-sde,central-cordoba-sde,D. Diellos,53,gol,promiedos:jjhiha
 2016-07-19_godoy-cruz_estudiantes-buenos-aires,godoy-cruz,Pablo Alvarado,6,gol,promiedos:bachdij
 2016-07-19_godoy-cruz_estudiantes-buenos-aires,godoy-cruz,Fabián Henríquez,71,gol,promiedos:bachdij
+2016-08-27_atletico-tucuman_atletico-rafaela,atletico-tucuman,Guillermo Acosta,75,gol,promiedos:baghhgg
 2016-08-26_godoy-cruz_huracan,godoy-cruz,Maximilliano Sigales,31,gol,promiedos:baghhgh
 2016-08-27_gimnasia-la-plata_velez-sarsfield,gimnasia-la-plata,Franco Niell,57,gol,promiedos:baghhgi
 2016-08-27_gimnasia-la-plata_velez-sarsfield,gimnasia-la-plata,Nicolás Ibañez,90,gol,promiedos:baghhgi
@@ -7353,6 +7373,7 @@ match_id,team_id,player,minute,kind,source_ref
 2016-09-17_instituto_sportivo-estudiantes,instituto,Facundo Aguero,90,gol,promiedos:bagjdga
 2016-09-17_instituto_sportivo-estudiantes,sportivo-estudiantes,R. Moreira,66,gol,promiedos:bagjdga
 2016-09-17_instituto_sportivo-estudiantes,sportivo-estudiantes,R. Moreira,77,penal,promiedos:bagjdga
+2016-09-18_juventud-unida-gualeguaychu_guillermo-brown,juventud-unida-gualeguaychu,A. Blanco,88,gol,promiedos:bagjdgc
 2016-09-16_los-andes_brown-adrogue,los-andes,J. Vivas,76,gol,promiedos:bagjdgd
 2016-09-16_los-andes_brown-adrogue,brown-adrogue,Javier García,22,gol,promiedos:bagjdgd
 2016-09-12_atletico-rafaela_temperley,atletico-rafaela,Fernando Luna,19,gol,promiedos:bahdffi
@@ -8445,6 +8466,11 @@ match_id,team_id,player,minute,kind,source_ref
 2017-05-28_defensa-y-justicia_tigre,defensa-y-justicia,Andrés Rios,58,gol,promiedos:bbghghd
 2017-05-29_estudiantes-de-la-plata_union-santa-fe,estudiantes-de-la-plata,Matías Aguirregaray,3,gol,promiedos:bbghghe
 2017-05-29_estudiantes-de-la-plata_union-santa-fe,estudiantes-de-la-plata,Matías Aguirregaray,24,gol,promiedos:bbghghe
+2017-05-27_newells-old-boys_olimpo,newells-old-boys,Hector Fértoli,41,gol,promiedos:bbghghf
+2017-05-27_newells-old-boys_olimpo,newells-old-boys,Maxi Rodriguez,50,gol,promiedos:bbghghf
+2017-05-27_newells-old-boys_olimpo,newells-old-boys,Hector Fértoli,53,gol,promiedos:bbghghf
+2017-05-27_newells-old-boys_olimpo,olimpo,Fernando Coniglio,47,gol,promiedos:bbghghf
+2017-05-27_newells-old-boys_olimpo,olimpo,Nicolás Pantaleone,70,gol,promiedos:bbghghf
 2017-05-28_patronato_godoy-cruz,godoy-cruz,Juan Garro,19,gol,promiedos:bbghghg
 2017-05-28_patronato_godoy-cruz,godoy-cruz,Gaston Gimenez,37,gol,promiedos:bbghghg
 2017-05-28_patronato_godoy-cruz,godoy-cruz,Marcelo Benítez,90+2,gol,promiedos:bbghghg
@@ -10079,6 +10105,7 @@ match_id,team_id,player,minute,kind,source_ref
 2018-02-04_guillermo-brown_atletico-rafaela,atletico-rafaela,G. Klusener,8,penal,promiedos:bfibibc
 2018-02-04_guillermo-brown_atletico-rafaela,atletico-rafaela,Mauro Albertengo,55,gol,promiedos:bfibibc
 2018-02-04_guillermo-brown_atletico-rafaela,atletico-rafaela,M. Casa,86,gol,promiedos:bfibibc
+2018-02-03_brown-adrogue_deportivo-moron,deportivo-moron,R. Diaz,60,penal,promiedos:bfibibd
 2018-02-03_flandria_boca-unidos,boca-unidos,Ramiro Maldonado,89,gol,promiedos:bfibibf
 2018-02-05_agropecuario_quilmes,agropecuario,Exequiel Narese,89,gol,promiedos:bfibibg
 2018-02-05_agropecuario_quilmes,quilmes,M. Caneo,22,gol,promiedos:bfibibg
@@ -16094,6 +16121,10 @@ match_id,team_id,player,minute,kind,source_ref
 2022-04-01_central-cordoba-sde_huracan,huracan,Franco Cristaldo,86,gol,promiedos:dfaibba
 2022-04-03_tigre_rosario-central,tigre,Pablo Magnin,48,penal,promiedos:dfaibbb
 2022-04-03_tigre_rosario-central,tigre,Lucas Blondel,83,gol,promiedos:dfaibbb
+2022-03-31_colon_aldosivi,colon,Lucas Beltrán,29,gol,promiedos:dfaibbc
+2022-03-31_colon_aldosivi,aldosivi,Martin Cauteruccio,16,penal,promiedos:dfaibbc
+2022-03-31_colon_aldosivi,aldosivi,Edwin Mosquera,79,gol,promiedos:dfaibbc
+2022-03-31_colon_aldosivi,aldosivi,Matias Pisano,90+4,gol,promiedos:dfaibbc
 2022-04-10_patronato_banfield,banfield,Giuliano Galoppo,50,gol,promiedos:dfaibbd
 2022-04-09_union-santa-fe_newells-old-boys,union-santa-fe,Gastón González,60,penal,promiedos:dfaibbe
 2022-04-10_platense_racing-club,racing-club,Edwin Cardona,90+8,penal,promiedos:dfaibbf
@@ -19219,6 +19250,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-03-12_guillermo-brown_estudiantes-rio-cuarto,estudiantes-rio-cuarto,Mauro Valiente,25,gol,promiedos:dhcecff
 2023-03-18_quilmes_estudiantes-buenos-aires,quilmes,Facundo Castro,14,gol,promiedos:dhcecfg
 2023-03-18_quilmes_estudiantes-buenos-aires,quilmes,Agustín Bindella,82,gol,promiedos:dhcecfg
+2023-03-19_racing-cordoba_deportivo-maipu,racing-cordoba,Leandro Fernández,88,gol,promiedos:dhcecfi
 2023-03-11_san-martin-san-juan_almirante-brown,san-martin-san-juan,Nicolás Franco,89,penal,promiedos:dhcecfj
 2023-03-11_san-martin-san-juan_almirante-brown,almirante-brown,Marcos Enrique,54,gol,promiedos:dhcecfj
 2023-03-13_san-telmo_san-martin-tucuman,san-telmo,Ramiro Luna,40,gol,promiedos:dhcecga
@@ -19506,6 +19538,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-04-30_flandria_san-telmo,san-telmo,Lionel Laborda,90+6,gol,promiedos:dhfjjdg
 2023-05-14_ferro-carril-oeste_atlanta,ferro-carril-oeste,Alexander Díaz,9,penal,promiedos:dhfjjdh
 2023-05-14_ferro-carril-oeste_atlanta,ferro-carril-oeste,Jonathan Herrera,46,gol,promiedos:dhfjjdh
+2023-05-12_gimnasia-jujuy_tristan-suarez,gimnasia-jujuy,Fernando Brandán,90+4,gol,promiedos:dhfjjdi
 2023-04-30_gimnasia-mendoza_san-martin-tucuman,gimnasia-mendoza,Joan Juncos,86,gol,promiedos:dhfjjdj
 2023-05-13_quilmes_chacarita-juniors,quilmes,Julián Bonetto,52,gol,promiedos:dhfjjeb
 2023-05-13_quilmes_chacarita-juniors,chacarita-juniors,Andrés Zanini,16,gol,promiedos:dhfjjeb
@@ -19649,6 +19682,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-05-28_deportivo-maipu_aldosivi,aldosivi,Santiago Laquidaín,33,gol,promiedos:dhhfijb
 2023-05-28_deportivo-maipu_aldosivi,aldosivi,Ian Escobar,54,gol,promiedos:dhhfijb
 2023-05-27_deportivo-madryn_chaco-for-ever,deportivo-madryn,Lucas González,45,gol,promiedos:dhhfijc
+2023-05-13_deportivo-moron_nueva-chicago,deportivo-moron,Santiago Coronel,15,penal,promiedos:dhhfijd
 2023-05-29_ferro-carril-oeste_deportivo-riestra,ferro-carril-oeste,Pablo Palacio,22,gol,promiedos:dhhfije
 2023-05-29_ferro-carril-oeste_deportivo-riestra,ferro-carril-oeste,Martín Rodríguez,40,gol,promiedos:dhhfije
 2023-05-29_ferro-carril-oeste_deportivo-riestra,deportivo-riestra,Gustavo Fernández,5,gol,promiedos:dhhfije
@@ -19834,6 +19868,8 @@ match_id,team_id,player,minute,kind,source_ref
 2023-06-04_guillermo-brown_gimnasia-mendoza,gimnasia-mendoza,Santiago López García,49,gol,promiedos:dhigegf
 2023-06-04_guillermo-brown_gimnasia-mendoza,gimnasia-mendoza,Nicolás Romano,67,gol,promiedos:dhigegf
 2023-06-24_independiente-rivadavia_chaco-for-ever,independiente-rivadavia,Álex Arce,35,gol,promiedos:dhigegg
+2023-06-04_nueva-chicago_estudiantes-rio-cuarto,nueva-chicago,Ezequiel Naya,19,gol,promiedos:dhigegh
+2023-06-04_nueva-chicago_estudiantes-rio-cuarto,nueva-chicago,Matias Bergara,85,gol,promiedos:dhigegh
 2023-06-04_san-martin-tucuman_defensores-de-belgrano,san-martin-tucuman,Mauro Verón,65,gol,promiedos:dhigegi
 2023-06-04_san-martin-tucuman_defensores-de-belgrano,san-martin-tucuman,Emanuel Dening,80,gol,promiedos:dhigegi
 2023-06-04_san-martin-tucuman_defensores-de-belgrano,san-martin-tucuman,Mauro Verón,87,gol,promiedos:dhigegi
@@ -20069,6 +20105,9 @@ match_id,team_id,player,minute,kind,source_ref
 2023-07-15_chacarita-juniors_chaco-for-ever,chacarita-juniors,Luciano Giménez,83,gol,promiedos:diafdgb
 2023-07-14_guemes_alvarado,alvarado,Sebastian Ramírez,24,penal,promiedos:diafdgc
 2023-07-14_guemes_alvarado,alvarado,Mauro Albertengo,54,gol,promiedos:diafdgc
+2023-07-17_defensores-de-belgrano_defensores-unidos,defensores-de-belgrano,Nicolás Benegas,12,gol,promiedos:diafdgd
+2023-07-17_defensores-de-belgrano_defensores-unidos,defensores-unidos,Javier Velázquez,2,gol,promiedos:diafdgd
+2023-07-17_defensores-de-belgrano_defensores-unidos,defensores-unidos,Javier Velázquez,58,gol,promiedos:diafdgd
 2023-07-16_deportivo-moron_flandria,deportivo-moron,Franco García,7,gol,promiedos:diafdgf
 2023-07-16_deportivo-moron_flandria,deportivo-moron,Diego Sosa,86,gol,promiedos:diafdgf
 2023-07-16_deportivo-moron_flandria,flandria,Catriel Sánchez,77,gol,promiedos:diafdgf
@@ -21508,6 +21547,9 @@ match_id,team_id,player,minute,kind,source_ref
 2024-03-03_deportivo-moron_san-telmo,deportivo-moron,Ezequiel Rescaldani,6,gol,promiedos:eaedjge
 2024-03-03_deportivo-moron_san-telmo,san-telmo,Rodrigo Ayala,38,gol,promiedos:eaedjge
 2024-03-03_deportivo-moron_san-telmo,san-telmo,José Barreto,45,gol,promiedos:eaedjge
+2024-03-03_estudiantes-rio-cuarto_colon,estudiantes-rio-cuarto,Agustin Da Silveira,50,gol,promiedos:eaedjgf
+2024-03-03_estudiantes-rio-cuarto_colon,colon,Federico Jourdan,4,gol,promiedos:eaedjgf
+2024-03-03_estudiantes-rio-cuarto_colon,colon,Alexis Sabella,29,gol,promiedos:eaedjgf
 2024-03-05_gimnasia-mendoza_deportivo-madryn,gimnasia-mendoza,Franco Meritello,59,gol,promiedos:eaedjgg
 2024-03-05_gimnasia-mendoza_deportivo-madryn,gimnasia-mendoza,Jeremías Puch,89,gol,promiedos:eaedjgg
 2024-03-05_gimnasia-mendoza_deportivo-madryn,deportivo-madryn,Nicolás Ferreyra,54,gol,promiedos:eaedjgg
@@ -21687,6 +21729,11 @@ match_id,team_id,player,minute,kind,source_ref
 2024-04-13_almagro_defensores-unidos,almagro,Laureano Troncoso,54,gol,promiedos:eaeibcb
 2024-04-13_almagro_defensores-unidos,defensores-unidos,Rodrigo Juárez,70,gol,promiedos:eaeibcb
 2024-04-13_alvarado_deportivo-maipu,deportivo-maipu,Matías Viguet,79,gol,promiedos:eaeibcc
+2024-04-13_brown-adrogue_atlanta,brown-adrogue,Franco Pulicastro,59,gol,promiedos:eaeibce
+2024-04-13_brown-adrogue_atlanta,brown-adrogue,Tomas Patrizio,68,gol,promiedos:eaeibce
+2024-04-13_brown-adrogue_atlanta,atlanta,Federico Bisanz,14,penal,promiedos:eaeibce
+2024-04-13_brown-adrogue_atlanta,atlanta,Alejo Dramisino,33,gol,promiedos:eaeibce
+2024-04-13_brown-adrogue_atlanta,atlanta,Juan Manuel Requena,50,gol,promiedos:eaeibce
 2024-04-13_chaco-for-ever_atletico-rafaela,chaco-for-ever,Genaro Rossi,59,gol,promiedos:eaeibcf
 2024-04-13_chaco-for-ever_atletico-rafaela,chaco-for-ever,Gonzalo Cañete,73,gol,promiedos:eaeibcf
 2024-04-14_guemes_gimnasia-jujuy,guemes,Hernan Brylko,74,gol,promiedos:eaeibcg
@@ -21956,6 +22003,10 @@ match_id,team_id,player,minute,kind,source_ref
 2024-04-28_deportivo-moron_aldosivi,deportivo-moron,Gastón González,55,penal,promiedos:ebbijeh
 2024-04-28_deportivo-moron_aldosivi,deportivo-moron,Patricio Núñez,74,gol,promiedos:ebbijeh
 2024-04-28_deportivo-moron_aldosivi,aldosivi,Agustín Colazo,39,gol,promiedos:ebbijeh
+2024-04-28_guemes_ferro-carril-oeste,guemes,Hernan Brylko,90+4,penal,promiedos:ebbijei
+2024-04-28_guemes_ferro-carril-oeste,ferro-carril-oeste,Patricio Boolsen,6,gol,promiedos:ebbijei
+2024-04-28_guemes_ferro-carril-oeste,ferro-carril-oeste,Mateo Levato,13,gol,promiedos:ebbijei
+2024-04-28_guemes_ferro-carril-oeste,ferro-carril-oeste,Gabriel Díaz,33,gol,promiedos:ebbijei
 2024-04-27_defensores-de-belgrano_atlanta,defensores-de-belgrano,Gustavo Mendoza,46,gol,promiedos:ebbijej
 2024-04-27_defensores-de-belgrano_atlanta,defensores-de-belgrano,Gonzalo Aquilino,79,gol,promiedos:ebbijej
 2024-04-28_gimnasia-jujuy_deportivo-maipu,gimnasia-jujuy,Franco Camargo,36,gol,promiedos:ebbijfa
@@ -25930,6 +25981,8 @@ match_id,team_id,player,minute,kind,source_ref
 2026-02-24_gimnasia-mendoza_independiente,gimnasia-mendoza,Santiago Rodríguez,6,gol,promiedos:egdcbfa
 2026-02-24_gimnasia-mendoza_independiente,independiente,Ignacio Malcorra,42,gol,promiedos:egdcbfa
 2026-02-20_gimnasia-mendoza_gimnasia-la-plata,gimnasia-la-plata,Marcelo Torres,28,gol,promiedos:egdcbfb
+2026-02-22_san-lorenzo_estudiantes-rio-cuarto,san-lorenzo,Luciano Vietto,1,gol,promiedos:egdcbfc
+2026-02-22_san-lorenzo_estudiantes-rio-cuarto,san-lorenzo,Alexis Cuello,85,gol,promiedos:egdcbfc
 2026-02-14_atletico-tucuman_estudiantes-rio-cuarto,atletico-tucuman,Renzo Tesuri,30,gol,promiedos:egdcbfd
 2026-02-14_atletico-tucuman_estudiantes-rio-cuarto,atletico-tucuman,Leandro Diaz,38,penal,promiedos:egdcbfd
 2026-02-14_atletico-tucuman_estudiantes-rio-cuarto,atletico-tucuman,Leandro Diaz,83,gol,promiedos:egdcbfd
@@ -26534,6 +26587,9 @@ match_id,team_id,player,minute,kind,source_ref
 2026-06-21_deportivo-madryn_los-andes,deportivo-madryn,Marcelo Meli,34,penal,promiedos:egedgeh
 2026-06-21_deportivo-madryn_los-andes,los-andes,Sergio Ortiz,6,gol,promiedos:egedgeh
 2026-06-21_defensores-de-belgrano_all-boys,all-boys,Thiago Calone,70,gol,promiedos:egedgei
+2026-06-20_ciudad-de-bolivar_estudiantes-buenos-aires,ciudad-de-bolivar,Facundo Mucignat,3,gol,promiedos:egedgej
+2026-06-20_ciudad-de-bolivar_estudiantes-buenos-aires,estudiantes-buenos-aires,Ian Vera,66,penal,promiedos:egedgej
+2026-06-20_ciudad-de-bolivar_estudiantes-buenos-aires,estudiantes-buenos-aires,Ian Vera,84,gol,promiedos:egedgej
 2026-06-21_guemes_gimnasia-jujuy,guemes,Juan Sánchez Sotelo,40,gol,promiedos:egedgfb
 2026-06-21_guemes_gimnasia-jujuy,gimnasia-jujuy,Francisco Molina,30,gol,promiedos:egedgfb
 2026-06-21_guemes_gimnasia-jujuy,gimnasia-jujuy,Octavio Bianchi,34,gol,promiedos:egedgfb
@@ -27671,6 +27727,8 @@ match_id,team_id,player,minute,kind,source_ref
 2026-10-25_gimnasia-jujuy_atlanta,gimnasia-jujuy,Cristian Menéndez,66,gol,promiedos:eifeihi
 2026-10-25_gimnasia-jujuy_atlanta,atlanta,Nacho Rodríguez,50,gol,promiedos:eifeihi
 2026-10-25_gimnasia-jujuy_atlanta,atlanta,Jeremías Puch,61,gol,promiedos:eifeihi
+2026-10-18_los-andes_all-boys,los-andes,Facundo Villarreal,58,gol,promiedos:eifeihj
+2026-10-18_los-andes_all-boys,all-boys,Alejo Tabares,74,gol,promiedos:eifeihj
 2026-10-18_godoy-cruz_estudiantes-buenos-aires,godoy-cruz,Vicente Poggi,33,gol,promiedos:eifeiia
 2026-10-18_godoy-cruz_estudiantes-buenos-aires,godoy-cruz,Martín Pino,43,gol,promiedos:eifeiia
 2026-10-18_godoy-cruz_estudiantes-buenos-aires,godoy-cruz,Diego Viera,45,gol,promiedos:eifeiia
@@ -27784,6 +27842,7 @@ match_id,team_id,player,minute,kind,source_ref
 2026-09-27_racing-cordoba_godoy-cruz,racing-cordoba,Lautaro Ávila,85,gol,promiedos:eifffia
 2026-09-27_racing-cordoba_godoy-cruz,godoy-cruz,Santiago Martinez,6,gol,promiedos:eifffia
 2026-09-27_racing-cordoba_godoy-cruz,godoy-cruz,Rodrigo Fernández,46,gol,promiedos:eifffia
+2026-09-27_ferrocarril-midland_tristan-suarez,tristan-suarez,Isaias Andrada,30,en contra,promiedos:eifffib
 2026-09-27_patronato_san-martin-san-juan,patronato,Renzo Reynaga,3,gol,promiedos:eifffic
 2026-09-27_patronato_san-martin-san-juan,patronato,Renzo Reynaga,40,gol,promiedos:eifffic
 2026-09-27_patronato_san-martin-san-juan,patronato,Tomás Attis,90,gol,promiedos:eifffic
@@ -27835,6 +27894,12 @@ match_id,team_id,player,minute,kind,source_ref
 2026-09-19_ferro-carril-oeste_ciudad-de-bolivar,ferro-carril-oeste,Emanuel Dening,18,gol,promiedos:eifhdag
 2026-09-19_san-miguel_all-boys,san-miguel,Gustavo Fernández,49,penal,promiedos:eifhdah
 2026-09-19_san-miguel_all-boys,all-boys,Lucas Cano,52,gol,promiedos:eifhdah
+2026-09-19_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Lucas Albertengo,27,gol,promiedos:eifhdai
+2026-09-19_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Joel Bonifacio,40,gol,promiedos:eifhdai
+2026-09-19_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Lucas Albertengo,65,gol,promiedos:eifhdai
+2026-09-19_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Alexis Rodríguez,90+5,gol,promiedos:eifhdai
+2026-09-19_atletico-rafaela_san-martin-tucuman,san-martin-tucuman,Alan Cisnero,25,gol,promiedos:eifhdai
+2026-09-19_atletico-rafaela_san-martin-tucuman,san-martin-tucuman,Bruno Cabrera,34,gol,promiedos:eifhdai
 2026-11-14_banfield_boca-juniors,boca-juniors,Santiago Ascacibar,45+1,gol,promiedos:eiggbcj
 2026-11-14_banfield_boca-juniors,boca-juniors,Sebastián Villa,63,gol,promiedos:eiggbcj
 2026-11-14_banfield_boca-juniors,boca-juniors,Leandro Lozano,74,gol,promiedos:eiggbcj
@@ -29369,6 +29434,8 @@ match_id,team_id,player,minute,kind,source_ref
 2017-07-17_atletico-parana_boca-unidos,boca-unidos,O. Ferreyra,12,penal,promiedos:bbhfeij
 2017-07-17_atletico-parana_boca-unidos,boca-unidos,G. Rios,44,gol,promiedos:bbhfeij
 2017-07-17_atletico-parana_boca-unidos,boca-unidos,G. Rios,82,gol,promiedos:bbhfeij
+2017-07-21_independiente-rivadavia_atletico-parana,independiente-rivadavia,Cristian Tarragona,74,gol,promiedos:bbhffaf
+2017-07-21_independiente-rivadavia_atletico-parana,atletico-parana,S. Caballero,16,gol,promiedos:bbhffaf
 2017-03-15_atletico-parana_instituto,atletico-parana,L. Morales,42,gol,promiedos:bbhjjaj
 2017-03-15_boca-unidos_ramon-santamarina,ramon-santamarina,Martin Michel,39,gol,promiedos:bbhjjbg
 2017-03-15_boca-unidos_ramon-santamarina,ramon-santamarina,Martin Michel,45,gol,promiedos:bbhjjbg
@@ -31406,6 +31473,7 @@ match_id,team_id,player,minute,kind,source_ref
 2024-02-17_talleres-remedios-de-escalada_brown-adrogue,talleres-remedios-de-escalada,Tomás Asprea,10,gol,promiedos:eaedjde
 2024-02-17_talleres-remedios-de-escalada_brown-adrogue,talleres-remedios-de-escalada,Fernando Duré,55,gol,promiedos:eaedjde
 2024-02-23_talleres-remedios-de-escalada_estudiantes-buenos-aires,estudiantes-buenos-aires,Franco Fagundez,16,gol,promiedos:eaedjfg
+2024-03-03_chacarita-juniors_talleres-remedios-de-escalada,talleres-remedios-de-escalada,Nicolas Molina,71,gol,promiedos:eaedjgd
 2024-03-10_almirante-brown_mitre-santiago-del-estero,almirante-brown,Pio Bonacci,40,gol,promiedos:eaedjhf
 2024-03-10_almirante-brown_mitre-santiago-del-estero,almirante-brown,Facundo Miño,48,gol,promiedos:eaedjhf
 2024-03-10_talleres-remedios-de-escalada_san-martin-tucuman,talleres-remedios-de-escalada,Norberto Palmieri,21,gol,promiedos:eaedjjd
@@ -32302,6 +32370,7 @@ match_id,team_id,player,minute,kind,source_ref
 2026-07-11_estudiantes-buenos-aires_mitre-santiago-del-estero,estudiantes-buenos-aires,Facundo Ardiles,16,gol,promiedos:egedjdi
 2026-07-11_estudiantes-buenos-aires_mitre-santiago-del-estero,estudiantes-buenos-aires,Facundo Ardiles,29,gol,promiedos:egedjdi
 2026-07-11_estudiantes-buenos-aires_mitre-santiago-del-estero,estudiantes-buenos-aires,Mateo Acosta,30,gol,promiedos:egedjdi
+2026-07-13_atlanta_colegiales,atlanta,Nacho Rodríguez,54,gol,promiedos:egedjeg
 2026-07-17_mitre-santiago-del-estero_racing-cordoba,mitre-santiago-del-estero,Marcos Machado,47,gol,promiedos:egedjei
 2026-07-26_quilmes_colegiales,colegiales,Leonel Ortíz,86,gol,promiedos:egedjid
 2026-08-02_ciudad-de-bolivar_mitre-santiago-del-estero,mitre-santiago-del-estero,Favio Cabral,15,gol,promiedos:egedjif

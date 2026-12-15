@@ -191,6 +191,8 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   cortan en septiembre de 2019), Godoy Cruz–Vélez y Barracas–Gimnasia 2022 (no están en Promiedos),
   Godoy Cruz–San Lorenzo 2024 (suspendido con 1-1) y un gol de San Lorenzo en Atlético Tucumán 1-3 San Lorenzo
   (8-04-2023), que Promiedos no trae.
+  El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
+  que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
   por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`

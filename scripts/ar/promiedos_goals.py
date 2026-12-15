@@ -91,7 +91,7 @@ for learn in (False, True, False):
             if pens or typ not in (1, 2, 3) or team not in (1, 2) or not texts: continue
             kind = {1: 'gol', 2: 'en contra', 3: 'penal'}[typ]
             mi = (minute or '').replace("'", '').strip()
-            goals[team].append((texts[0].strip(), mi, kind))
+            goals[team].append((re.sub(r'\s*\($', '', texts[0].strip()), mi, kind))
         sides = [(m[2], goals[2 if swap else 1], m[4]), (m[3], goals[1 if swap else 2], m[5])]
         for team_id, gl, score in sides:
             if score == 0: continue
