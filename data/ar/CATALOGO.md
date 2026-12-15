@@ -193,7 +193,7 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   (8-04-2023), que Promiedos no trae.
   El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
   que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
-- Temporadas 2008-2010 (el sitio carga desde 2008, `fromSeason`). Primera: completa salvo el Apertura 2009
+- Temporadas 2008-2010 (el sitio carga desde 2007, `fromSeason`; Primera 2007-08 al 99 %, 5 lados sin goleadores). Primera: completa salvo el Apertura 2009
   (197 lados, 48 %), del que no hay goleadores partido a partido en ninguna fuente permitida: Promiedos tiene
   los partidos sin eventos, RSSSF (`arg2010`) solo resultados y es.wiki/en.wiki solo grillas (también en
   versiones viejas del anexo, que se revisaron); los anexos de temporada de clubes cubren a Boca, Rosario Central y
