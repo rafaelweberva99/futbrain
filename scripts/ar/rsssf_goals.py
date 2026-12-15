@@ -253,6 +253,62 @@ def read_blocks(lines):
         i = j
 
 
+def surname(player):
+    k = [key(w) for w in re.split(r'[^A-Za-zÀ-ÿ]+', player)]
+    k = [w for w in k if len(w) >= 3 and w not in ('pen', 'own', 'goal')]
+    return k[-1] if k else ''
+
+
+def split_by_roster(unsplit, goals_by_match, matches, out_path, stats):
+    """Corchetes sin separador entre local y visitante: cada goleador va al equipo con el que hizo goles en la
+    misma época (±400 días, en esta salida o en los otros archivos de goles). Se acepta solo si todos encajan en
+    uno de los dos equipos y las cantidades dan el marcador de un único partido."""
+    date_of = {r[0]: r[1] for rows in matches.values() for r in rows}
+    roster = collections.defaultdict(list)   # (equipo, apellido) → fechas
+    def add(mid, team, player, kind):
+        if kind != 'en contra' and mid in date_of and surname(player):
+            roster[(team, surname(player))].append(dt.date.fromisoformat(date_of[mid]))
+    for rs in goals_by_match.values():
+        for mid, team, player, _, kind, _ in rs:
+            add(mid, team, player, kind)
+    gdir = os.path.dirname(os.path.abspath(out_path))
+    for f in sorted(os.listdir(gdir)) if os.path.isdir(gdir) else []:
+        p = os.path.join(gdir, f)
+        if f.endswith('.csv') and os.path.abspath(p) != os.path.abspath(out_path):
+            for row in csv.DictReader(open(p, encoding='utf-8')):
+                add(row['match_id'], row['team_id'], row['player'], row['kind'])
+
+    def plays_for(team, player, when):
+        return any(abs((d - when).days) <= 400 for d in roster.get((team, surname(player)), ()))
+
+    for name, match_text, ga, cands, ref in unsplit:
+        found = {}
+        for r in cands:
+            if r[0] in goals_by_match:
+                continue
+            when = dt.date.fromisoformat(r[1])
+            gh, gv, ok = [], [], True
+            for g in ga:
+                ih, iv = plays_for(r[2], g[0], when), plays_for(r[3], g[0], when)
+                if ih == iv:
+                    ok = False
+                    break
+                if g[2] == 'en contra':
+                    ih = not ih
+                (gh if ih else gv).append(g)
+            if ok and (len(gh), len(gv)) == (r[4], r[5]):
+                found[r[0]] = (r, gh, gv)
+        if len(found) == 1:
+            r, gh, gv = next(iter(found.values()))
+            goals_by_match[r[0]] = [(r[0], r[2], *g, ref) for g in gh] + [(r[0], r[3], *g, ref) for g in gv]
+            stats['partidos con goles'] += 1
+            stats['separados por plantel'] += 1
+        else:
+            stats['sin partido en la base'] += 1
+            if os.environ.get('RSSSF_DEBUG'):
+                print('sin separar', name, match_text.strip(), [g[0] for g in ga], file=sys.stderr)
+
+
 def main():
     db_path, out_path, pages = sys.argv[1], sys.argv[2], sys.argv[3:]
     db = sqlite3.connect(db_path)
@@ -264,6 +320,7 @@ def main():
 
     stats = collections.Counter()
     goals_by_match = {}
+    unsplit = []
     for page in pages:
         name = os.path.basename(page)
         win = years_of(name)
@@ -315,6 +372,14 @@ def main():
                         for r in rows:
                             if (r[4], r[5]) == (len(gh), len(gv)) and r[0] not in goals_by_match:
                                 hits.append((r, gh, gv))
+                if not hits and one_side and len(ga) > 1:
+                    # sin separador y con goles de los dos: se intenta después, con los planteles conocidos
+                    cands = [r for (h, v), rows in by_pair.items() if h in present and v in present
+                             and not (k == 0 and present[h] > present[v]) and not (k == 1 and present[h] < present[v])
+                             for r in rows if r[4] + r[5] == len(ga) and r[4] and r[5]]
+                    if cands:
+                        unsplit.append((name, match_text, ga, cands, ref))
+                        continue
                 if not hits:
                     stats['sin partido en la base'] += 1
                     if os.environ.get('RSSSF_DEBUG'):
@@ -351,10 +416,11 @@ def main():
                 r, gh, gv = hits[0]
                 goals_by_match[r[0]] = [(r[0], r[2], *g, ref) for g in gh] + [(r[0], r[3], *g, ref) for g in gv]
                 stats['partidos con goles'] += 1
+    split_by_roster(unsplit, goals_by_match, matches, out_path, stats)
     with open(out_path, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh)
         w.writerow(['match_id', 'team_id', 'player', 'minute', 'kind', 'source_ref'])
-        rows = sorted(r for rs in goals_by_match.values() for r in rs)
+        rows = sorted((m, tm, pl.strip(' -'), *rest) for rs in goals_by_match.values() for m, tm, pl, *rest in rs)
         w.writerows(rows)
     print(f'{out_path}: {len(rows)} goles en {len(goals_by_match)} partidos; {dict(stats)}', file=sys.stderr)
 

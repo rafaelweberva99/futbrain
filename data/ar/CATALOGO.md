@@ -222,6 +222,9 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Generar contra una base con todas las temporadas (`fromSeason` bajo), no contra la del sitio. El lector acepta
   «Saviola (2, 1 pen)», «90+» sin descuento, «82'Coria», «Morínigo90+», el minuto antes del nombre y erratas como
   «Palaci0»/«pèn»; ante dos candidatos prefiere el de la temporada de la página (agosto a junio).
+  Si un corchete no separa local y visitante y los dos marcaron, cada goleador va al equipo con el que hizo goles en
+  ±400 días (en esta salida o en los otros archivos de `goals/`); se acepta solo si todos encajan y dan el marcador
+  de un único partido (10 partidos, p. ej. Lanús 1-2 Independiente 2000: «Kmet, Graf (2)»).
   `RSSSF_DEBUG=1` lista en stderr los corchetes ilegibles, sin partido o ambiguos. Las 3 líneas de Racing de Córdoba
   de noviembre de 1999 (`arg2-00`, que la llama solo «Racing») se conservan a mano al final del archivo.
 - El carnet («Goleadores que viste») cuenta un partido con detalle si están todos los goles del club del hincha

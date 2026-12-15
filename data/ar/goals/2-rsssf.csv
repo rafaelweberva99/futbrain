@@ -931,6 +931,8 @@ match_id,team_id,player,minute,kind,source_ref
 1992-05-13_newells-old-boys_san-lorenzo,newells-old-boys,Pochettino,,gol,https://www.rsssf.org/sacups/copa92.html
 1992-05-13_newells-old-boys_san-lorenzo,newells-old-boys,Pochettino,,gol,https://www.rsssf.org/sacups/copa92.html
 1992-05-13_newells-old-boys_san-lorenzo,newells-old-boys,Zamora,,gol,https://www.rsssf.org/sacups/copa92.html
+1992-05-20_san-lorenzo_newells-old-boys,newells-old-boys,Lunari,,gol,https://www.rsssf.org/sacups/copa92.html
+1992-05-20_san-lorenzo_newells-old-boys,san-lorenzo,Simionato,,gol,https://www.rsssf.org/sacups/copa92.html
 1992-05-27_newells-old-boys_america-de-cali-col,america-de-cali-col,De Avila,,gol,https://www.rsssf.org/sacups/copa92.html
 1992-05-27_newells-old-boys_america-de-cali-col,newells-old-boys,Mendoza,,gol,https://www.rsssf.org/sacups/copa92.html
 1992-06-03_america-de-cali-col_newells-old-boys,america-de-cali-col,Da Silva,,gol,https://www.rsssf.org/sacups/copa92.html
@@ -1036,6 +1038,10 @@ match_id,team_id,player,minute,kind,source_ref
 1993-10-12_racing-club_nacional-uru,nacional-uru,Suárez,,gol,https://www.rsssf.org/sacups/supcopa93.html
 1993-10-12_racing-club_nacional-uru,nacional-uru,Vidal González,,gol,https://www.rsssf.org/sacups/supcopa93.html
 1993-10-12_racing-club_nacional-uru,racing-club,F.Castro,,gol,https://www.rsssf.org/sacups/supcopa93.html
+1993-10-13_boca-juniors_estudiantes-de-la-plata,boca-juniors,Graciani,,gol,https://www.rsssf.org/sacups/supcopa93.html
+1993-10-13_boca-juniors_estudiantes-de-la-plata,estudiantes-de-la-plata,A.Paz,,gol,https://www.rsssf.org/sacups/supcopa93.html
+1993-10-13_boca-juniors_estudiantes-de-la-plata,estudiantes-de-la-plata,Calderón,,gol,https://www.rsssf.org/sacups/supcopa93.html
+1993-10-13_boca-juniors_estudiantes-de-la-plata,estudiantes-de-la-plata,Calderón,,gol,https://www.rsssf.org/sacups/supcopa93.html
 1993-10-13_independiente_sao-paulo-bra,independiente,H.Pérez,,gol,https://www.rsssf.org/sacups/supcopa93.html
 1993-10-13_independiente_sao-paulo-bra,sao-paulo-bra,Valdeir,,gol,https://www.rsssf.org/sacups/supcopa93.html
 1993-10-20_atletico-nacional-col_estudiantes-de-la-plata,atletico-nacional-col,A.García,,gol,https://www.rsssf.org/sacups/supcopa93.html
@@ -3310,6 +3316,10 @@ match_id,team_id,player,minute,kind,source_ref
 1999-10-02_el-porvenir_nueva-chicago,el-porvenir,Cardozo,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 1999-10-02_el-porvenir_nueva-chicago,el-porvenir,Cinto,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 1999-10-02_el-porvenir_nueva-chicago,nueva-chicago,Castellanos,,penal,https://www.rsssf.org/tablesa/arg2-00.html
+1999-10-02_gimnasia-jujuy_boca-juniors,boca-juniors,Guillermo B. Schelotto,,gol,https://www.rsssf.org/tablesa/arg00.html
+1999-10-02_gimnasia-jujuy_boca-juniors,boca-juniors,Palermo,,gol,https://www.rsssf.org/tablesa/arg00.html
+1999-10-02_gimnasia-jujuy_boca-juniors,boca-juniors,Palermo,,gol,https://www.rsssf.org/tablesa/arg00.html
+1999-10-02_gimnasia-jujuy_boca-juniors,gimnasia-jujuy,Juárez,,gol,https://www.rsssf.org/tablesa/arg00.html
 1999-10-02_godoy-cruz_racing-cordoba,godoy-cruz,Bermegui,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 1999-10-02_godoy-cruz_racing-cordoba,godoy-cruz,Bermegui,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 1999-10-02_godoy-cruz_racing-cordoba,racing-cordoba,Juárez,,gol,https://www.rsssf.org/tablesa/arg2-00.html
@@ -4131,6 +4141,9 @@ match_id,team_id,player,minute,kind,source_ref
 2000-02-17_san-martin-mendoza_juventud-antoniana,juventud-antoniana,Velarde,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 2000-02-17_san-martin-mendoza_juventud-antoniana,san-martin-mendoza,Antuña,,gol,https://www.rsssf.org/tablesa/arg2-00.html
 2000-02-17_san-martin-mendoza_juventud-antoniana,san-martin-mendoza,Antuña,,gol,https://www.rsssf.org/tablesa/arg2-00.html
+2000-02-18_lanus_independiente,independiente,Graf,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-02-18_lanus_independiente,independiente,Graf,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-02-18_lanus_independiente,lanus,Kmet,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-02-18_river-plate_rosario-central,river-plate,Ángel,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-02-18_river-plate_rosario-central,rosario-central,García,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-02-19_almagro_platense,almagro,Sinisterra,,gol,https://www.rsssf.org/tablesa/arg2-00.html
@@ -4281,6 +4294,12 @@ match_id,team_id,player,minute,kind,source_ref
 2000-03-05_gimnasia-jujuy_belgrano,belgrano,Medina,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-03-05_gimnasia-jujuy_belgrano,gimnasia-jujuy,Romano,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-03-05_gimnasia-la-plata_instituto,gimnasia-la-plata,Sava,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,colon,Biaggio,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,colon,Castagno Suárez,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,colon,Delgado,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,newells-old-boys,Guiñazú,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,newells-old-boys,Mateo,,gol,https://www.rsssf.org/tablesa/arg00.html
+2000-03-05_newells-old-boys_colon,newells-old-boys,Real,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-03-05_river-plate_estudiantes-de-la-plata,estudiantes-de-la-plata,Brown,,penal,https://www.rsssf.org/tablesa/arg00.html
 2000-03-05_river-plate_estudiantes-de-la-plata,estudiantes-de-la-plata,Farías,,gol,https://www.rsssf.org/tablesa/arg00.html
 2000-03-05_river-plate_estudiantes-de-la-plata,river-plate,Saviola,,gol,https://www.rsssf.org/tablesa/arg00.html
@@ -7124,6 +7143,8 @@ match_id,team_id,player,minute,kind,source_ref
 2001-04-14_godoy-cruz_atletico-rafaela,godoy-cruz,Martínez,,gol,https://www.rsssf.org/tablesa/arg2-01.html
 2001-04-14_godoy-cruz_atletico-rafaela,godoy-cruz,Oste,,gol,https://www.rsssf.org/tablesa/arg2-01.html
 2001-04-14_godoy-cruz_atletico-rafaela,godoy-cruz,Torresi,,gol,https://www.rsssf.org/tablesa/arg2-01.html
+2001-04-14_nueva-chicago_el-porvenir,el-porvenir,Cardozo,,gol,https://www.rsssf.org/tablesa/arg2-01.html
+2001-04-14_nueva-chicago_el-porvenir,nueva-chicago,Sánchez,,gol,https://www.rsssf.org/tablesa/arg2-01.html
 2001-04-14_racing-club_almagro,almagro,Bevaqcua,,gol,https://www.rsssf.org/tablesa/arg01.html
 2001-04-14_racing-club_almagro,almagro,Castillo,,en contra,https://www.rsssf.org/tablesa/arg01.html
 2001-04-14_racing-club_almagro,almagro,Contreras,,en contra,https://www.rsssf.org/tablesa/arg01.html
@@ -12277,6 +12298,8 @@ match_id,team_id,player,minute,kind,source_ref
 2003-11-01_tiro-federal_defensa-y-justicia,defensa-y-justicia,Nardi,,gol,https://www.rsssf.org/tablesa/arg2-04.html
 2003-11-01_tiro-federal_defensa-y-justicia,tiro-federal,García,,gol,https://www.rsssf.org/tablesa/arg2-04.html
 2003-11-01_tiro-federal_defensa-y-justicia,tiro-federal,Marinelli,,penal,https://www.rsssf.org/tablesa/arg2-04.html
+2003-11-01_union-santa-fe_gimnasia-concepcion-del-uruguay,gimnasia-concepcion-del-uruguay,Yacuzzi,,gol,https://www.rsssf.org/tablesa/arg2-04.html
+2003-11-01_union-santa-fe_gimnasia-concepcion-del-uruguay,union-santa-fe,Pereyra,,gol,https://www.rsssf.org/tablesa/arg2-04.html
 2003-11-02_colon_banfield,banfield,Bustos Montoya,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-02_colon_banfield,banfield,Cervera,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-02_gimnasia-la-plata_arsenal-sarandi,arsenal-sarandi,P. González,,gol,https://www.rsssf.org/tablesa/arg04.html
@@ -12320,6 +12343,10 @@ match_id,team_id,player,minute,kind,source_ref
 2003-11-08_nueva-chicago_talleres,nueva-chicago,Sanabria,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-08_nueva-chicago_talleres,nueva-chicago,Tilger,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-08_quilmes_velez-sarsfield,velez-sarsfield,Cubero,,gol,https://www.rsssf.org/tablesa/arg04.html
+2003-11-09_arsenal-sarandi_rosario-central,arsenal-sarandi,Gordillo,,gol,https://www.rsssf.org/tablesa/arg04.html
+2003-11-09_arsenal-sarandi_rosario-central,arsenal-sarandi,Gómez,,gol,https://www.rsssf.org/tablesa/arg04.html
+2003-11-09_arsenal-sarandi_rosario-central,arsenal-sarandi,Romero,,gol,https://www.rsssf.org/tablesa/arg04.html
+2003-11-09_arsenal-sarandi_rosario-central,rosario-central,Belloso,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-09_colon_san-lorenzo,colon,Carignano,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-09_colon_san-lorenzo,san-lorenzo,Montillo,,gol,https://www.rsssf.org/tablesa/arg04.html
 2003-11-09_estudiantes-de-la-plata_lanus,estudiantes-de-la-plata,Farías,,gol,https://www.rsssf.org/tablesa/arg04.html
@@ -17030,6 +17057,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-08-12_san-lorenzo_colon,san-lorenzo,Roberto Jiménez,,gol,https://www.rsssf.org/tablesa/arg07.html
 2006-08-12_san-lorenzo_colon,san-lorenzo,Roberto Jiménez,,gol,https://www.rsssf.org/tablesa/arg07.html
 2006-08-12_talleres_ben-hur,talleres,Damián Felicia,,gol,https://www.rsssf.org/tablesa/arg2-07.html
+2006-08-13_banfield_lanus,banfield,Josemir Lujambio,,penal,https://www.rsssf.org/tablesa/arg07.html
+2006-08-13_banfield_lanus,lanus,Claudio Graf,,gol,https://www.rsssf.org/tablesa/arg07.html
 2006-08-13_estudiantes-de-la-plata_gimnasia-jujuy,estudiantes-de-la-plata,José Luis Calderón,,gol,https://www.rsssf.org/tablesa/arg07.html
 2006-08-13_gimnasia-la-plata_quilmes,gimnasia-la-plata,Martín Cardetti,,gol,https://www.rsssf.org/tablesa/arg07.html
 2006-08-13_gimnasia-la-plata_quilmes,gimnasia-la-plata,Nicolás Cabrera,,gol,https://www.rsssf.org/tablesa/arg07.html
@@ -19455,6 +19484,10 @@ match_id,team_id,player,minute,kind,source_ref
 2009-02-28_newells-old-boys_colon,newells-old-boys,Juan Quiroga,,gol,https://www.rsssf.org/tablesa/arg09.html
 2009-02-28_racing-club_argentinos-juniors,argentinos-juniors,Nicolás Pavlovich,,gol,https://www.rsssf.org/tablesa/arg09.html
 2009-02-28_racing-club_argentinos-juniors,racing-club,Adrián Lucero,,gol,https://www.rsssf.org/tablesa/arg09.html
+2009-02-28_san-martin-tucuman_tigre,san-martin-tucuman,Marcelo Perugini,,gol,https://www.rsssf.org/tablesa/arg09.html
+2009-02-28_san-martin-tucuman_tigre,san-martin-tucuman,Marcelo Quinteros,,gol,https://www.rsssf.org/tablesa/arg09.html
+2009-02-28_san-martin-tucuman_tigre,tigre,Carlos Luna,,gol,https://www.rsssf.org/tablesa/arg09.html
+2009-02-28_san-martin-tucuman_tigre,tigre,Carlos Luna,,gol,https://www.rsssf.org/tablesa/arg09.html
 2009-02-28_velez-sarsfield_godoy-cruz,velez-sarsfield,Hernán López,,gol,https://www.rsssf.org/tablesa/arg09.html
 2009-02-28_velez-sarsfield_godoy-cruz,velez-sarsfield,Joaquín Larrivey,,gol,https://www.rsssf.org/tablesa/arg09.html
 2009-02-28_velez-sarsfield_godoy-cruz,velez-sarsfield,Maximiliano Moralez,,gol,https://www.rsssf.org/tablesa/arg09.html
