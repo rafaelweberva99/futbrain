@@ -4922,6 +4922,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-04-16_rosario-central_colon,rosario-central,Pablo Vitti,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2005-06_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-04-23_arsenal-sarandi_rosario-central,arsenal-sarandi,Víctor Píriz Alves,18,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2005-06_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-04-23_arsenal-sarandi_rosario-central,rosario-central,Cristian Villagra,59,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2005-06_del_Club_Atl%C3%A9tico_Rosario_Central
+2006-04-25_estudiantes-de-la-plata_goias-bra,estudiantes-de-la-plata,Diego Galván,80,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-04-25_estudiantes-de-la-plata_goias-bra,estudiantes-de-la-plata,José Luis Calderón,90+1,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-26_river-plate_corinthians-bra,corinthians-bra,Anderson Conceição Xavier,90,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-26_river-plate_corinthians-bra,corinthians-bra,Carlos Tévez,15,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-26_river-plate_corinthians-bra,river-plate,Ernesto Farías,25,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
@@ -4929,9 +4931,15 @@ match_id,team_id,player,minute,kind,source_ref
 2006-04-26_river-plate_corinthians-bra,river-plate,Paulo Ferrari,30,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-27_newells-old-boys_velez-sarsfield,newells-old-boys,Ignacio Scocco,53,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-27_newells-old-boys_velez-sarsfield,newells-old-boys,Nicolás Spolli,32,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-04-27_newells-old-boys_velez-sarsfield,velez-sarsfield,Leandro Somoza,51,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-04-27_newells-old-boys_velez-sarsfield,velez-sarsfield,Leandro Somoza,66,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-04-27_newells-old-boys_velez-sarsfield,velez-sarsfield,Mauro Zárate,16,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-04-27_newells-old-boys_velez-sarsfield,velez-sarsfield,Sebastián Ereros,52,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-04-30_rosario-central_velez-sarsfield,rosario-central,Marco Ruben,42,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2005-06_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-05-03_velez-sarsfield_newells-old-boys,newells-old-boys,Hugo Colace,84,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-05-03_velez-sarsfield_newells-old-boys,newells-old-boys,Ignacio Scocco,53,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-05-03_velez-sarsfield_newells-old-boys,velez-sarsfield,Darío Ocampo,90+2,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-05-03_velez-sarsfield_newells-old-boys,velez-sarsfield,Leandro Somoza,76,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-05-04_corinthians-bra_river-plate,corinthians-bra,Nilmar,39,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-05-04_goias-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,José Luis Calderón,76,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-05-04_goias-bra_estudiantes-de-la-plata,goias-bra,Cícero Vítor dos Santos Júnior,51,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
@@ -4965,6 +4973,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-07-18_libertad-par_river-plate,libertad-par,Sergio Aquino,40,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-07-18_libertad-par_river-plate,river-plate,Ernesto Farías,76,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-07-19_sao-paulo-bra_estudiantes-de-la-plata,sao-paulo-bra,Edcarlos Conceição Santos,44,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-07-20_velez-sarsfield_guadalajara-mex,guadalajara-mex,Adolfo Bautista,73,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
+2006-07-20_velez-sarsfield_guadalajara-mex,guadalajara-mex,Ramón Morales,27,penal,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-07-20_velez-sarsfield_guadalajara-mex,velez-sarsfield,Pablo Batalla,82,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2006
 2006-08-06_belgrano_rosario-central,belgrano,Jorge Cervera,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-12_rosario-central_boca-juniors,boca-juniors,Daniel Alberto Díaz,83,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -4973,6 +4983,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-08-18_banfield_rosario-central,banfield,Juan Manuel Azconzábal,60,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-18_banfield_rosario-central,rosario-central,Kily González,81,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-22_san-lorenzo_banfield,banfield,Angel Morales,78,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
+2006-08-22_san-lorenzo_banfield,san-lorenzo,Hernán Adrián González,33,penal,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
+2006-08-22_san-lorenzo_banfield,san-lorenzo,Roberto Jiménez,24,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2006
 2006-08-25_lanus_rosario-central,lanus,Claudio Graf,93,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-25_lanus_rosario-central,rosario-central,Leonardo Borzani,95,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-08-25_lanus_rosario-central,rosario-central,Marco Ruben,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5019,6 +5031,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-10-11_santos-bra_san-lorenzo,santos-bra,Wellington Paulista,37,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-12_athletico-paranaense-bra_river-plate,athletico-paranaense-bra,Jancarlos de Oliveira Barros,40,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-12_athletico-paranaense-bra_river-plate,athletico-paranaense-bra,Jancarlos de Oliveira Barros,77,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-12_athletico-paranaense-bra_river-plate,river-plate,Danilo Gerlo,79,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-12_athletico-paranaense-bra_river-plate,river-plate,Marcelo Gallardo,50,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-12_boca-juniors_nacional-uru,boca-juniors,Nicolás Bertolo,84,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-12_boca-juniors_nacional-uru,boca-juniors,Rodrigo Palacio,55,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-12_boca-juniors_nacional-uru,nacional-uru,Diego Perrone,15,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
@@ -5028,10 +5042,10 @@ match_id,team_id,player,minute,kind,source_ref
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Christian Giménez,79,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Juan Carlos Cacho,16,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-18_lanus_pachuca-mex,pachuca-mex,Juan Carlos Cacho,86,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
-2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,46,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
-2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
-2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,75,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
-2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Matías Fernández,23,penal,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,47,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,66,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Humberto Suazo,75,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-19_colo-colo-chi_gimnasia-la-plata,colo-colo-chi,Matías Fernández,24,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-19_colo-colo-chi_gimnasia-la-plata,gimnasia-la-plata,Matías Escobar,38,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-22_river-plate_rosario-central,river-plate,Marcelo Gallardo,33,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-22_river-plate_rosario-central,river-plate,Radamel Falcao García,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5039,8 +5053,8 @@ match_id,team_id,player,minute,kind,source_ref
 2006-10-25_san-lorenzo_toluca-mex,san-lorenzo,Andrés Silvera,56,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-25_san-lorenzo_toluca-mex,san-lorenzo,Pablo Quatrocchi,17,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-25_san-lorenzo_toluca-mex,toluca-mex,Bruno Marioni,74,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
-2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Gonzalo Fierro,79,gol,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
-2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Humberto Suazo,48,penal,https://es.wikipedia.org/wiki/Anexo%3ACuartos_de_final_de_la_Copa_Sudamericana_2006
+2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Gonzalo Fierro,79,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
+2006-10-26_gimnasia-la-plata_colo-colo-chi,colo-colo-chi,Humberto Suazo,48,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2006
 2006-10-29_rosario-central_newells-old-boys,newells-old-boys,Carlos Araujo,48,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-29_rosario-central_newells-old-boys,rosario-central,Eduardo Coudet,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
 2006-10-29_rosario-central_newells-old-boys,rosario-central,Kily González,79,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2006-07_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5535,6 +5549,10 @@ match_id,team_id,player,minute,kind,source_ref
 2008-08-13_arsenal-sarandi_boca-juniors,boca-juniors,Sebastián Battaglia,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-17_river-plate_rosario-central,river-plate,Andrés Lorenzo Ríos,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-08-17_river-plate_rosario-central,river-plate,Eduardo Tuzzio,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
+2008-08-19_arsenal-sarandi_motagua-hon,arsenal-sarandi,Facundo Sava,80,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-19_arsenal-sarandi_motagua-hon,arsenal-sarandi,Josimar Mosquera,76,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-19_arsenal-sarandi_motagua-hon,arsenal-sarandi,Luciano Leguizamon,41,penal,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-08-19_arsenal-sarandi_motagua-hon,arsenal-sarandi,Luciano Leguizamon,72,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-08-20_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Gastón Fernández,9,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-08-20_estudiantes-de-la-plata_independiente,estudiantes-de-la-plata,Juan Manuel Salgueiro,87,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-08-20_estudiantes-de-la-plata_independiente,independiente,Leonel Nuñez,48,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
@@ -5545,6 +5563,8 @@ match_id,team_id,player,minute,kind,source_ref
 2008-08-27_boca-juniors_arsenal-sarandi,arsenal-sarandi,Sebastián Carrera,58,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-27_boca-juniors_arsenal-sarandi,boca-juniors,Cristian Campestrini,90+1,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
 2008-08-27_boca-juniors_arsenal-sarandi,boca-juniors,Rodrigo Palacio,6,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-09-04_motagua-hon_arsenal-sarandi,arsenal-sarandi,Alejandro Darío Gómez,26,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
+2008-09-04_motagua-hon_arsenal-sarandi,arsenal-sarandi,Facundo Coria,78,penal,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-09-04_motagua-hon_arsenal-sarandi,motagua-hon,Jocimar Nascimento,15,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2008
 2008-09-13_san-lorenzo_rosario-central,rosario-central,Alexis Danelón,12,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-09-13_san-lorenzo_rosario-central,san-lorenzo,Hernán Adrián González,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5572,7 +5592,7 @@ match_id,team_id,player,minute,kind,source_ref
 2008-09-26_rosario-central_san-martin-tucuman,san-martin-tucuman,Nicolás Víctor Herrera,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-10-01_argentinos-juniors_san-luis-mex,argentinos-juniors,Gabriel Hauche,59,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-01_argentinos-juniors_san-luis-mex,argentinos-juniors,Nicolás Pavlovich,50,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
-2008-10-01_liga-de-quito-ecu_boca-juniors,boca-juniors,Jesús Dátolo,29,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-10-01_liga-de-quito-ecu_boca-juniors,boca-juniors,Jesús Dátolo,29,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-01_liga-de-quito-ecu_boca-juniors,liga-de-quito-ecu,Agustín Delgado Chalá,71,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-02_river-plate_defensor-sporting-uru,defensor-sporting-uru,Maximiliano Pérez,90,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-02_river-plate_defensor-sporting-uru,river-plate,Diego Barrado,74,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
@@ -5590,6 +5610,7 @@ match_id,team_id,player,minute,kind,source_ref
 2008-10-22_palmeiras-bra_argentinos-juniors,argentinos-juniors,Sergio Daniel Escudero,65,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-22_river-plate_guadalajara-mex,guadalajara-mex,Marco Fabián de la Mora,82,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-22_river-plate_guadalajara-mex,guadalajara-mex,Omar Arellano,44,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-10-22_river-plate_guadalajara-mex,river-plate,Sebastián Abreu,90,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-10-26_boca-juniors_rosario-central,boca-juniors,Lucas Viatri,7,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-10-26_boca-juniors_rosario-central,boca-juniors,Nicolás Gaitán,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-10-26_boca-juniors_rosario-central,rosario-central,Emilio Zelaya,58,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5599,9 +5620,11 @@ match_id,team_id,player,minute,kind,source_ref
 2008-11-02_newells-old-boys_rosario-central,newells-old-boys,Rolando Schiavi,21,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-11-05_argentinos-juniors_palmeiras-bra,argentinos-juniors,Andrés Scotti,9,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-05_argentinos-juniors_palmeiras-bra,argentinos-juniors,Nicolás Pavlovich,17,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-05_botafogo-bra_estudiantes-de-la-plata,botafogo-bra,André Luis Garcia,65,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
+2008-11-05_botafogo-bra_estudiantes-de-la-plata,botafogo-bra,Lúcio Flávio dos Santos,57,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-05_botafogo-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Juan Manuel Salgueiro,34,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-05_botafogo-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Marcos Angeleri,4,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
-2008-11-06_boca-juniors_internacional-bra,boca-juniors,Juan Román Riquelme,56,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Boca_Juniors
+2008-11-06_boca-juniors_internacional-bra,boca-juniors,Juan Román Riquelme,56,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-06_boca-juniors_internacional-bra,internacional-bra,Alex Raphael Meschini,71,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-06_boca-juniors_internacional-bra,internacional-bra,Márcio Rodrigues,47,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-11-06_guadalajara-mex_river-plate,guadalajara-mex,Alberto Medina,64,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
@@ -5619,7 +5642,7 @@ match_id,team_id,player,minute,kind,source_ref
 2008-11-22_rosario-central_independiente,independiente,Damián Ledesma,43,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-11-22_rosario-central_independiente,independiente,Leonel Ríos,91,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
 2008-11-22_rosario-central_independiente,rosario-central,Milton Caraglio,10,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
-2008-11-26_estudiantes-de-la-plata_internacional-bra,internacional-bra,Alex Raphael Meschini,34,penal,https://en.wikipedia.org/wiki/2008_Copa_Sudamericana_finals
+2008-11-26_estudiantes-de-la-plata_internacional-bra,internacional-bra,Alex Raphael Meschini,34,penal,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-12-03_internacional-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Agustín Alayes,66,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-12-03_internacional-bra_estudiantes-de-la-plata,internacional-bra,Nilmar,115,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2008
 2008-12-07_rosario-central_tigre,rosario-central,Ezequiel González,11,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2008-09_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -8146,6 +8169,9 @@ match_id,team_id,player,minute,kind,source_ref
 2012-02-02_boca-juniors_ramon-santamarina,boca-juniors,Facundo Roncaglia,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2011-12_del_Club_Atl%C3%A9tico_Boca_Juniors
 2012-02-02_boca-juniors_ramon-santamarina,ramon-santamarina,Martín Michel,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2011-12_del_Club_Atl%C3%A9tico_Boca_Juniors
 2012-02-02_rosario-central_guillermo-brown,rosario-central,Julio Mozzo,78,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2011-12_del_Club_Atl%C3%A9tico_Rosario_Central
+2012-02-04_estudiantes-de-la-plata_banfield,banfield,Hernán Rodrigo López,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2011_%28Argentina%29_-_Resultados
+2012-02-04_estudiantes-de-la-plata_banfield,estudiantes-de-la-plata,Gabriel Mercado,86,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2011_%28Argentina%29_-_Resultados
+2012-02-04_estudiantes-de-la-plata_banfield,estudiantes-de-la-plata,Mauro Boselli,65,gol,https://es.wikipedia.org/wiki/Anexo%3ATorneo_Apertura_2011_%28Argentina%29_-_Resultados
 2012-02-05_almirante-brown_river-plate,almirante-brown,Daniel Vega,24,gol,https://en.wikipedia.org/wiki/2011%E2%80%9312_Club_Atl%C3%A9tico_River_Plate_season
 2012-02-05_almirante-brown_river-plate,river-plate,Fernando Cavenaghi,13,gol,https://en.wikipedia.org/wiki/2011%E2%80%9312_Club_Atl%C3%A9tico_River_Plate_season
 2012-02-06_rosario-central_desamparados,desamparados,Nahuel Valentini,90,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2011-12_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -11171,8 +11197,8 @@ match_id,team_id,player,minute,kind,source_ref
 2014-04-30_san-martin-san-juan_cipolletti,san-martin-san-juan,Salas,89,gol,https://en.wikipedia.org/wiki/2013%E2%80%9314_Copa_Argentina
 2014-04-30_union-espanola-chi_arsenal-sarandi,arsenal-sarandi,Diego Braghieri,66,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2014
 2014-05-02_quilmes_argentinos-juniors,quilmes,Gonzalo Matías Ríos,2,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014
-2014-05-03_colon_estudiantes-de-la-plata,estudiantes-de-la-plata,Guido Carrillo,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Col%C3%B3n
-2014-05-03_colon_estudiantes-de-la-plata,estudiantes-de-la-plata,Leonardo Jara,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2014-05-03_colon_estudiantes-de-la-plata,estudiantes-de-la-plata,Franco Jara,41,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014
+2014-05-03_colon_estudiantes-de-la-plata,estudiantes-de-la-plata,Guido Carrillo,52,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014
 2014-05-03_godoy-cruz_velez-sarsfield,godoy-cruz,José Luis Fernández,9,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
 2014-05-03_godoy-cruz_velez-sarsfield,velez-sarsfield,Cardozo,80,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
 2014-05-03_san-lorenzo_atletico-rafaela,san-lorenzo,Facundo Quignon,66,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014

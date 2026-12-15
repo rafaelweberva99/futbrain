@@ -24,11 +24,17 @@ match_id,team_id,player,minute,kind,source_ref
 2010-11-07_banfield_velez-sarsfield,velez-sarsfield,Alvaro Pereira,5,gol,promiedos:bchbbj
 2010-11-07_banfield_velez-sarsfield,velez-sarsfield,Gilberto Martinez Vidal,22,gol,promiedos:bchbbj
 2010-11-07_banfield_velez-sarsfield,velez-sarsfield,Cristaldo,72,gol,promiedos:bchbbj
+2010-11-25_independiente_liga-de-quito-ecu,independiente,Faarre,27,gol,promiedos:bddbai
+2010-11-25_independiente_liga-de-quito-ecu,independiente,Hrnan Fardsz,46,gol,promiedos:bddbai
+2010-11-25_independiente_liga-de-quito-ecu,liga-de-quito-ecu,Joan Sallggeeuurew,45,gol,promiedos:bddbai
 2010-10-16_all-boys_independiente,independiente,Facundo Manuel Carlos Parra,45,gol,promiedos:bddbbh
 2010-10-09_huracan_all-boys,huracan,Dario Soplan,90,gol,promiedos:bddbbi
 2010-09-19_all-boys_estudiantes-de-la-plata,estudiantes-de-la-plata,Rodrigo Brana,45,gol,promiedos:bddbcb
 2010-09-04_all-boys_olimpo,all-boys,Garc?a Mat?as P?rez,38,gol,promiedos:bddbcd
 2010-08-15_all-boys_velez-sarsfield,all-boys,Fernando Sanchez,78,gol,promiedos:bddbcg
+2010-11-30_velez-sarsfield_tigre,velez-sarsfield,Sebastian Silva,11,gol,promiedos:bddbjf
+2010-11-30_velez-sarsfield_tigre,velez-sarsfield,Jackson Martínez,62,penal,promiedos:bddbjf
+2010-11-30_velez-sarsfield_tigre,tigre,Diego Rafael Castano,90,gol,promiedos:bddbjf
 2010-11-20_deportivo-merlo_independiente-rivadavia,independiente-rivadavia,Salmeron,9,penal,promiedos:bddcdj
 2010-11-20_deportivo-merlo_independiente-rivadavia,independiente-rivadavia,Luis Salmeron,90,gol,promiedos:bddcdj
 2010-11-20_ferro-carril-oeste_boca-unidos,boca-unidos,Cristian Nunez,56,gol,promiedos:bddcea
@@ -70,6 +76,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Walter Montillo,40,gol,promiedos:bfdjhc
 2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Walter Montillo,60,gol,promiedos:bfdjhc
 2011-02-16_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Ricardo Maciel Monteiro Wallyson,83,gol,promiedos:bfdjhc
+2011-02-10_ferro-carril-oeste_gimnasia-jujuy,ferro-carril-oeste,Salvatierra,30,gol,promiedos:bffaaf
 2011-02-11_atletico-rafaela_defensa-y-justicia,atletico-rafaela,Gonzales,31,gol,promiedos:bffacg
 2011-02-11_atletico-rafaela_defensa-y-justicia,atletico-rafaela,Nicolas Castro,52,gol,promiedos:bffacg
 2011-02-11_rosario-central_almirante-brown,almirante-brown,Daniel Bazan Vera,49,gol,promiedos:bffach
@@ -91,6 +98,14 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Paul Vicente Ambrosi Zambrano,11,gol,promiedos:bfheai
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Luis Alberto Bolanos Leon,53,gol,promiedos:bfheai
 2011-03-03_liga-de-quito-ecu_independiente,liga-de-quito-ecu,Patricio Urrutia,79,gol,promiedos:bfheai
+2011-03-06_banfield_lanus,banfield,Enrique Bologna,11,penal,promiedos:bfibgg
+2011-03-06_banfield_lanus,banfield,Jorge Achucarro,89,gol,promiedos:bfibgg
+2011-03-06_banfield_lanus,lanus,Mario Regueiro,90,gol,promiedos:bfibgg
+2011-03-06_godoy-cruz_colon,godoy-cruz,Emir Faccioli,26,gol,promiedos:bfibgh
+2011-03-06_godoy-cruz_colon,godoy-cruz,Diego Nicolas Villar,66,gol,promiedos:bfibgh
+2011-03-06_godoy-cruz_colon,colon,Lucas Acosta,24,gol,promiedos:bfibgh
+2011-03-06_godoy-cruz_colon,colon,Julio Comesaña,39,gol,promiedos:bfibgh
+2011-03-06_godoy-cruz_colon,colon,Julio Comesaña,87,gol,promiedos:bfibgh
 2011-02-24_atletico-rafaela_san-martin-san-juan,san-martin-san-juan,Poggi,81,gol,promiedos:bfibif
 2011-02-27_boca-unidos_tiro-federal,boca-unidos,Leonardo Baroni,76,gol,promiedos:bfibig
 2011-02-26_deportivo-merlo_aldosivi,aldosivi,Enrique Seccafien,28,gol,promiedos:bfibij
@@ -130,9 +145,19 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Hernan Rodrigo Lopez,59,gol,promiedos:bgabei
 2011-03-17_estudiantes-de-la-plata_guarani-par,estudiantes-de-la-plata,Leandro Gonzalez,82,gol,promiedos:bgabei
 2011-03-17_estudiantes-de-la-plata_guarani-par,guarani-par,Julian Alfonso Benitez,80,gol,promiedos:bgabei
+2011-03-21_banfield_huracan,banfield,Jonathan David Gomez,21,gol,promiedos:bgbbcf
+2011-03-21_banfield_huracan,banfield,Cristian Garc?a,22,gol,promiedos:bgbbcf
+2011-03-21_banfield_huracan,huracan,Rolando David Zarate,35,gol,promiedos:bgbbcf
+2011-03-21_banfield_huracan,huracan,Javier Campora,86,gol,promiedos:bgbbcf
 2011-03-24_velez-sarsfield_union-espanola-chi,velez-sarsfield,Emiliano Papa,24,gol,promiedos:bgbfcc
 2011-03-24_velez-sarsfield_union-espanola-chi,velez-sarsfield,Sebastian Silva,69,gol,promiedos:bgbfcc
 2011-03-24_velez-sarsfield_union-espanola-chi,union-espanola-chi,Leandro Delgado,35,gol,promiedos:bgbfcc
+2011-03-27_tigre_godoy-cruz,tigre,Denis Stracqualursi,62,gol,promiedos:bgcaaf
+2011-03-27_tigre_godoy-cruz,tigre,Denis Stracqualursi,90,gol,promiedos:bgcaaf
+2011-03-27_tigre_godoy-cruz,godoy-cruz,Mariano Martin Donda,27,gol,promiedos:bgcaaf
+2011-03-27_tigre_godoy-cruz,godoy-cruz,Alvaro Navarro,45,gol,promiedos:bgcaaf
+2011-03-27_independiente_banfield,independiente,Eduardo Nicolas Tuzzio,8,gol,promiedos:bgcaaj
+2011-03-27_independiente_banfield,banfield,Cristian Garc?a,42,gol,promiedos:bgcaaj
 2011-03-19_rosario-central_atletico-rafaela,atletico-rafaela,Nicolas Castro,75,gol,promiedos:bgcaeg
 2011-03-27_velez-sarsfield_arsenal-sarandi,velez-sarsfield,Sebastian Silva,25,penal,promiedos:bgcbfh
 2011-03-27_velez-sarsfield_arsenal-sarandi,velez-sarsfield,Ricardo Alvarez,35,gol,promiedos:bgcbfh
@@ -144,6 +169,8 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-20_defensa-y-justicia_independiente-rivadavia,defensa-y-justicia,Emiliano Romero,69,gol,promiedos:bgcbgf
 2011-03-20_defensa-y-justicia_independiente-rivadavia,independiente-rivadavia,Mauricio,16,gol,promiedos:bgcbgf
 2011-03-20_defensa-y-justicia_independiente-rivadavia,independiente-rivadavia,Javier Velaquez,63,gol,promiedos:bgcbgf
+2011-03-26_huracan_gimnasia-la-plata,huracan,Rodrigo Andres Battaglia,8,gol,promiedos:bgcbjc
+2011-03-26_huracan_gimnasia-la-plata,huracan,Javier Campora,17,gol,promiedos:bgcbjc
 2011-03-31_penarol-uru_godoy-cruz,penarol-uru,Juan Manuel Olivera,43,gol,promiedos:bgcfjb
 2011-03-31_penarol-uru_godoy-cruz,penarol-uru,Andres Nicolas Freitas,71,gol,promiedos:bgcfjb
 2011-04-05_independiente_liga-de-quito-ecu,independiente,Leonel Nunez,25,penal,promiedos:bgdifi
@@ -172,6 +199,21 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Thiago Ribeiro,11,gol,promiedos:bgfcaj
 2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Ricardo Maciel Monteiro Wallyson,45,gol,promiedos:bgfcaj
 2011-04-13_estudiantes-de-la-plata_cruzeiro-bra,cruzeiro-bra,Gilberto,83,gol,promiedos:bgfcaj
+2011-04-16_godoy-cruz_argentinos-juniors,godoy-cruz,Diego Nicolas Villar,3,gol,promiedos:bgfhbj
+2011-04-16_racing-club_independiente,racing-club,Gabriel Hauche,45,gol,promiedos:bgfhca
+2011-04-16_racing-club_independiente,racing-club,Teofilo Gutierrez,86,gol,promiedos:bgfhca
+2011-04-17_olimpo_estudiantes-de-la-plata,olimpo,Diego Galvan,30,penal,promiedos:bggacb
+2011-04-17_olimpo_estudiantes-de-la-plata,olimpo,Nestor Bareiro,64,gol,promiedos:bggacb
+2011-04-17_olimpo_estudiantes-de-la-plata,estudiantes-de-la-plata,Mosset,54,en contra,promiedos:bggacb
+2011-04-17_olimpo_estudiantes-de-la-plata,estudiantes-de-la-plata,Federico Fernandez,58,gol,promiedos:bggacb
+2011-04-17_boca-juniors_tigre,boca-juniors,Nicolas Carlos Colazo,43,gol,promiedos:bggace
+2011-04-17_boca-juniors_tigre,boca-juniors,Juan Roman Riquelme,45,gol,promiedos:bggace
+2011-04-17_boca-juniors_tigre,boca-juniors,Clemente Rodriguez,77,gol,promiedos:bggace
+2011-04-17_boca-juniors_tigre,tigre,Denis Stracqualursi,21,gol,promiedos:bggace
+2011-04-17_boca-juniors_tigre,tigre,Denis Stracqualursi,35,gol,promiedos:bggace
+2011-04-17_boca-juniors_tigre,tigre,Denis Stracqualursi,69,penal,promiedos:bggace
+2011-04-17_colon_velez-sarsfield,colon,Fabianesi Ivan Moreno,67,gol,promiedos:bggadg
+2011-04-17_colon_velez-sarsfield,velez-sarsfield,Victor Zapata,90,gol,promiedos:bggadg
 2011-04-09_deportivo-merlo_rosario-central,deportivo-merlo,Pablo Rodriguez,45,gol,promiedos:bggaeh
 2011-04-09_chacarita-juniors_san-martin-tucuman,chacarita-juniors,Jorge Serrgo,13,gol,promiedos:bggaej
 2011-04-09_chacarita-juniors_san-martin-tucuman,san-martin-tucuman,Miguel Fernandez,90,gol,promiedos:bggaej
@@ -181,6 +223,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-09_tiro-federal_aldosivi,aldosivi,Felipe Caicedo,83,gol,promiedos:bggafb
 2011-04-09_ferro-carril-oeste_atletico-rafaela,ferro-carril-oeste,Jonathan Philippe,58,penal,promiedos:bggafc
 2011-04-09_ferro-carril-oeste_atletico-rafaela,ferro-carril-oeste,Jorge Pereyra Diaz,83,gol,promiedos:bggafc
+2011-04-18_banfield_arsenal-sarandi,banfield,Facundo Ferreyra,64,gol,promiedos:bggbgg
 2011-04-09_boca-unidos_san-martin-san-juan,boca-unidos,Aldo Visconti,33,gol,promiedos:bggbjc
 2011-04-09_boca-unidos_san-martin-san-juan,san-martin-san-juan,Gaston Caprari,13,gol,promiedos:bggbjc
 2011-04-10_instituto_almirante-brown,instituto,Martin Zapat,27,gol,promiedos:bggbjd
@@ -194,6 +237,9 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Fred,40,gol,promiedos:bggdjb
 2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Martiniano de Miranda Rafael Moura,69,gol,promiedos:bggdjb
 2011-04-20_argentinos-juniors_fluminense-bra,fluminense-bra,Fred,89,penal,promiedos:bggdjb
+2011-04-24_arsenal-sarandi_gimnasia-la-plata,arsenal-sarandi,Mauro Ivan Obolo,32,gol,promiedos:bghagj
+2011-04-24_arsenal-sarandi_gimnasia-la-plata,gimnasia-la-plata,Schelotto Guillermo Barros,66,gol,promiedos:bghagj
+2011-04-24_tigre_san-lorenzo,tigre,Jonathan Ferrari,5,en contra,promiedos:bghahb
 2011-04-16_defensa-y-justicia_tiro-federal,defensa-y-justicia,אלבס,29,gol,promiedos:bghahj
 2011-04-16_defensa-y-justicia_tiro-federal,defensa-y-justicia,Marcelo Diaz,32,gol,promiedos:bghahj
 2011-04-16_defensa-y-justicia_tiro-federal,defensa-y-justicia,Piriz,65,gol,promiedos:bghahj
@@ -240,6 +286,18 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-30_san-martin-tucuman_instituto,instituto,Martin Zapata,12,penal,promiedos:bgjcji
 2011-04-30_san-martin-tucuman_instituto,instituto,Rebola,59,gol,promiedos:bgjcji
 2011-04-30_san-martin-tucuman_instituto,instituto,Lazaro,89,penal,promiedos:bgjcji
+2011-05-15_estudiantes-de-la-plata_tigre,estudiantes-de-la-plata,Gaston Fernandez,45,gol,promiedos:bhafff
+2011-05-15_estudiantes-de-la-plata_tigre,estudiantes-de-la-plata,Enzo Pérez,59,gol,promiedos:bhafff
+2011-05-15_estudiantes-de-la-plata_tigre,tigre,Ramiro Emiliano Leone,49,gol,promiedos:bhafff
+2011-05-15_estudiantes-de-la-plata_tigre,tigre,Mariano Raul Echeverria,74,gol,promiedos:bhafff
+2011-05-15_lanus_velez-sarsfield,lanus,Santiago Abel Hoyos,15,gol,promiedos:bhaffg
+2011-05-15_lanus_velez-sarsfield,lanus,Diego Valeri,39,gol,promiedos:bhaffg
+2011-05-15_lanus_velez-sarsfield,lanus,Silvio Romero,51,gol,promiedos:bhaffg
+2011-05-15_lanus_velez-sarsfield,velez-sarsfield,Arturo David Ramrez Torres,4,gol,promiedos:bhaffg
+2011-05-15_lanus_velez-sarsfield,velez-sarsfield,Arturo David Ramrez Torres,28,gol,promiedos:bhaffg
+2011-05-15_olimpo_independiente,olimpo,Julio Ceasr Furch,90,gol,promiedos:bhaffh
+2011-05-15_olimpo_independiente,independiente,Facundo Manuel Carlos Parra,50,gol,promiedos:bhaffh
+2011-05-15_olimpo_independiente,independiente,Patricio Rodriguez,87,gol,promiedos:bhaffh
 2011-05-07_deportivo-merlo_patronato,deportivo-merlo,Daniel Delgado,14,gol,promiedos:bhafgg
 2011-05-07_deportivo-merlo_patronato,patronato,Gabriel Roth,72,gol,promiedos:bhafgg
 2011-05-07_union-santa-fe_san-martin-san-juan,union-santa-fe,Matias Quiroga,60,gol,promiedos:bhafgj
@@ -269,6 +327,11 @@ match_id,team_id,player,minute,kind,source_ref
 2011-05-21_independiente-rivadavia_deportivo-merlo,deportivo-merlo,Roberto Tucker,3,gol,promiedos:bhcebi
 2011-05-21_aldosivi_san-martin-san-juan,aldosivi,Matias Gigli,43,gol,promiedos:bhcebj
 2011-05-21_aldosivi_san-martin-san-juan,aldosivi,Nahuel Roselli,72,gol,promiedos:bhcebj
+2011-05-26_patronato_almirante-brown,almirante-brown,Daniel Vega,82,gol,promiedos:bhdbbb
+2011-06-05_quilmes_boca-juniors,quilmes,Matias Caruzzo,26,en contra,promiedos:bhdbdc
+2011-06-05_quilmes_boca-juniors,quilmes,Danilo Telmo Gerlo,42,gol,promiedos:bhdbdc
+2011-06-05_quilmes_boca-juniors,boca-juniors,Martin Palermo,62,gol,promiedos:bhdbdc
+2011-06-05_quilmes_boca-juniors,boca-juniors,Cristian Chavez,66,gol,promiedos:bhdbdc
 2011-05-28_deportivo-merlo_boca-unidos,deportivo-merlo,Lopez,21,gol,promiedos:bhdbea
 2011-05-28_deportivo-merlo_boca-unidos,deportivo-merlo,Minici,23,gol,promiedos:bhdbea
 2011-05-28_deportivo-merlo_boca-unidos,boca-unidos,Aldo Visconti,11,gol,promiedos:bhdbea
@@ -290,6 +353,11 @@ match_id,team_id,player,minute,kind,source_ref
 2011-06-04_independiente-rivadavia_patronato,independiente-rivadavia,Diego Caballero,19,gol,promiedos:bhdgbi
 2011-06-04_independiente-rivadavia_patronato,independiente-rivadavia,Gonzalo Bazan,74,gol,promiedos:bhdgbi
 2011-06-04_independiente-rivadavia_patronato,independiente-rivadavia,Alfio Lorenzo,84,gol,promiedos:bhdgbi
+2011-06-13_racing-club_godoy-cruz,racing-club,Teofilo Gutierrez,1,gol,promiedos:bhdggb
+2011-06-13_racing-club_godoy-cruz,racing-club,Teofilo Gutierrez,27,gol,promiedos:bhdggb
+2011-06-13_racing-club_godoy-cruz,godoy-cruz,Mariano Martin Donda,45,gol,promiedos:bhdggb
+2011-06-13_racing-club_godoy-cruz,godoy-cruz,Ruben Dario Ramirez,54,gol,promiedos:bhdggb
+2011-06-13_racing-club_godoy-cruz,godoy-cruz,Mariano Martin Donda,90,penal,promiedos:bhdggb
 2011-06-04_union-santa-fe_atletico-rafaela,atletico-rafaela,Lucas Bovaglio,23,penal,promiedos:bhdgha
 2011-06-05_gimnasia-jujuy_rosario-central,gimnasia-jujuy,Jorge Luis Luna,2,penal,promiedos:bhdghb
 2011-06-05_gimnasia-jujuy_rosario-central,gimnasia-jujuy,Walter Zunino,13,gol,promiedos:bhdghb
@@ -312,6 +380,29 @@ match_id,team_id,player,minute,kind,source_ref
 2011-06-11_independiente-rivadavia_boca-unidos,boca-unidos,Hugo Prieto,80,gol,promiedos:bheaea
 2011-06-11_san-martin-tucuman_defensa-y-justicia,defensa-y-justicia,Emiliano Romero,13,penal,promiedos:bheaeb
 2011-06-11_san-martin-tucuman_defensa-y-justicia,defensa-y-justicia,Victor Piriz Alves,50,gol,promiedos:bheaeb
+2011-06-18_argentinos-juniors_tigre,argentinos-juniors,Nicolas Blandi,21,gol,promiedos:bhechd
+2011-06-18_argentinos-juniors_tigre,tigre,Roman Martinez,28,gol,promiedos:bhechd
+2011-06-19_arsenal-sarandi_estudiantes-de-la-plata,arsenal-sarandi,Obolo,74,gol,promiedos:bheche
+2011-06-19_banfield_san-lorenzo,banfield,Gustavo Toledo,32,gol,promiedos:bhechf
+2011-06-19_banfield_san-lorenzo,san-lorenzo,Cesar Adrian Lamanna,89,gol,promiedos:bhechf
+2011-06-18_gimnasia-la-plata_boca-juniors,gimnasia-la-plata,Claudio Graf,9,gol,promiedos:bhechg
+2011-06-18_gimnasia-la-plata_boca-juniors,gimnasia-la-plata,Schelotto Guillermo Barros,13,penal,promiedos:bhechg
+2011-06-18_gimnasia-la-plata_boca-juniors,boca-juniors,Cristian Ariel Cellay,32,gol,promiedos:bhechg
+2011-06-18_gimnasia-la-plata_boca-juniors,boca-juniors,Cristian Ariel Cellay,90,gol,promiedos:bhechg
+2011-06-18_godoy-cruz_all-boys,godoy-cruz,Nicolas Sanchez,51,gol,promiedos:bhechh
+2011-06-18_independiente_huracan,independiente,Facundo Manuel Carlos Parra,15,gol,promiedos:bhechi
+2011-06-18_independiente_huracan,independiente,Andres Nestor Silvera,31,gol,promiedos:bhechi
+2011-06-18_independiente_huracan,independiente,Patricio Rodriguez,51,gol,promiedos:bhechi
+2011-06-18_independiente_huracan,independiente,Patricio Rodriguez,71,gol,promiedos:bhechi
+2011-06-18_independiente_huracan,independiente,Leonel Nunez,89,gol,promiedos:bhechi
+2011-06-18_independiente_huracan,huracan,Javier Campora,79,penal,promiedos:bhechi
+2011-06-19_newells-old-boys_colon,newells-old-boys,Mauricio Ezequiel Sperdutti,88,gol,promiedos:bhechj
+2011-06-18_quilmes_olimpo,olimpo,Martin Rolle,8,gol,promiedos:bhecia
+2011-06-19_velez-sarsfield_racing-club,velez-sarsfield,Victor Zapata,15,gol,promiedos:bhecic
+2011-06-19_velez-sarsfield_racing-club,velez-sarsfield,Augusto Matias Fernandez,18,gol,promiedos:bhecic
+2011-06-19_velez-sarsfield_racing-club,racing-club,Gabriel Hauche,9,gol,promiedos:bhecic
+2011-06-13_rosario-central_aldosivi,aldosivi,Martin Cabrera,32,gol,promiedos:bhedjb
+2011-06-13_rosario-central_aldosivi,aldosivi,Diego Martinez,90,gol,promiedos:bhedjb
 2011-06-18_instituto_independiente-rivadavia,instituto,Marcelo Bergese,31,gol,promiedos:bhehae
 2011-06-19_boca-unidos_patronato,boca-unidos,Aldo Visconti,9,gol,promiedos:bhehaf
 2011-06-18_union-santa-fe_ferro-carril-oeste,union-santa-fe,Jorge Velazquez,51,gol,promiedos:bhehga
@@ -28001,6 +28092,9 @@ match_id,team_id,player,minute,kind,source_ref
 2011-02-26_rosario-central_belgrano,rosario-central,Martin Rivero,39,gol,promiedos:bfibjd
 2011-02-26_rosario-central_belgrano,rosario-central,Martin Rivero,51,gol,promiedos:bfibjd
 2011-02-26_rosario-central_belgrano,belgrano,Vazquez,59,gol,promiedos:bfibjd
+2011-03-13_river-plate_velez-sarsfield,river-plate,Hugo Mariano Pavone,48,penal,promiedos:bfjgij
+2011-03-13_river-plate_velez-sarsfield,velez-sarsfield,Sebastian Silva,34,gol,promiedos:bfjgij
+2011-03-13_river-plate_velez-sarsfield,velez-sarsfield,Sebastian Silva,84,gol,promiedos:bfjgij
 2011-03-06_san-martin-san-juan_cai,san-martin-san-juan,Marcos Galarza,62,gol,promiedos:bfjhae
 2011-03-06_san-martin-san-juan_cai,san-martin-san-juan,Emanuel Mas,90,gol,promiedos:bfjhae
 2011-03-06_san-martin-san-juan_cai,cai,Diego Romero,1,gol,promiedos:bfjhae
@@ -28027,6 +28121,8 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-30_cai_chacarita-juniors,chacarita-juniors,Toledo,12,gol,promiedos:bgjcjc
 2011-04-30_cai_chacarita-juniors,chacarita-juniors,Cristian Guanca,66,gol,promiedos:bgjcjc
 2011-04-30_cai_chacarita-juniors,chacarita-juniors,Gonzalo Bustamante,86,gol,promiedos:bgjcjc
+2011-05-15_boca-juniors_river-plate,boca-juniors,Juan Pablo Carrizo,28,en contra,promiedos:bhaffe
+2011-05-15_boca-juniors_river-plate,boca-juniors,Martin Palermo,31,gol,promiedos:bhaffe
 2011-05-07_tiro-federal_belgrano,belgrano,Cesar Pereyra,32,gol,promiedos:bhafgi
 2011-05-07_tiro-federal_belgrano,belgrano,Claudio Perez,71,penal,promiedos:bhafgi
 2011-05-14_cai_boca-unidos,cai,Loncon,37,gol,promiedos:bhbfhi
@@ -28048,6 +28144,9 @@ match_id,team_id,player,minute,kind,source_ref
 2011-06-09_belgrano_almirante-brown,belgrano,Cesar Manzanelli,35,gol,promiedos:bheadg
 2011-06-09_belgrano_almirante-brown,almirante-brown,Daniel Vega,31,gol,promiedos:bheadg
 2011-06-09_belgrano_almirante-brown,almirante-brown,Daniel Vega,60,gol,promiedos:bheadg
+2011-06-18_river-plate_lanus,river-plate,Erik Lamela,47,gol,promiedos:bhecib
+2011-06-18_river-plate_lanus,lanus,Silvio Romero,30,gol,promiedos:bhecib
+2011-06-18_river-plate_lanus,lanus,Leandro Diaz,90,gol,promiedos:bhecib
 2011-06-17_gimnasia-jujuy_cai,gimnasia-jujuy,Federico Pomba,24,gol,promiedos:bhehad
 2011-06-17_gimnasia-jujuy_cai,gimnasia-jujuy,Nilo Carretero,43,gol,promiedos:bhehad
 2011-06-17_gimnasia-jujuy_cai,gimnasia-jujuy,Gustavo Britos,73,gol,promiedos:bhehad

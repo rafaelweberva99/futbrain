@@ -193,6 +193,18 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   (8-04-2023), que Promiedos no trae.
   El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
   que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
+- Temporadas 2008-2010 (el sitio carga desde 2008, `fromSeason`). Primera: completa salvo el Apertura 2009
+  (197 lados, 48 %), del que no hay goleadores partido a partido en ninguna fuente permitida: Promiedos tiene
+  los partidos sin eventos, RSSSF (`arg2010`) solo resultados y es.wiki/en.wiki solo grillas (también en
+  versiones viejas del anexo, que se revisaron); los anexos de temporada de clubes cubren a Boca, Rosario Central y
+  San Lorenzo. Tampoco hay fuente para el desempate Huracán–Gimnasia y la Promoción Gimnasia–San Martín (SJ) de
+  2011 (4 lados). Promiedos carga la B Nacional recién desde noviembre de 2010 (antes, solo algunas campañas
+  cargadas hacia atrás por club, como la de All Boys en Primera).
+  Correcciones de esta pasada: el script de Wikipedia reconoce `{{penal|N}}` y resultados con `&ndash;` (Copa
+  Sudamericana 2008, Suruga Bank 2008); Colón–Estudiantes del Final 2014 queda con Franco Jara y Carrillo de
+  penal (anexo de resultados y ESPN; el anexo de Colón decía Leonardo Jara). Manuales: San Martín (T)–Tigre y
+  Colón–Vélez del Clausura 2009 desde RSSSF `arg09` (la página no separa los equipos con «;»; ESPN confirmó cuántos
+  goles hizo cada uno) y Arsenal–Colón del Clausura 2010 (8-03-2010; el anexo dice «8 de febrero»).
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
   por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`

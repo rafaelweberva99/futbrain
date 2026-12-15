@@ -19,6 +19,7 @@ Salida: match_id,team_id,player,minute,kind,source_ref (kind: gol, penal o en co
 de Wikipedia (CC BY-SA 4.0); `source_ref` lleva el artículo.
 """
 import collections
+import html
 import csv
 import datetime as dt
 import os
@@ -167,7 +168,7 @@ def team_name(s):
     return [plain]
 
 
-GOAL_TPL = re.compile(r'\{\{\s*(goal|pengoal|penalty goal|ogoal|own goal|gol|gol en contra|gol penal|penalti)\s*((?:\|[^{}]*)?)\}\}', re.I)
+GOAL_TPL = re.compile(r'\{\{\s*(goal|pengoal|penalty goal|ogoal|own goal|gol|gol en contra|gol penal|penalti|penal)\s*((?:\|[^{}]*)?)\}\}', re.I)
 
 
 def parse_goals(field):
@@ -201,7 +202,7 @@ def parse_goals(field):
                 n = note.lower()
                 if kind_tpl in ('ogoal', 'own goal', 'gol en contra') or re.search(r'\bo\.?\s?g\b|\ba\.\s?g\.?|en contra|\bp\.?\s?p\b|propia', n):
                     kind = 'en contra'
-                elif kind_tpl in ('pengoal', 'penalty goal', 'gol penal', 'penalti') or re.search(r'pen|p\.|^p$', n):
+                elif kind_tpl in ('pengoal', 'penalty goal', 'gol penal', 'penalti', 'penal') or re.search(r'pen|p\.|^p$', n):
                     kind = 'penal'
                 else:
                     kind = 'gol'
@@ -212,7 +213,7 @@ def parse_goals(field):
 
 
 def parse_score(s):
-    t = strip_links(s)
+    t = html.unescape(strip_links(s))  # «0&ndash;1»
     m = re.search(r'(\d+)\s*[–\-−:]\s*(\d+)', t)
     return (int(m.group(1)), int(m.group(2))) if m else None
 
