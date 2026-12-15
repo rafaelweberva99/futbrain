@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "workouts this week out of goal 4, which days, +1 button, undo, weekly reset Monday", "asked": "", "theme": false, "build": "pushups",
+"things": ["race bib number", "running track lanes", "medal", "stopwatch", "weekly training log", "finish line tape"],
+"ideas": [
+ {"name": "Race bib", "body": "a big white bib card with the count as the bib number, orange ground", "holds": "bib number is the count, 4 pins are the goal ticks", "detail": "no sponsor text, no print", "own": false, "ground": "#FC5A1E, #FFFFFF, #1B1B1B, dark #2A1408", "type": "rounded", "rows": "7 day squares under the bib", "fit": 4, "calm": false},
+ {"name": "Four track lanes", "body": "4 vertical lanes that fill bottom up, one per workout, deep green ground", "holds": "each lane is one workout of the 4, filled when done", "detail": "no lines, no runners", "own": false, "ground": "#0F3D2E, #2BD47D, #FFFFFF, dark #08241B", "type": "rounded", "rows": "day letters with dots", "fit": 4, "calm": false},
+ {"name": "Week dots", "body": "big count with 4 large circles that fill, row of 7 day dots below", "holds": "4 circles show progress to goal, day dots show which days", "detail": "no chart axes", "own": false, "ground": "#FF5A1F, #FFFFFF, #1A1A1A, dark #1C1C1E", "type": "rounded", "rows": "M T W T F S S letters over dots", "fit": 5, "calm": false},
+ {"name": "Plain card", "body": "white card, ink count, gray label, one orange accent ring", "holds": "ring fills to 4, count in center", "detail": "no decoration", "own": false, "ground": "#FFFFFF, #111111, #8E8E93, #FC4C02, dark #1C1C1E", "type": "default", "rows": "day letters with filled or faint dots", "fit": 4, "calm": true}
+]}
