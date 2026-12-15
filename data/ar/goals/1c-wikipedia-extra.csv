@@ -1,0 +1,244 @@
+match_id,team_id,player,minute,kind,source_ref
+2015-11-19_independiente_belgrano,belgrano,Fernando Andrés Márquez,5,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-19_independiente_belgrano,independiente,Cristian Rodríguez,83,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-19_independiente_belgrano,independiente,Diego Vera,34,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-19_independiente_belgrano,independiente,Diego Vera,68,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-19_independiente_belgrano,independiente,Martín Benítez,65,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-19_tigre_colon,colon,Alan Ruiz,81,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-19_tigre_colon,colon,Braian Romero,86,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-19_tigre_colon,colon,Facundo Callejo,10,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-19_tigre_colon,colon,Pablo Ledesma,63,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-19_tigre_colon,tigre,Jorge Marcelo Rodríguez,58,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Fabián Rinaudo,50,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Javier Mendoza,43,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Maximiliano Meza,60,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Nicolás Mazzola,1,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Roberto Brum,20,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_gimnasia-la-plata_san-martin-san-juan,san-martin-san-juan,Renzo Vera,7,penal,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_racing-club_estudiantes-de-la-plata,estudiantes-de-la-plata,Diego Mendoza,81,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-20_racing-club_estudiantes-de-la-plata,racing-club,Luciano Lollo,60,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-20_racing-club_estudiantes-de-la-plata,racing-club,Marcos Acuña,21,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-20_union-santa-fe_aldosivi,aldosivi,José Sand,28,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_union-santa-fe_aldosivi,aldosivi,José Sand,65,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-20_union-santa-fe_aldosivi,union-santa-fe,Emanuel Brítez,46,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-23_lanus_newells-old-boys,lanus,Marcos Cáceres,48,en contra,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-23_lanus_newells-old-boys,lanus,Nicolás Aguirre,23,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-23_lanus_newells-old-boys,newells-old-boys,Denis Rodríguez,57,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-23_quilmes_olimpo,olimpo,Joel Amoroso,74,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-24_banfield_argentinos-juniors,banfield,Juan Cazares,43,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-28_colon_belgrano,belgrano,Fernando Andrés Márquez,8,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-28_lanus_gimnasia-la-plata,lanus,Maximiliano Velázquez,81,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-28_olimpo_estudiantes-de-la-plata,estudiantes-de-la-plata,Gastón Fernández,23,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_aldosivi_banfield,aldosivi,José Sand,21,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_aldosivi_banfield,aldosivi,Pablo Lugüercio,40,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_aldosivi_banfield,banfield,Claudio Villagra,23,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_aldosivi_banfield,banfield,Lucas Viatri,70,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_aldosivi_banfield,banfield,Nicolás Bianchi Arce,61,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-11-29_independiente_racing-club,racing-club,Gustavo Bou,36,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-11-29_independiente_racing-club,racing-club,Óscar Romero Villamayor,40,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-12-05_banfield_aldosivi,aldosivi,Pablo Lugüercio,71,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_banfield_aldosivi,banfield,Lucas Viatri,87,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_belgrano_colon,belgrano,Mauro Óbolo,81,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_belgrano_colon,colon,Pablo Ledesma,18,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Alvaro Pereira,48,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Ezequiel Cerutti,56,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Gastón Fernández,41,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-05_estudiantes-de-la-plata_olimpo,estudiantes-de-la-plata,Juan Sánchez Miño,46,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-06_gimnasia-la-plata_lanus,gimnasia-la-plata,Nicolás Mazzola,35,penal,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-06_gimnasia-la-plata_lanus,lanus,Gonzalo Di Renzo,90,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-06_gimnasia-la-plata_lanus,lanus,Lautaro Acosta,18,penal,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Sudamericana_2015_%28Argentina%29
+2015-12-06_racing-club_independiente,independiente,Cristian Rodríguez,67,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-12-06_racing-club_independiente,independiente,Juan Martín Lucero,90,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2015-12-06_racing-club_independiente,racing-club,Luciano Lollo,71,gol,https://es.wikipedia.org/wiki/Anexo%3ALiguilla_pre-Libertadores_2015_%28Argentina%29
+2019-07-11_colon_argentinos-juniors,argentinos-juniors,Matías Romero,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-07-14_huracan_godoy-cruz,godoy-cruz,Joaquín Varela,28,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-07-14_huracan_godoy-cruz,huracan,Saúl Salcedo,45+2,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-07-18_argentinos-juniors_colon,colon,Christian Bernardi,70,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-07-20_gimnasia-la-plata_defensa-y-justicia,defensa-y-justicia,Marcelo Herrera,45+2,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-07-20_gimnasia-la-plata_defensa-y-justicia,gimnasia-la-plata,Maximiliano Comba,58,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-07-20_lanus_independiente-rivadavia,lanus,Marcelino Moreno,90+4,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-07-23_godoy-cruz_palmeiras-bra,godoy-cruz,Santiago García,29,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-23_godoy-cruz_palmeiras-bra,godoy-cruz,Santiago García,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-23_godoy-cruz_palmeiras-bra,palmeiras-bra,Felipe Melo,34,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-23_godoy-cruz_palmeiras-bra,palmeiras-bra,Miguel Borja,59,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-27_argentinos-juniors_river-plate,argentinos-juniors,Damián Batallini,19,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-07-27_argentinos-juniors_river-plate,river-plate,Jorge Carrascal,85,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-07-27_colon_patronato,patronato,Christian Chimino,34,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-07-27_lanus_gimnasia-la-plata,gimnasia-la-plata,Matías García,60,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-07-27_lanus_gimnasia-la-plata,lanus,Lautaro Valenti,21,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-07-27_san-lorenzo_godoy-cruz,godoy-cruz,Richard Prieto,57,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-27_san-lorenzo_godoy-cruz,godoy-cruz,Tomás Badaloni,53,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-27_san-lorenzo_godoy-cruz,san-lorenzo,Gino Peruzzi,73,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-27_san-lorenzo_godoy-cruz,san-lorenzo,Nahuel Barrios,5,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-27_san-lorenzo_godoy-cruz,san-lorenzo,Nicolás Blandi,90+1,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-28_defensa-y-justicia_independiente,independiente,Sebastián Palacios,33,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Defensa_y_Justicia_season
+2019-07-28_newells-old-boys_central-cordoba-sde,newells-old-boys,Alexis Rodríguez,45,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-07-28_newells-old-boys_central-cordoba-sde,newells-old-boys,Lucas Albertengo,86,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-07-28_talleres_velez-sarsfield,talleres,Jony,71,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-07-29_arsenal-sarandi_banfield,arsenal-sarandi,Ezequiel Rescaldani,44,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-07-29_atletico-tucuman_rosario-central,atletico-tucuman,Nahuel Molina,55,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-07-29_atletico-tucuman_rosario-central,rosario-central,Ciro Rius,27,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-07-29_atletico-tucuman_rosario-central,rosario-central,Leonardo Gil,66,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-07-30_palmeiras-bra_godoy-cruz,palmeiras-bra,Dudu,90+4,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-30_palmeiras-bra_godoy-cruz,palmeiras-bra,Gustavo Scarpa,84,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-30_palmeiras-bra_godoy-cruz,palmeiras-bra,Miguel Borja,74,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-30_palmeiras-bra_godoy-cruz,palmeiras-bra,Raphael Veiga,57,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-07-31_cerro-porteno-par_san-lorenzo,cerro-porteno-par,Joaquín Larrivey,56,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-07-31_cerro-porteno-par_san-lorenzo,cerro-porteno-par,Óscar Ruiz,63,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-07-31_cerro-porteno-par_san-lorenzo,san-lorenzo,Adam Bareiro,18,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-02_huracan_colon,huracan,Fernando Coniglio,90+2,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-08-02_huracan_colon,huracan,Rodrigo Gómez,61,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-08-03_rosario-central_talleres,rosario-central,Nicolás Femia,3,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-08-03_velez-sarsfield_racing-club,racing-club,Iván Pillud,88,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-03_velez-sarsfield_racing-club,racing-club,Nery Domínguez,57,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-03_velez-sarsfield_racing-club,velez-sarsfield,Maximiliano Romero,42,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-03_velez-sarsfield_racing-club,velez-sarsfield,Nicolás Domínguez,34,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-04_banfield_estudiantes-de-la-plata,banfield,Nicolás Bertolo,45,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Banfield_season
+2019-08-04_gimnasia-la-plata_san-lorenzo,san-lorenzo,Bruno Pittón,79,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-08-04_patronato_boca-juniors,boca-juniors,Carlos Tevez,15,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-04_patronato_boca-juniors,boca-juniors,Eduardo Salvio,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-04_river-plate_lanus,river-plate,Matías Suárez,30,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-04_river-plate_lanus,river-plate,Matías Suárez,87,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-04_river-plate_lanus,river-plate,Rafael Santos Borré,23,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-04_union-santa-fe_defensa-y-justicia,defensa-y-justicia,Fernando Andrés Márquez,47,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Defensa_y_Justicia_season
+2019-08-04_union-santa-fe_defensa-y-justicia,union-santa-fe,Walter Bou,33,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Defensa_y_Justicia_season
+2019-08-04_union-santa-fe_defensa-y-justicia,union-santa-fe,Yeimar Gómez Andrade,56,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Defensa_y_Justicia_season
+2019-08-05_godoy-cruz_arsenal-sarandi,arsenal-sarandi,Joel Soñora,90+3,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-05_godoy-cruz_arsenal-sarandi,arsenal-sarandi,Nicolás Giménez,12,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-16_argentinos-juniors_banfield,argentinos-juniors,Damián Batallini,22,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-16_argentinos-juniors_banfield,argentinos-juniors,Gabriel Hauche,70,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-16_argentinos-juniors_banfield,argentinos-juniors,Luciano Lollo,41,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-16_argentinos-juniors_banfield,banfield,Agustín Fontana,90,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-16_argentinos-juniors_banfield,banfield,Sergio Vittor,45+1,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-16_talleres_central-cordoba-sde,central-cordoba-sde,Lisandro Alzugaray,64,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-08-16_talleres_central-cordoba-sde,talleres,Ignacio Méndez,31,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-08-17_newells-old-boys_union-santa-fe,newells-old-boys,Facundo Nadalín,57,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Newell%27s_Old_Boys_season
+2019-08-17_newells-old-boys_union-santa-fe,newells-old-boys,Lucas Albertengo,83,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Newell%27s_Old_Boys_season
+2019-08-17_san-lorenzo_rosario-central,rosario-central,Ciro Rius,21,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-17_san-lorenzo_rosario-central,rosario-central,Claudio Riaño,12,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-17_san-lorenzo_rosario-central,san-lorenzo,Bruno Pittón,42,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-17_san-lorenzo_rosario-central,san-lorenzo,Fernando Belluschi,23,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-18_defensa-y-justicia_arsenal-sarandi,arsenal-sarandi,Gastón Álvarez Suárez,37,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-18_defensa-y-justicia_arsenal-sarandi,arsenal-sarandi,Joel Soñora,74,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-18_defensa-y-justicia_arsenal-sarandi,arsenal-sarandi,Lautaro Parisi,10,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-18_lanus_velez-sarsfield,lanus,José Sand,56,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-18_lanus_velez-sarsfield,lanus,Lautaro Gianetti,48,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-18_lanus_velez-sarsfield,lanus,Nicolás Orsini,90,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-18_lanus_velez-sarsfield,velez-sarsfield,Lautaro Acosta,51,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-18_patronato_huracan,huracan,Norberto Briasco-Balekian,76,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-08-18_patronato_huracan,patronato,Gabriel Ávalos,2,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-08-18_patronato_huracan,patronato,Hugo Silveira,59,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-08-19_atletico-tucuman_godoy-cruz,atletico-tucuman,Bruno Bianchi,87,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-08-19_colon_gimnasia-la-plata,colon,Wilson Morelo,40,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-08-19_colon_gimnasia-la-plata,colon,Wilson Morelo,90+4,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-08-19_colon_gimnasia-la-plata,gimnasia-la-plata,Pablo Velázquez,54,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-08-21_all-boys_central-cordoba-sde,central-cordoba-sde,Joao Rodríguez,14,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-08-23_arsenal-sarandi_san-lorenzo,san-lorenzo,Juan Edgardo Ramírez,33,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-23_arsenal-sarandi_san-lorenzo,san-lorenzo,Nicolás Blandi,44,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-24_gimnasia-la-plata_defensa-y-justicia,defensa-y-justicia,Rafael Delgado,73,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_de_Gimnasia_y_Esgrima_La_Plata_season
+2019-08-24_rosario-central_patronato,patronato,Julián Chicco,65,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-24_rosario-central_patronato,rosario-central,Maximiliano Lovera,33,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-24_velez-sarsfield_newells-old-boys,newells-old-boys,Maxi Rodríguez,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-24_velez-sarsfield_newells-old-boys,velez-sarsfield,Lucas Janson,71,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-24_velez-sarsfield_newells-old-boys,velez-sarsfield,Nicolás Domínguez,30,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-24_velez-sarsfield_newells-old-boys,velez-sarsfield,Nicolás Domínguez,62,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-25_banfield_boca-juniors,boca-juniors,Franco Soldano,1,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Banfield_season
+2019-08-25_godoy-cruz_estudiantes-de-la-plata,estudiantes-de-la-plata,Federico González,14,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-25_godoy-cruz_estudiantes-de-la-plata,godoy-cruz,Fabián Henríquez,65,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-25_godoy-cruz_estudiantes-de-la-plata,godoy-cruz,Santiago García,57,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-25_union-santa-fe_lanus,lanus,Carlos Auzqui,28,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-25_union-santa-fe_lanus,lanus,Lautaro Acosta,58,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-25_union-santa-fe_lanus,union-santa-fe,Yeimar Gómez Andrade,74,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Lan%C3%BAs_season
+2019-08-26_aldosivi_atletico-tucuman,aldosivi,Alan Ruiz,90+4,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-08-26_aldosivi_atletico-tucuman,aldosivi,Guillermo Acosta,59,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-08-26_aldosivi_atletico-tucuman,aldosivi,Nazareno Solís,66,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-08-28_arsenal-sarandi_estudiantes-buenos-aires,arsenal-sarandi,Ezequiel Cérica,90+4,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-28_arsenal-sarandi_estudiantes-buenos-aires,arsenal-sarandi,Juan Manuel García,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-28_arsenal-sarandi_estudiantes-buenos-aires,estudiantes-buenos-aires,Hugo Silva,14,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-28_arsenal-sarandi_estudiantes-buenos-aires,estudiantes-buenos-aires,Lucas Campana,30,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-28_arsenal-sarandi_estudiantes-buenos-aires,estudiantes-buenos-aires,Paolo Impini,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-08-28_patronato_independiente,independiente,Domingo Blanco,57,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-30_estudiantes-de-la-plata_velez-sarsfield,velez-sarsfield,Lucas Robertone,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_season
+2019-08-30_lanus_central-cordoba-sde,lanus,Carlos Auzqui,29,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Central_C%C3%B3rdoba_de_Santiago_del_Estero_season
+2019-08-31_argentinos-juniors_gimnasia-la-plata,argentinos-juniors,Matko Miljevic,11,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Argentinos_Juniors_season
+2019-08-31_patronato_independiente,patronato,Lautaro Comas,35,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Patronato_season
+2019-08-31_racing-club_godoy-cruz,godoy-cruz,Santiago García,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-31_racing-club_godoy-cruz,racing-club,Darío Cvitanich,32,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-31_racing-club_godoy-cruz,racing-club,Diego González,45+2,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-31_racing-club_godoy-cruz,racing-club,Lisandro López,43,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Godoy_Cruz_Antonio_Tomba_season
+2019-08-31_san-lorenzo_union-santa-fe,san-lorenzo,Bruno Pittón,20,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-31_san-lorenzo_union-santa-fe,san-lorenzo,Ángel Romero,3,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-08-31_san-lorenzo_union-santa-fe,union-santa-fe,Ezequiel Bonifacio,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_San_Lorenzo_de_Almagro_season
+2019-09-01_atletico-tucuman_arsenal-sarandi,atletico-tucuman,Marcelo Ortiz,20,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Arsenal_de_Sarand%C3%AD_season
+2019-09-01_newells-old-boys_huracan,huracan,Fernando Coniglio,38,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-09-01_newells-old-boys_huracan,newells-old-boys,Cristian Lema,33,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-09-01_newells-old-boys_huracan,newells-old-boys,Cristian Lema,90+5,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-09-01_newells-old-boys_huracan,newells-old-boys,Mauro Formica,6,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-09-01_newells-old-boys_huracan,newells-old-boys,Ángelo Gabrielli,68,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Club_Atl%C3%A9tico_Hurac%C3%A1n_season
+2019-09-04_atletico-tucuman_boca-unidos,atletico-tucuman,Javier Toledo,60,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-09-04_atletico-tucuman_boca-unidos,atletico-tucuman,Ronald Huth,57,en contra,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-09-04_atletico-tucuman_boca-unidos,boca-unidos,Antonio Medina,73,penal,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2019-09-04_atletico-tucuman_boca-unidos,boca-unidos,Cristian Núñez,83,gol,https://en.wikipedia.org/wiki/2019%E2%80%9320_Atl%C3%A9tico_Tucum%C3%A1n_season
+2024-02-28_san-lorenzo_independiente-c,san-lorenzo,Cristian Tarragona,60,gol,https://en.wikipedia.org/wiki/2024_San_Lorenzo_de_Almagro_season
+2024-06-07_san-lorenzo_chacarita-juniors,san-lorenzo,Iván Leguizamón,24,gol,https://en.wikipedia.org/wiki/2024_San_Lorenzo_de_Almagro_season
+2024-06-07_san-lorenzo_chacarita-juniors,san-lorenzo,Iván Leguizamón,8,gol,https://en.wikipedia.org/wiki/2024_San_Lorenzo_de_Almagro_season
+2025-01-25_san-lorenzo_talleres,san-lorenzo,Andrés Vombergar,81,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-01-29_gimnasia-la-plata_san-lorenzo,san-lorenzo,Andrés Vombergar,74,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-01-29_gimnasia-la-plata_san-lorenzo,san-lorenzo,Emanuel Cecchini,83,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-13_san-lorenzo_platense,platense,Vicente Taborda,31,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-13_san-lorenzo_platense,san-lorenzo,Andrés Vombergar,44,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-13_san-lorenzo_platense,san-lorenzo,Andrés Vombergar,90+1,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-17_instituto_san-lorenzo,san-lorenzo,Andrés Vombergar,45+4,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-23_huracan_san-lorenzo,huracan,Fabio Pereyra,11,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-02-23_huracan_san-lorenzo,huracan,Rodrigo Cabral,90,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-03_san-lorenzo_racing-club,racing-club,Adrián Balboa,50,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-03_san-lorenzo_racing-club,racing-club,Facundo Mura,30,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-03_san-lorenzo_racing-club,san-lorenzo,Malcom Braida,2,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-03_san-lorenzo_racing-club,san-lorenzo,Malcom Braida,86,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-03_san-lorenzo_racing-club,san-lorenzo,Peralta,90+1,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-08_san-lorenzo_independiente,independiente,Felipe Loyola,74,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-08_san-lorenzo_independiente,independiente,Millán,12,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-08_san-lorenzo_independiente,san-lorenzo,Andrés Vombergar,22,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-28_san-lorenzo_lanus,lanus,Marcelino Moreno,82,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-03-28_san-lorenzo_lanus,san-lorenzo,Iker Muniain,65,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-04-04_san-martin-san-juan_san-lorenzo,san-lorenzo,Ezequiel Cerutti,69,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-04-12_san-lorenzo_atletico-tucuman,san-lorenzo,Andrés Vombergar,57,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-04-26_san-lorenzo_rosario-central,rosario-central,Enzo Copetti,90+1,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-03_sarmiento-junin_san-lorenzo,san-lorenzo,Molina,87,en contra,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-03_sarmiento-junin_san-lorenzo,sarmiento-junin,Andrés Vombergar,36,en contra,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-10_san-lorenzo_tigre,san-lorenzo,Alexis Cuello,88,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-10_san-lorenzo_tigre,san-lorenzo,Andrés Vombergar,3,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-10_san-lorenzo_tigre,tigre,Héctor Fértoli,48,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-19_argentinos-juniors_san-lorenzo,argentinos-juniors,Tomás Molina,90+5,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-19_argentinos-juniors_san-lorenzo,san-lorenzo,Andrés Vombergar,69,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-05-25_san-lorenzo_platense,platense,Franco Zapiola,71,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-07-11_talleres_san-lorenzo,san-lorenzo,Alexis Cuello,3,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-07-11_talleres_san-lorenzo,san-lorenzo,Juan Portilla,85,en contra,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-07-11_talleres_san-lorenzo,talleres,Luis Sequeira,45+2,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-08-02_san-lorenzo_tigre,tigre,Héctor Fértoli,25,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-08-07_san-lorenzo_velez-sarsfield,san-lorenzo,Alexis Cuello,28,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-08-16_platense_san-lorenzo,platense,Martínez,45+4,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-08-16_platense_san-lorenzo,platense,Martínez,5,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-08-16_platense_san-lorenzo,san-lorenzo,Elías Báez,26,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-09-12_racing-club_san-lorenzo,racing-club,Nazareno Colombo,37,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-09-12_racing-club_san-lorenzo,racing-club,Santiago Solari,58,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-09-21_independiente_san-lorenzo,independiente,Nicolás Tripichio,68,en contra,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-09-27_san-lorenzo_godoy-cruz,san-lorenzo,Alexis Cuello,53,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-09-27_san-lorenzo_godoy-cruz,san-lorenzo,Gastón Hernández,45,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-04_lanus_san-lorenzo,lanus,Sasha Marcich,29,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-04_lanus_san-lorenzo,lanus,Walter Bou,53,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-04_lanus_san-lorenzo,san-lorenzo,Diego Herazo,78,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-10_san-lorenzo_san-martin-san-juan,san-martin-san-juan,Diego González,77,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-20_atletico-tucuman_san-lorenzo,atletico-tucuman,Marcelo Ortiz,9,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-20_atletico-tucuman_san-lorenzo,san-lorenzo,Alexis Cuello,45+7,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-20_atletico-tucuman_san-lorenzo,san-lorenzo,Nicolás Tripichio,50,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-10-31_san-lorenzo_deportivo-riestra,san-lorenzo,Alexis Cuello,51,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-11-15_san-lorenzo_sarmiento-junin,san-lorenzo,Nicolás Tripichio,2,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-11-15_san-lorenzo_sarmiento-junin,sarmiento-junin,Carlos Villalba,90+3,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-11-22_central-cordoba-sde_san-lorenzo,central-cordoba-sde,José Florentín,90,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-11-22_central-cordoba-sde_san-lorenzo,central-cordoba-sde,Lucas Varaldo,66,penal,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2025-11-22_central-cordoba-sde_san-lorenzo,san-lorenzo,Facundo Gulli,45,gol,https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season
+2026-04-08_recoleta-par_san-lorenzo,recoleta-par,Allan Wlk,13,gol,https://en.wikipedia.org/wiki/2026_San_Lorenzo_de_Almagro_season
+2026-04-08_recoleta-par_san-lorenzo,san-lorenzo,Rodrigo Auzmendi,17,gol,https://en.wikipedia.org/wiki/2026_San_Lorenzo_de_Almagro_season
+2026-04-16_san-lorenzo_deportivo-cuenca-ecu,san-lorenzo,Jhohan Romaña,63,gol,https://en.wikipedia.org/wiki/2026_San_Lorenzo_de_Almagro_season
+2026-04-16_san-lorenzo_deportivo-cuenca-ecu,san-lorenzo,Nicolás Tripichio,73,gol,https://en.wikipedia.org/wiki/2026_San_Lorenzo_de_Almagro_season

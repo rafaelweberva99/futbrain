@@ -178,6 +178,19 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   del Apertura 2011 no se jugó el 21-11-2011 sino el 4-2-2012 (RSSSF y Wikipedia): corregido en el CSV.
   `goals/1b-wikipedia-manual.csv`: unos pocos lados leídos a mano de Wikipedia (relatos de anexos de temporada,
   partidos reprogramados) que el script no puede cruzar.
+  Más partidos suspendidos y completados otro día, con goles a mano: Boca–Racing (14-09-2014, terminado el 25-09) y
+  Tigre–Lanús (2-11-2014, terminado el 12-11), del anexo de resultados 2014; Huracán–Aldosivi (postergado por el
+  accidente del plantel en Venezuela, jugado el 24-03-2016); Gimnasia–Boca (6-10-2022, suspendido a los 9' por los
+  incidentes y completado el 20-10, goles de Promiedos). ESPN confirmó como testigo los goleadores de estos casos.
+  Arsenal–Olimpo del Transición 2014 fue el 22-08-2014 (ESPN, rhinoah); el anexo dice 22 de octubre por error.
+  `goals/1c-wikipedia-extra.csv`: el mismo script sobre artículos bajados el 15-12-2026 (anexos de las liguillas
+  pre-Libertadores y pre-Sudamericana 2015, versiones actuales de temporadas 2019-20 de clubes en en.wiki).
+  Primera desde 2011: faltan 22 lados de 11 910. Colón–Rafaela del Inicial 2013 no se jugó (resultado de
+  escritorio, sin goles). Sin fuente permitida: la fecha 14 de la Superliga 2019-20 y algunos partidos
+  reprogramados de 2018-2020 (Promiedos los tiene sin resultado y los artículos de temporada de en.wiki se
+  cortan en septiembre de 2019), Godoy Cruz–Vélez y Barracas–Gimnasia 2022 (no están en Promiedos),
+  Godoy Cruz–San Lorenzo 2024 (suspendido con 1-1) y un gol de San Lorenzo en Atlético Tucumán 1-3 San Lorenzo
+  (8-04-2023), que Promiedos no trae.
   Para bajarlos: `action=query&prop=revisions&rvprop=content` por POST, 50 títulos por pedido (los pedidos sueltos
   por GET reciben 429 enseguida).
 - `goals/2-rsssf.csv` lo genera `scripts/ar/rsssf_goals.py`

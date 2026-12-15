@@ -15085,6 +15085,14 @@ match_id,team_id,player,minute,kind,source_ref
 2021-07-17_lanus_atletico-tucuman,atletico-tucuman,Ramiro Carrera,66,gol,promiedos:dahhica
 2021-07-17_aldosivi_patronato,patronato,Sebastián Sosa,6,gol,promiedos:dahhicd
 2021-07-17_aldosivi_patronato,patronato,Franco Leys,50,gol,promiedos:dahhicd
+2021-07-19_godoy-cruz_rosario-central,godoy-cruz,Bruno Leyes,64,gol,promiedos:dahhidh
+2021-07-19_godoy-cruz_rosario-central,godoy-cruz,Ezequiel Bullaude,80,gol,promiedos:dahhidh
+2021-07-19_godoy-cruz_rosario-central,rosario-central,Milton Caraglio,49,gol,promiedos:dahhidh
+2021-07-17_newells-old-boys_talleres,newells-old-boys,Gabriel Compagnucci,62,gol,promiedos:dahhiej
+2021-07-17_newells-old-boys_talleres,newells-old-boys,Juan Garro,76,gol,promiedos:dahhiej
+2021-07-17_newells-old-boys_talleres,newells-old-boys,Jonathan Cristaldo,78,gol,promiedos:dahhiej
+2021-07-17_newells-old-boys_talleres,talleres,Michael Santos,27,gol,promiedos:dahhiej
+2021-07-17_newells-old-boys_talleres,talleres,Carlos Auzqui,45+1,gol,promiedos:dahhiej
 2021-07-16_sarmiento-junin_estudiantes-de-la-plata,estudiantes-de-la-plata,Francisco Apaolaza,52,gol,promiedos:dahhifg
 2021-07-16_sarmiento-junin_estudiantes-de-la-plata,estudiantes-de-la-plata,Manuel Castro,54,gol,promiedos:dahhifg
 2021-07-16_sarmiento-junin_estudiantes-de-la-plata,estudiantes-de-la-plata,Francisco Apaolaza,58,gol,promiedos:dahhifg
@@ -15670,6 +15678,7 @@ match_id,team_id,player,minute,kind,source_ref
 2021-11-23_godoy-cruz_estudiantes-de-la-plata,estudiantes-de-la-plata,Gustavo Del Prete,17,gol,promiedos:daihjad
 2021-11-23_godoy-cruz_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Diaz,23,gol,promiedos:daihjad
 2021-11-23_godoy-cruz_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Diaz,70,penal,promiedos:daihjad
+2021-11-23_huracan_patronato,huracan,Jose Moya,85,gol,promiedos:daihjae
 2021-11-24_independiente_boca-juniors,independiente,Carlos Protesoni,20,gol,promiedos:daihjaf
 2021-11-25_lanus_platense,lanus,Guillermo Burdisso,8,gol,promiedos:daihjag
 2021-11-25_lanus_platense,lanus,José Manuel López,55,gol,promiedos:daihjag
@@ -18550,6 +18559,9 @@ match_id,team_id,player,minute,kind,source_ref
 2023-03-10_argentinos-juniors_arsenal-sarandi,arsenal-sarandi,Luís Leal,66,gol,promiedos:dghiabi
 2023-03-12_rosario-central_union-santa-fe,rosario-central,Lautaro Giaccone,87,gol,promiedos:dghiacc
 2023-03-12_rosario-central_union-santa-fe,union-santa-fe,Mauro Luna Diale,40,gol,promiedos:dghiacc
+2023-03-12_estudiantes-de-la-plata_huracan,estudiantes-de-la-plata,Mauro Boselli,11,gol,promiedos:dghiacd
+2023-03-12_estudiantes-de-la-plata_huracan,estudiantes-de-la-plata,Santiago Ascacibar,90+4,gol,promiedos:dghiacd
+2023-03-12_estudiantes-de-la-plata_huracan,huracan,Juan Garro,64,gol,promiedos:dghiacd
 2023-03-11_san-lorenzo_gimnasia-la-plata,san-lorenzo,Andres Vombergar,39,gol,promiedos:dghiace
 2023-03-11_san-lorenzo_gimnasia-la-plata,san-lorenzo,Adam Bareiro,58,penal,promiedos:dghiace
 2023-03-11_san-lorenzo_gimnasia-la-plata,san-lorenzo,Adam Bareiro,78,gol,promiedos:dghiace
@@ -18718,6 +18730,10 @@ match_id,team_id,player,minute,kind,source_ref
 2023-04-29_boca-juniors_racing-club,racing-club,Nicolas Reniero,69,gol,promiedos:dghibag
 2023-05-06_lanus_huracan,lanus,Tomás Belmonte,45+2,gol,promiedos:dghibbb
 2023-05-08_arsenal-sarandi_gimnasia-la-plata,gimnasia-la-plata,Cristian Tarragona,43,gol,promiedos:dghibbc
+2023-05-07_tigre_newells-old-boys,tigre,Facundo Colidio,7,penal,promiedos:dghibbd
+2023-05-07_tigre_newells-old-boys,tigre,Abel Luciatti,14,gol,promiedos:dghibbd
+2023-05-07_tigre_newells-old-boys,newells-old-boys,Brian Aguirre,2,gol,promiedos:dghibbd
+2023-05-07_tigre_newells-old-boys,newells-old-boys,Cristian Ferreira,87,gol,promiedos:dghibbd
 2023-05-06_argentinos-juniors_independiente,argentinos-juniors,Gabriel Ávalos,79,penal,promiedos:dghibbe
 2023-05-06_argentinos-juniors_independiente,argentinos-juniors,Leonardo Heredia,83,gol,promiedos:dghibbe
 2023-05-06_argentinos-juniors_independiente,independiente,Sergio Ortiz,45+1,gol,promiedos:dghibbe
@@ -19000,6 +19016,7 @@ match_id,team_id,player,minute,kind,source_ref
 2023-07-02_boca-juniors_sarmiento-junin,boca-juniors,Cristian Medina,84,gol,promiedos:dgicbea
 2023-07-06_sarmiento-junin_talleres,talleres,Diego Valoyes,6,gol,promiedos:dgicbeb
 2023-07-09_instituto_tigre,tigre,Mateo Retegui,24,gol,promiedos:dgicbed
+2023-07-09_platense_sarmiento-junin,platense,Franco Díaz,51,gol,promiedos:dgicbee
 2023-07-14_sarmiento-junin_velez-sarsfield,sarmiento-junin,Manuel Mónaco,90+10,penal,promiedos:dgicbef
 2023-07-14_sarmiento-junin_velez-sarsfield,velez-sarsfield,Leonardo Jara,90+12,gol,promiedos:dgicbef
 2023-07-17_arsenal-sarandi_instituto,instituto,Adrian Martinez,64,gol,promiedos:dgicbeg
@@ -22416,6 +22433,12 @@ match_id,team_id,player,minute,kind,source_ref
 2024-10-31_godoy-cruz_atletico-tucuman,atletico-tucuman,Marcelo Estigarribia,46,gol,promiedos:ebcchia
 2024-11-01_union-santa-fe_newells-old-boys,union-santa-fe,Mauro Pittón,8,gol,promiedos:ebcchid
 2024-11-01_union-santa-fe_newells-old-boys,union-santa-fe,Nicolas Orsini,58,gol,promiedos:ebcchid
+2024-11-05_newells-old-boys_huracan,newells-old-boys,Juan Manuel García,34,gol,promiedos:ebcchif
+2024-11-05_newells-old-boys_huracan,newells-old-boys,Ignacio Ramírez,78,gol,promiedos:ebcchif
+2024-11-05_newells-old-boys_huracan,huracan,Rodrigo Cabral,10,gol,promiedos:ebcchif
+2024-11-05_newells-old-boys_huracan,huracan,Eric Ramírez,27,gol,promiedos:ebcchif
+2024-11-05_newells-old-boys_huracan,huracan,Walter Mazzantti,50,gol,promiedos:ebcchif
+2024-11-05_newells-old-boys_huracan,huracan,Rodrigo Echeverría,55,gol,promiedos:ebcchif
 2024-11-05_independiente_union-santa-fe,independiente,Gabriel Ávalos,22,gol,promiedos:ebcchig
 2024-11-05_independiente_union-santa-fe,independiente,Santiago Montiel,75,penal,promiedos:ebcchig
 2024-11-05_independiente_union-santa-fe,independiente,Ignacio Maestro Puch,90,gol,promiedos:ebcchig
@@ -24890,6 +24913,8 @@ match_id,team_id,player,minute,kind,source_ref
 2025-10-11_gimnasia-la-plata_talleres,gimnasia-la-plata,Bautista Merlini,7,gol,promiedos:edcgaha
 2025-10-11_gimnasia-la-plata_talleres,talleres,Federico Girotti,2,gol,promiedos:edcgaha
 2025-10-11_gimnasia-la-plata_talleres,talleres,Augusto Schott,90+3,gol,promiedos:edcgaha
+2025-10-13_platense_deportivo-riestra,platense,Oscar Salomón,40,gol,promiedos:edcgahb
+2025-10-13_platense_deportivo-riestra,deportivo-riestra,Alexander Díaz,14,gol,promiedos:edcgahb
 2025-10-12_instituto_atletico-tucuman,instituto,Jhon Cordoba,26,gol,promiedos:edcgahd
 2025-10-12_instituto_atletico-tucuman,instituto,Gastón Lodico,82,gol,promiedos:edcgahd
 2025-10-10_san-lorenzo_san-martin-san-juan,san-martin-san-juan,Diego Gonzalez,77,gol,promiedos:edcgahe
@@ -31502,6 +31527,9 @@ match_id,team_id,player,minute,kind,source_ref
 2024-06-13_deportivo-riestra_river-plate,deportivo-riestra,Nicolás Benegas,90+2,penal,promiedos:ebccfbi
 2024-06-13_tigre_belgrano,tigre,Facundo Ferreyra,5,gol,promiedos:ebccfcb
 2024-06-13_tigre_belgrano,belgrano,Matias Suarez,65,gol,promiedos:ebccfcb
+2024-07-19_belgrano_deportivo-riestra,belgrano,Nicolás Fernández,66,gol,promiedos:ebccfej
+2024-07-19_belgrano_deportivo-riestra,belgrano,Franco Jara,72,gol,promiedos:ebccfej
+2024-07-19_belgrano_deportivo-riestra,deportivo-riestra,Jonathan Herrera,69,gol,promiedos:ebccfej
 2024-07-21_river-plate_lanus,river-plate,Miguel Borja,62,gol,promiedos:ebccffg
 2024-07-21_river-plate_lanus,river-plate,Miguel Borja,90+4,gol,promiedos:ebccffg
 2024-07-21_river-plate_lanus,lanus,Marcelino Moreno,49,gol,promiedos:ebccffg
