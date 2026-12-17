@@ -5802,12 +5802,12 @@ match_id,team_id,player,minute,kind,source_ref
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,cruzeiro-bra,Henrique Pacheco Lima,52,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Gastón Fernández,57,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
 2009-07-15_cruzeiro-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Mauro Boselli,73,gol,https://es.wikipedia.org/wiki/Copa_Libertadores_2009
-2009-08-18_tigre_san-lorenzo,san-lorenzo,Diego Rivero,31,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
-2009-08-18_tigre_san-lorenzo,tigre,Lucas Oviedo,8,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
-2009-08-18_tigre_san-lorenzo,tigre,Martín Morel,4,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
-2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,80,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
-2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,90,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
-2009-08-19_river-plate_lanus,river-plate,Cristian Fabbiani,67,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-08-18_tigre_san-lorenzo,san-lorenzo,Diego Rivero,31,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
+2009-08-18_tigre_san-lorenzo,tigre,Lucas Oviedo,8,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
+2009-08-18_tigre_san-lorenzo,tigre,Martín Morel,4,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
+2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,80,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
+2009-08-19_river-plate_lanus,lanus,Eduardo Salvio,90,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
+2009-08-19_river-plate_lanus,river-plate,Cristian Fabbiani,68,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
 2009-08-20_boca-juniors_velez-sarsfield,boca-juniors,Pablo Mouche,2,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-08-20_boca-juniors_velez-sarsfield,velez-sarsfield,Gabriel Paletta,78,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
 2009-08-22_rosario-central_racing-club,rosario-central,Gervasio Núñez,25,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -5816,6 +5816,9 @@ match_id,team_id,player,minute,kind,source_ref
 2009-08-28_tigre_rosario-central,rosario-central,Andrés Franzoia,91,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-08-28_tigre_rosario-central,rosario-central,Emilio Zelaya,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-08-28_tigre_rosario-central,tigre,Martín Morel,19,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Facundo Parra,53,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,22,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,45,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-08-30_river-plate_chacarita-juniors,river-plate,Ariel Ortega,87,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-08-30_river-plate_chacarita-juniors,river-plate,Daniel Villalba,68,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-08-30_river-plate_chacarita-juniors,river-plate,Diego Buonanotte,5,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
@@ -5824,9 +5827,9 @@ match_id,team_id,player,minute,kind,source_ref
 2009-09-08_rosario-central_river-plate,rosario-central,Gonzalo Castillejos,52,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-08_rosario-central_river-plate,rosario-central,Guillermo Burdisso,16,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-12_chacarita-juniors_rosario-central,rosario-central,Emilio Zelaya,33,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
-2009-09-15_san-lorenzo_tigre,san-lorenzo,Fabián Bordagaray,86,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-09-15_san-lorenzo_tigre,san-lorenzo,Fabián Bordagaray,86,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
 2009-09-16_velez-sarsfield_boca-juniors,velez-sarsfield,Jonathan Cristaldo,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Boca_Juniors
-2009-09-17_lanus_river-plate,lanus,Santiago Salcedo,54,gol,https://es.wikipedia.org/wiki/Anexo%3APrimera_fase_de_la_Copa_Sudamericana_2009
+2009-09-17_lanus_river-plate,lanus,Santiago Salcedo,54,gol,https://en.wikipedia.org/wiki/2009_Copa_Sudamericana_first_stage
 2009-09-20_arsenal-sarandi_river-plate,arsenal-sarandi,Cristian Osvaldo Álvarez,9,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-09-23_velez-sarsfield_union-espanola-chi,union-espanola-chi,David Ramírez,34,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
 2009-09-23_velez-sarsfield_union-espanola-chi,union-espanola-chi,Raúl Estévez,61,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
@@ -5883,6 +5886,8 @@ match_id,team_id,player,minute,kind,source_ref
 2009-11-05_liga-de-quito-ecu_velez-sarsfield,velez-sarsfield,Hernán Rodrigo López,43,gol,https://es.wikipedia.org/wiki/Copa_Sudamericana_2009
 2009-11-06_argentinos-juniors_rosario-central,argentinos-juniors,Nicolás Pavlovich,42,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-11-06_argentinos-juniors_rosario-central,rosario-central,Emilio Zelaya,16,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
+2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,4,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,79,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-11-07_newells-old-boys_river-plate,river-plate,Diego Buonanotte,63,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-11-11_rosario-central_estudiantes-de-la-plata,rosario-central,Agustín Alayes,68,en contra,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
 2009-11-11_rosario-central_estudiantes-de-la-plata,rosario-central,Gonzalo Castillejos,45,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2009-10_del_Club_Atl%C3%A9tico_Rosario_Central
@@ -8937,8 +8942,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-08-19_godoy-cruz_atletico-rafaela,godoy-cruz,Emanuel Insúa,45,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-08-19_godoy-cruz_atletico-rafaela,godoy-cruz,Mauro Óbolo,4,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-08-19_olimpo_defensa-y-justicia,defensa-y-justicia,Carlos Rearte,66,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
-2012-08-19_racing-club_independiente,racing-club,José Sand,28,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
-2012-08-19_racing-club_independiente,racing-club,José Sand,74,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Racing_Club
+2012-08-19_racing-club_independiente,racing-club,José Sand,29,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2012-08-19_racing-club_independiente,racing-club,José Sand,74,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-08-19_tigre_river-plate,river-plate,Carlos Andrés Sánchez,16,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-08-19_tigre_river-plate,river-plate,Daniel Villalva,11,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-08-19_tigre_river-plate,river-plate,Manuel Lanzini,46,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
@@ -9012,8 +9017,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-02_boca-juniors_atletico-rafaela,boca-juniors,Lucas Viatri,69,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-02_colon_river-plate,colon,Rubén Ramírez,70,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2012-09-02_colon_river-plate,river-plate,Germán Pezzella,89,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
-2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,44,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
-2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,90+2,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,44,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2012-09-02_godoy-cruz_independiente,godoy-cruz,David Ramírez,93,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-09-02_godoy-cruz_independiente,independiente,Cristian Tula,35,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-09-02_olimpo_aldosivi,olimpo,Damián Musto,37,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2012-09-02_olimpo_aldosivi,olimpo,Fernando Gutiérrez,65,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
@@ -9141,8 +9146,8 @@ match_id,team_id,player,minute,kind,source_ref
 2012-09-30_boca-juniors_san-martin-san-juan,boca-juniors,Rolando Schiavi,45+1,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_boca-juniors_san-martin-san-juan,san-martin-san-juan,Mauro Bogado,33,penal,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_olimpo_sarmiento-junin,olimpo,Damián Musto,67,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
-2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,28,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
-2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,49,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
+2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,28,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2012-09-30_union-santa-fe_independiente,independiente,Ernesto Farías,49,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2012-09-30_union-santa-fe_independiente,union-santa-fe,Federico Chiapello,72,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_velez-sarsfield_colon,colon,Emmanuel Gigliotti,19,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
 2012-09-30_velez-sarsfield_colon,colon,Emmanuel Gigliotti,5,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Inicial_2012
@@ -9462,9 +9467,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-02-10_belgrano_river-plate,river-plate,Carlos Luna,88,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-02-10_belgrano_river-plate,river-plate,Leonel Vangioni,68,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-02-10_independiente_newells-old-boys,independiente,Cristian Tula,21,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
-2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,16,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
-2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,77,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
-2013-02-10_independiente_newells-old-boys,newells-old-boys,Pablo Javier Pérez,82,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,17,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2013-02-10_independiente_newells-old-boys,newells-old-boys,Ignacio Scocco,77,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2013-02-10_independiente_newells-old-boys,newells-old-boys,Pablo Pérez,82,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-02-10_olimpo_ferro-carril-oeste,olimpo,Juan Sánchez Sotelo,90,penal,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-10_olimpo_ferro-carril-oeste,olimpo,Marcelo Vega,69,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
 2013-02-11_lanus_colon,lanus,Ismael Blanco,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Col%C3%B3n
@@ -9864,8 +9869,8 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-05_atletico-rafaela_san-martin-san-juan,san-martin-san-juan,Lucas Landa,17,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-05_boca-juniors_river-plate,boca-juniors,Santiago Silva,39,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-05-05_boca-juniors_river-plate,river-plate,Manuel Lanzini,1,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
-2013-05-05_tigre_independiente,independiente,Adrián Fernández,39,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
-2013-05-05_tigre_independiente,independiente,Adrián Fernández,8,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-05_tigre_independiente,independiente,Adrián Fernández,39,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2013-05-05_tigre_independiente,independiente,Adrián Fernández,8,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-05-06_arsenal-sarandi_newells-old-boys,arsenal-sarandi,Darío Benedetto,16,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-06_arsenal-sarandi_newells-old-boys,arsenal-sarandi,Darío Benedetto,6,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
 2013-05-06_olimpo_instituto,instituto,Pablo Burzio,86,gol,https://es.wikipedia.org/wiki/Anexo%3AParticipaciones_oficiales_del_Club_Olimpo
@@ -9924,9 +9929,9 @@ match_id,team_id,player,minute,kind,source_ref
 2013-05-19_gimnasia-jujuy_rosario-central,rosario-central,Javier Toledo,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2013-05-19_gimnasia-jujuy_rosario-central,rosario-central,Javier Toledo,49,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
 2013-05-19_gimnasia-jujuy_rosario-central,rosario-central,Javier Toledo,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2012-13_del_Club_Atl%C3%A9tico_Rosario_Central
-2013-05-19_independiente_san-martin-san-juan,independiente,Fernando Gabriel Godoy,25,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
-2013-05-19_independiente_san-martin-san-juan,independiente,Juan Fernando Caicedo,40,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
-2013-05-19_independiente_san-martin-san-juan,independiente,Juan Fernando Caicedo,73,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2012-13_%28Argentina%29_-_Resultados_del_Torneo_Final_2013
+2013-05-19_independiente_san-martin-san-juan,independiente,Fernando Godoy,26,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2013-05-19_independiente_san-martin-san-juan,independiente,Juan Fernando Caicedo,10,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
+2013-05-19_independiente_san-martin-san-juan,independiente,Juan Fernando Caicedo,73,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-05-19_independiente_san-martin-san-juan,san-martin-san-juan,Humberto Osorio Botello,57,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_Independiente_season
 2013-05-19_union-santa-fe_river-plate,river-plate,Rodrigo Mora,84,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
 2013-05-19_union-santa-fe_river-plate,river-plate,Rogelio Funes Mori,36,gol,https://en.wikipedia.org/wiki/2012%E2%80%9313_Club_Atl%C3%A9tico_River_Plate_season
@@ -10972,9 +10977,9 @@ match_id,team_id,player,minute,kind,source_ref
 2014-03-29_atletico-rafaela_racing-club,atletico-rafaela,Rodrigo Jofré,18,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Racing
 2014-03-29_atletico-rafaela_racing-club,racing-club,Cristián Rami,84,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Racing
 2014-03-29_atletico-rafaela_racing-club,racing-club,Nicolás Arguello,82,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Racing
-2014-03-29_independiente_talleres,independiente,Facundo Parra,19,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Talleres
-2014-03-29_independiente_talleres,independiente,Facundo Parra,39,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Talleres
-2014-03-29_independiente_talleres,independiente,Facundo Parra,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_Talleres
+2014-03-29_independiente_talleres,independiente,Facundo Parra,19,gol,https://en.wikipedia.org/wiki/2013%E2%80%9314_Club_Atl%C3%A9tico_Independiente_season
+2014-03-29_independiente_talleres,independiente,Facundo Parra,39,gol,https://en.wikipedia.org/wiki/2013%E2%80%9314_Club_Atl%C3%A9tico_Independiente_season
+2014-03-29_independiente_talleres,independiente,Facundo Parra,69,gol,https://en.wikipedia.org/wiki/2013%E2%80%9314_Club_Atl%C3%A9tico_Independiente_season
 2014-03-29_newells-old-boys_quilmes,newells-old-boys,David Trezeguet,78,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014
 2014-03-29_newells-old-boys_quilmes,quilmes,Gonzalo Matías Ríos,89,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2013-14_%28Argentina%29_-_Resultados_del_Torneo_Final_2014
 2014-03-29_velez-sarsfield_gimnasia-la-plata,gimnasia-la-plata,Rodrigo Contreras,21,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2013-14_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield
@@ -20585,6 +20590,8 @@ match_id,team_id,player,minute,kind,source_ref
 2022-06-29_talleres_colon,colon,Ramón Ábila,61,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-06-29_talleres_colon,talleres,A. Franco,87,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-06-29_velez-sarsfield_river-plate,velez-sarsfield,Lucas Janson,14,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
+2022-06-30_fortaleza-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Leandro Díaz,63,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-06-30_fortaleza-bra_estudiantes-de-la-plata,fortaleza-bra,Silvio Romero,55,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-06-30_independiente-del-valle-ecu_lanus,independiente-del-valle-ecu,Jaime Ayoví,90+4,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Independiente_del_Valle
 2022-06-30_independiente-del-valle-ecu_lanus,independiente-del-valle-ecu,Richard Schunke,45+3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Independiente_del_Valle
 2022-06-30_independiente-del-valle-ecu_lanus,lanus,Tomás Belmonte,60,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Independiente_del_Valle
@@ -20607,6 +20614,9 @@ match_id,team_id,player,minute,kind,source_ref
 2022-07-06_argentinos-juniors_defensa-y-justicia,defensa-y-justicia,Facundo Gutiérrez,37,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
 2022-07-06_colon_talleres,talleres,A. Martino,97,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-07-06_colon_talleres,talleres,F. Girotti,47,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2022-07-07_estudiantes-de-la-plata_fortaleza-bra,estudiantes-de-la-plata,Franco Zapiola,57,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-07-07_estudiantes-de-la-plata_fortaleza-bra,estudiantes-de-la-plata,Manuel Castro,47,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-07-07_estudiantes-de-la-plata_fortaleza-bra,estudiantes-de-la-plata,Manuel Castro,9,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-07-08_rosario-central_sarmiento-junin,rosario-central,Facundo Buonanotte,76,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Rosario_Central
 2022-07-09_san-lorenzo_boca-juniors,boca-juniors,Marcos Rojo,27,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-07-09_san-lorenzo_boca-juniors,san-lorenzo,Adam Bareiro,53,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
@@ -20680,6 +20690,8 @@ match_id,team_id,player,minute,kind,source_ref
 2022-08-03_aldosivi_newells-old-boys,newells-old-boys,Guillermo Balzi,20,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
 2022-08-03_aldosivi_newells-old-boys,newells-old-boys,Juan Garro,31,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
 2022-08-03_aldosivi_newells-old-boys,newells-old-boys,Juan Garro,57,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
+2022-08-03_velez-sarsfield_talleres,talleres,Michael Santos,81,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-03_velez-sarsfield_talleres,talleres,Rodrigo Garro,87,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-08-03_velez-sarsfield_talleres,velez-sarsfield,Giorgian De Arrascaeta,5,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
 2022-08-03_velez-sarsfield_talleres,velez-sarsfield,Giorgian De Arrascaeta,73,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
 2022-08-03_velez-sarsfield_talleres,velez-sarsfield,Julián Fernández,90,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
@@ -20700,6 +20712,7 @@ match_id,team_id,player,minute,kind,source_ref
 2022-08-10_talleres_velez-sarsfield,velez-sarsfield,Julián Fernández,78,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
 2022-08-11_colon_arsenal-sarandi,arsenal-sarandi,Gariglio,53,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2022-08-11_colon_arsenal-sarandi,colon,Tomás Sandoval,37,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2022-08-11_estudiantes-de-la-plata_athletico-paranaense-bra,athletico-paranaense-bra,Vitor Roque,90+6,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-08-13_river-plate_newells-old-boys,newells-old-boys,Pablo Javier Pérez,63,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
 2022-08-13_river-plate_newells-old-boys,river-plate,Javier Pinola,71,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
 2022-08-13_river-plate_newells-old-boys,river-plate,Matías Suárez,79,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
@@ -20739,12 +20752,19 @@ match_id,team_id,player,minute,kind,source_ref
 2022-08-31_defensa-y-justicia_river-plate,river-plate,Pablo Solari,3,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
 2022-08-31_defensa-y-justicia_river-plate,river-plate,Pablo Solari,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
 2022-08-31_defensa-y-justicia_river-plate,river-plate,Pablo Solari,81,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
+2022-08-31_velez-sarsfield_flamengo-bra,flamengo-bra,Pedro,32,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-31_velez-sarsfield_flamengo-bra,flamengo-bra,Pedro,61,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-31_velez-sarsfield_flamengo-bra,flamengo-bra,Pedro,83,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-31_velez-sarsfield_flamengo-bra,flamengo-bra,Éverton Ribeiro,45+1,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-09-03_rosario-central_talleres,rosario-central,Alan Marinelli,14,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Rosario_Central
 2022-09-04_colon_boca-juniors,boca-juniors,Luca Langoni,73,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-09-04_colon_boca-juniors,boca-juniors,Norberto Briasco,10,gol,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-09-04_colon_boca-juniors,colon,Luis Miguel Rodríguez,39,penal,https://en.wikipedia.org/wiki/2022_Club_Atl%C3%A9tico_Boca_Juniors_season
 2022-09-04_river-plate_barracas-central,river-plate,Miguel Borja,93,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
 2022-09-04_river-plate_barracas-central,river-plate,Nicolás de la Cruz Arcosa,24,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_River_Plate
+2022-09-07_flamengo-bra_velez-sarsfield,flamengo-bra,Marinho,68,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-09-07_flamengo-bra_velez-sarsfield,flamengo-bra,Pedro,42,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-09-07_flamengo-bra_velez-sarsfield,velez-sarsfield,Lucas Pratto,21,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-09-07_quilmes_deportivo-madryn,deportivo-madryn,Cristian González,90+1,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
 2022-09-07_quilmes_deportivo-madryn,quilmes,Batista,36,gol,https://en.wikipedia.org/wiki/2021%E2%80%9322_Copa_Argentina
 2022-09-07_talleres_newells-old-boys,newells-old-boys,Juan Manuel García,45+1,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2022_del_Club_Atl%C3%A9tico_Talleres
@@ -21493,6 +21513,8 @@ match_id,team_id,player,minute,kind,source_ref
 2023-07-29_independiente_boca-juniors,boca-juniors,Nicolás Valentini,76,gol,https://en.wikipedia.org/wiki/2023_Club_Atl%C3%A9tico_Boca_Juniors_season
 2023-07-30_arsenal-sarandi_colon,arsenal-sarandi,Facundo Pons,96,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2023-07-30_arsenal-sarandi_colon,arsenal-sarandi,Paolo Goltz,36,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_Col%C3%B3n
+2023-08-01_argentinos-juniors_fluminense-bra,argentinos-juniors,Gabriel Ávalos,14,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-01_argentinos-juniors_fluminense-bra,fluminense-bra,Samuel Xavier,87,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
 2023-08-01_corinthians-bra_newells-old-boys,corinthians-bra,Wesley Gassova,65,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-01_corinthians-bra_newells-old-boys,corinthians-bra,Yuri Alberto,57,penal,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-01_corinthians-bra_newells-old-boys,newells-old-boys,Marcos Portillo,45+4,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
@@ -21506,9 +21528,17 @@ match_id,team_id,player,minute,kind,source_ref
 2023-08-02_estudiantes-de-la-plata_goias-bra,estudiantes-de-la-plata,Benjamín Rollheiser,63,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-02_estudiantes-de-la-plata_goias-bra,estudiantes-de-la-plata,Benjamín Rollheiser,84,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-02_estudiantes-de-la-plata_goias-bra,estudiantes-de-la-plata,Guido Carrillo,54,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
+2023-08-03_atletico-nacional-col_racing-club,atletico-nacional-col,Cristián Zapata,34,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-03_atletico-nacional-col_racing-club,atletico-nacional-col,Jefferson Duque,61,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-03_atletico-nacional-col_racing-club,atletico-nacional-col,Maximiliano Cantera,83,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-03_atletico-nacional-col_racing-club,atletico-nacional-col,Maximiliano Cantera,90+5,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-03_atletico-nacional-col_racing-club,racing-club,Gonzalo Piovi,87,penal,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-03_atletico-nacional-col_racing-club,racing-club,Gonzalo Piovi,90+4,penal,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
 2023-08-03_banfield_estudiantes-rio-cuarto,estudiantes-rio-cuarto,Nicolás Talpone,22,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
 2023-08-03_belgrano_claypole,belgrano,Barrea,43,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
 2023-08-03_san-lorenzo_sao-paulo-bra,san-lorenzo,Adam Bareiro,51,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
+2023-08-08_fluminense-bra_argentinos-juniors,fluminense-bra,John Kennedy,90+7,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-08_fluminense-bra_argentinos-juniors,fluminense-bra,Samuel Xavier,86,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
 2023-08-08_internacional-bra_river-plate,internacional-bra,Alan Patrick,77,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-08-08_internacional-bra_river-plate,internacional-bra,Gabriel Mercado,69,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
 2023-08-08_internacional-bra_river-plate,river-plate,Robert Rojas Chávez,89,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2023_del_Club_Atl%C3%A9tico_River_Plate
@@ -21520,6 +21550,9 @@ match_id,team_id,player,minute,kind,source_ref
 2023-08-09_goias-bra_estudiantes-de-la-plata,estudiantes-de-la-plata,Gastón Benedetti,5,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-09_instituto_huracan,huracan,Juan Gauto,77,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
 2023-08-09_instituto_huracan,huracan,Walter Mazzantti,38,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
+2023-08-10_racing-club_atletico-nacional-col,racing-club,Axel Agustín Ojeda,50,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-10_racing-club_atletico-nacional-col,racing-club,Juan Felipe Aguirre,56,en contra,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
+2023-08-10_racing-club_atletico-nacional-col,racing-club,Roger Martínez,28,gol,https://en.wikipedia.org/wiki/2023_Copa_Libertadores_final_stages
 2023-08-10_sao-paulo-bra_san-lorenzo,sao-paulo-bra,Jonathan Calleri,45,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-10_sao-paulo-bra_san-lorenzo,sao-paulo-bra,Luciano,67,gol,https://en.wikipedia.org/wiki/2023_Copa_Sudamericana_final_stages
 2023-08-15_colon_lanus,colon,Jorge Benítez,82,gol,https://en.wikipedia.org/wiki/2023_Copa_Argentina
@@ -22334,6 +22367,8 @@ match_id,team_id,player,minute,kind,source_ref
 2024-08-12_gimnasia-y-tiro_colon,gimnasia-y-tiro,Juan Rocca,41,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Col%C3%B3n
 2024-08-13_huachipato-chi_racing-club,racing-club,Adrián Martínez,32,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final_stages
 2024-08-13_huachipato-chi_racing-club,racing-club,Juan Fernando Quintero,89,penal,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final_stages
+2024-08-13_san-lorenzo_atletico-mineiro-bra,atletico-mineiro-bra,Paulinho,58,gol,https://en.wikipedia.org/wiki/2024_Copa_Libertadores_final_stages
+2024-08-13_san-lorenzo_atletico-mineiro-bra,san-lorenzo,Alexis Cuello,17,gol,https://en.wikipedia.org/wiki/2024_Copa_Libertadores_final_stages
 2024-08-14_argentinos-juniors_huracan,argentinos-juniors,Alan Rodríguez,90+2,gol,https://en.wikipedia.org/wiki/2024_Copa_Argentina
 2024-08-14_argentinos-juniors_huracan,huracan,Ramón Ábila,53,gol,https://en.wikipedia.org/wiki/2024_Copa_Argentina
 2024-08-14_liga-de-quito-ecu_lanus,lanus,Gonzalo Pérez,23,gol,https://en.wikipedia.org/wiki/2024_Club_Atl%C3%A9tico_Lan%C3%BAs_season
@@ -22357,6 +22392,7 @@ match_id,team_id,player,minute,kind,source_ref
 2024-08-18_boca-juniors_san-lorenzo,boca-juniors,Milton Giménez,50,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-08-18_boca-juniors_san-lorenzo,san-lorenzo,Andrés Vombergar,20,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-08-18_boca-juniors_san-lorenzo,san-lorenzo,Iván Leguizamón,90+6,penal,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
+2024-08-20_atletico-mineiro-bra_san-lorenzo,atletico-mineiro-bra,Rodrigo Battaglia,65,gol,https://en.wikipedia.org/wiki/2024_Copa_Libertadores_final_stages
 2024-08-20_racing-club_huachipato-chi,huachipato-chi,Brayan Palmezano,48,penal,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final_stages
 2024-08-20_racing-club_huachipato-chi,racing-club,Adrián Martínez,26,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final_stages
 2024-08-20_racing-club_huachipato-chi,racing-club,Agustín Almendra,55,gol,https://en.wikipedia.org/wiki/2024_Copa_Sudamericana_final_stages

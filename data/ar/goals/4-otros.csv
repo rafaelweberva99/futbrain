@@ -1,0 +1,155 @@
+match_id,team_id,player,minute,kind,source_ref
+2007-11-03_belgrano_talleres,talleres,Iván Borghello,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_cordob%C3%A9s
+2007-11-24_nueva-chicago_almirante-brown,nueva-chicago,Ariel Nahuelpán,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Almirante_Brown-Nueva_Chicago
+2007-11-24_nueva-chicago_almirante-brown,nueva-chicago,Martín Vitali,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Almirante_Brown-Nueva_Chicago
+2009-08-22_chacarita-juniors_tigre,chacarita-juniors,Daniel Pereira,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
+2009-08-22_chacarita-juniors_tigre,tigre,Leandro Lazzaro,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
+2009-08-22_chacarita-juniors_tigre,tigre,Leandro Lazzaro,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Facundo Parra,53,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,22,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,45,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-09-27_racing-club_independiente,independiente,Gandín,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_de_Avellaneda
+2009-09-27_racing-club_independiente,independiente,Gandín,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_de_Avellaneda
+2009-09-27_racing-club_independiente,racing-club,Ledesma,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_de_Avellaneda
+2009-10-08_racing-club_boca-juniors,boca-juniors,Viatri,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Boca_Juniors-Racing_Club
+2009-10-08_racing-club_boca-juniors,boca-juniors,Viatri,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Boca_Juniors-Racing_Club
+2009-10-08_racing-club_boca-juniors,racing-club,Caballero,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Boca_Juniors-Racing_Club
+2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,4,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,79,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
+2010-08-28_rosario-central_san-martin-tucuman,san-martin-tucuman,Facundo Oreja,21,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2010-12-13_atletico-tucuman_deportivo-merlo,atletico-tucuman,Cristian Chavez,11,gol,promiedos:beadia
+2010-12-13_atletico-tucuman_deportivo-merlo,atletico-tucuman,Daniel Delgado,27,en contra,promiedos:beadia
+2010-12-13_atletico-tucuman_deportivo-merlo,deportivo-merlo,Daniel Delgado,39,gol,promiedos:beadia
+2011-02-05_chacarita-juniors_atletico-tucuman,chacarita-juniors,Jorge Torres Nilo,24,penal,promiedos:bfddbg
+2011-02-11_independiente-rivadavia_atletico-tucuman,atletico-tucuman,Battaglia,61,gol,promiedos:bffaci
+2011-02-11_independiente-rivadavia_atletico-tucuman,independiente-rivadavia,Ferradas,80,gol,promiedos:bffaci
+2011-02-28_instituto_atletico-tucuman,atletico-tucuman,Cristian Gabriel Chavez,60,gol,promiedos:bfibjc
+2011-03-03_almirante-brown_ferro-carril-oeste,almirante-brown,Jose Luis Garcia,28,gol,promiedos:bfjfch
+2011-03-03_almirante-brown_ferro-carril-oeste,ferro-carril-oeste,Oscar Altamirano,82,gol,promiedos:bfjfch
+2011-03-04_gimnasia-jujuy_independiente-rivadavia,gimnasia-jujuy,Mauro Pajon,8,gol,promiedos:bfjfci
+2011-03-05_defensa-y-justicia_deportivo-merlo,deportivo-merlo,Conti,10,gol,promiedos:bfjfcj
+2011-03-05_defensa-y-justicia_deportivo-merlo,deportivo-merlo,Guillermo Pereyra,90,gol,promiedos:bfjfcj
+2011-03-06_patronato_atletico-tucuman,atletico-tucuman,Enzo D. Maidana,22,gol,promiedos:bfjifj
+2011-03-06_patronato_atletico-tucuman,patronato,Leonardo Roda,8,gol,promiedos:bfjifj
+2011-03-06_patronato_atletico-tucuman,patronato,Franco Miranda,62,gol,promiedos:bfjifj
+2011-03-12_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Lucas Bovaglio,76,gol,promiedos:bgbabh
+2011-03-12_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Cesar Carignano,87,gol,promiedos:bgbabh
+2011-03-12_atletico-rafaela_san-martin-tucuman,san-martin-tucuman,Miguel Angel Fernandez,54,gol,promiedos:bgbabh
+2011-03-12_cai_belgrano,belgrano,Cesar Pereyra,34,gol,promiedos:bgbabd
+2011-03-12_cai_belgrano,cai,Luis Vidal,78,gol,promiedos:bgbabd
+2011-03-12_chacarita-juniors_defensa-y-justicia,chacarita-juniors,Miguel Alba,90,gol,promiedos:bgbabe
+2011-03-12_deportivo-merlo_almirante-brown,almirante-brown,Facundo Melivilo,16,gol,promiedos:bgbabf
+2011-03-12_deportivo-merlo_almirante-brown,almirante-brown,Daniel Vega,20,gol,promiedos:bgbabf
+2011-03-12_ferro-carril-oeste_san-martin-san-juan,ferro-carril-oeste,Juan Manuel Herbella,64,gol,promiedos:bgbabi
+2011-03-17_almirante-brown_chacarita-juniors,chacarita-juniors,Toledo Damian,58,penal,promiedos:bgbidg
+2011-03-20_gimnasia-jujuy_instituto,gimnasia-jujuy,Balvorin,47,penal,promiedos:bgcdea
+2011-03-20_gimnasia-jujuy_instituto,gimnasia-jujuy,Balvorin,78,gol,promiedos:bgcdea
+2011-03-20_gimnasia-jujuy_instituto,gimnasia-jujuy,Benedetto,83,gol,promiedos:bgcdea
+2011-03-20_gimnasia-jujuy_instituto,instituto,Torresi,8,gol,promiedos:bgcdea
+2011-03-20_gimnasia-jujuy_instituto,instituto,Zapata,32,penal,promiedos:bgcdea
+2011-03-20_gimnasia-jujuy_instituto,instituto,Klimowics,66,gol,promiedos:bgcdea
+2011-03-20_patronato_tiro-federal,patronato,Diego Jara,16,gol,promiedos:bgcddj
+2011-03-20_patronato_tiro-federal,patronato,Leonardo Roda,35,gol,promiedos:bgcddj
+2011-03-20_patronato_tiro-federal,patronato,Diego Jara,68,gol,promiedos:bgcddj
+2011-03-20_patronato_tiro-federal,patronato,Guzman,87,gol,promiedos:bgcddj
+2011-03-20_patronato_tiro-federal,tiro-federal,Gonzalo Cozzoni,36,gol,promiedos:bgcddj
+2011-03-25_chacarita-juniors_san-martin-san-juan,san-martin-san-juan,Sebastian Penco,34,gol,promiedos:bgdbai
+2011-03-25_tiro-federal_union-santa-fe,union-santa-fe,Matias Quiroga,39,gol,promiedos:bgdbaj
+2011-03-25_tiro-federal_union-santa-fe,union-santa-fe,Fausto Montero,44,gol,promiedos:bgdbaj
+2011-03-26_atletico-rafaela_patronato,atletico-rafaela,Luis Lagrutta,90,gol,promiedos:bgdeee
+2011-03-26_deportivo-merlo_belgrano,belgrano,Lucas Parodi,16,gol,promiedos:bgdeed
+2011-03-26_deportivo-merlo_belgrano,belgrano,Cesar Mansanelli,78,gol,promiedos:bgdeed
+2011-03-27_boca-unidos_defensa-y-justicia,boca-unidos,Nunez,56,gol,promiedos:bgdfhg
+2011-03-27_boca-unidos_defensa-y-justicia,boca-unidos,Aldo Visconti,77,gol,promiedos:bgdfhg
+2011-03-27_boca-unidos_defensa-y-justicia,defensa-y-justicia,Menghini,60,gol,promiedos:bgdfhg
+2011-03-27_boca-unidos_defensa-y-justicia,defensa-y-justicia,Victor Piriz,86,gol,promiedos:bgdfhg
+2011-03-27_ferro-carril-oeste_san-martin-tucuman,ferro-carril-oeste,Federico Lertora,38,gol,promiedos:bgdfhh
+2011-04-07_atletico-tucuman_defensa-y-justicia,atletico-tucuman,Alvarez,9,gol,promiedos:bgfhfi
+2011-04-23_deportivo-merlo_cai,cai,Jose Loncon,12,gol,promiedos:bgiedc
+2011-04-23_deportivo-merlo_cai,deportivo-merlo,Nicolas Minici,40,gol,promiedos:bgiedc
+2011-04-24_atletico-tucuman_san-martin-san-juan,atletico-tucuman,Chevez,88,penal,promiedos:bgifej
+2011-04-24_atletico-tucuman_san-martin-san-juan,san-martin-san-juan,Poggi,7,gol,promiedos:bgifej
+2011-04-24_atletico-tucuman_san-martin-san-juan,san-martin-san-juan,Penco,39,gol,promiedos:bgifej
+2011-05-02_belgrano_atletico-tucuman,belgrano,Pereyra,57,gol,promiedos:bgjjgf
+2011-05-02_belgrano_atletico-tucuman,belgrano,Pereyra,83,gol,promiedos:bgjjgf
+2011-05-12_belgrano_union-santa-fe,belgrano,Cesar Pereyra,12,gol,promiedos:bhbfcd
+2011-05-12_belgrano_union-santa-fe,belgrano,Martin Andrizzi,74,gol,promiedos:bhbfcd
+2011-05-12_belgrano_union-santa-fe,belgrano,Cesar Pereyra,86,gol,promiedos:bhbfcd
+2011-05-12_belgrano_union-santa-fe,union-santa-fe,Paulo Rosales,76,gol,promiedos:bhbfcd
+2011-05-12_belgrano_union-santa-fe,union-santa-fe,Jorge Velazquez,80,gol,promiedos:bhbfcd
+2011-05-13_patronato_defensa-y-justicia,defensa-y-justicia,Piriz,69,gol,promiedos:bhbfce
+2011-05-13_patronato_defensa-y-justicia,defensa-y-justicia,Leandro Fernandez (DE),78,gol,promiedos:bhbfce
+2011-05-16_san-martin-san-juan_gimnasia-jujuy,gimnasia-jujuy,Jorge Luis Luna,8,gol,promiedos:bhbjdc
+2011-05-16_san-martin-san-juan_gimnasia-jujuy,san-martin-san-juan,Mariano Messera,11,gol,promiedos:bhbjdc
+2011-05-16_san-martin-san-juan_gimnasia-jujuy,san-martin-san-juan,Poggi,81,gol,promiedos:bhbjdc
+2011-05-21_atletico-tucuman_atletico-rafaela,atletico-rafaela,Oscar Carniello,18,gol,promiedos:bhcgaa
+2011-05-21_atletico-tucuman_atletico-rafaela,atletico-rafaela,Nicolas Castro,68,gol,promiedos:bhcgaa
+2011-05-22_boca-unidos_ferro-carril-oeste,boca-unidos,Visconti,40,gol,promiedos:bhcgab
+2011-05-22_boca-unidos_ferro-carril-oeste,boca-unidos,Cristian Nunez,49,gol,promiedos:bhcgab
+2011-05-22_boca-unidos_ferro-carril-oeste,boca-unidos,Cristian Nunez,82,gol,promiedos:bhcgab
+2011-05-22_boca-unidos_ferro-carril-oeste,ferro-carril-oeste,Santiago Fernandez,18,gol,promiedos:bhcgab
+2011-05-22_boca-unidos_ferro-carril-oeste,ferro-carril-oeste,Pereyra,23,gol,promiedos:bhcgab
+2011-05-28_cai_atletico-tucuman,atletico-tucuman,Chavez,80,gol,promiedos:bhdbeb
+2011-05-28_cai_atletico-tucuman,cai,Malcorra,40,gol,promiedos:bhdbeb
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Cesar Carignano,12,gol,promiedos:bhebda
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Cesar Carignano,45,gol,promiedos:bhebda
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Cesar Carignano,47,gol,promiedos:bhebda
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Cesar Carignano,52,gol,promiedos:bhebda
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Federico Gonzalez,70,gol,promiedos:bhebda
+2011-06-11_atletico-rafaela_gimnasia-jujuy,atletico-rafaela,Nicolas Aguirre,89,gol,promiedos:bhebda
+2011-06-11_deportivo-merlo_atletico-tucuman,atletico-tucuman,Hector Alvarez,17,gol,promiedos:bheadh
+2011-06-11_deportivo-merlo_atletico-tucuman,atletico-tucuman,Omar Gallardo,73,gol,promiedos:bheadh
+2011-06-11_deportivo-merlo_atletico-tucuman,deportivo-merlo,Diego Sequeira,11,gol,promiedos:bheadh
+2011-06-11_deportivo-merlo_atletico-tucuman,deportivo-merlo,Diego Ceballos,46,gol,promiedos:bheadh
+2011-06-11_deportivo-merlo_atletico-tucuman,deportivo-merlo,Diego Ceballos,78,penal,promiedos:bheadh
+2011-06-12_cai_union-santa-fe,cai,Carlos Ponce,59,gol,promiedos:bhebdb
+2011-06-12_cai_union-santa-fe,union-santa-fe,Matias Soto Torres,10,gol,promiedos:bhebdb
+2011-06-12_cai_union-santa-fe,union-santa-fe,Leandro Zarate,80,gol,promiedos:bhebdb
+2011-06-12_patronato_san-martin-san-juan,san-martin-san-juan,Federico Poggi,10,gol,promiedos:bhebdc
+2011-06-12_patronato_san-martin-san-juan,san-martin-san-juan,Sebastian Penco,81,gol,promiedos:bhebdc
+2011-06-26_san-martin-san-juan_gimnasia-la-plata,san-martin-san-juan,Emison da Conceiçao,,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_%28San_Juan%29
+2011-06-30_gimnasia-la-plata_san-martin-san-juan,gimnasia-la-plata,Vizcarra,,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_%28San_Juan%29
+2011-06-30_gimnasia-la-plata_san-martin-san-juan,san-martin-san-juan,Sebastián Penco,,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_%28San_Juan%29
+2011-08-26_instituto_atletico-tucuman,instituto,Osvaldo Barsottini,17,gol,promiedos:bifbff
+2011-08-26_instituto_atletico-tucuman,instituto,Paulo Dybala,37,gol,promiedos:bifbff
+2011-08-27_independiente-rivadavia_quilmes,quilmes,Telechea,89,gol,promiedos:bifbfg
+2011-09-18_huracan_independiente-rivadavia,huracan,Nahuel Betancourt Oviedo,1,gol,promiedos:bijhie
+2011-09-18_huracan_independiente-rivadavia,huracan,Emiliano Lencina,24,gol,promiedos:bijhie
+2011-09-18_huracan_independiente-rivadavia,huracan,Martin Lopez,26,gol,promiedos:bijhie
+2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,Bustamante,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
+2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,More,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
+2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,Pereyra,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
+2013-03-13_central-norte_banfield,banfield,Cristian Molina,71,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_%28Salta%29
+2013-03-13_central-norte_banfield,banfield,Gustavo Toledo,34,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_%28Salta%29
+2013-03-13_central-norte_banfield,central-norte,Enzo Noir,42,gol,https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_%28Salta%29
+2014-05-02_huracan_douglas-haig,douglas-haig,Pablo Mazza,50,gol,promiedos:fchhjc
+2014-05-02_huracan_douglas-haig,huracan,Carusol.,57,gol,promiedos:fchhjc
+2014-05-02_huracan_douglas-haig,huracan,Cristian Espinoza,62,gol,promiedos:fchhjc
+2014-08-06_kashiwa-reysol-jpn_lanus,kashiwa-reysol-jpn,Kaoru Takayama,43,gol,https://en.wikipedia.org/wiki/2014_Suruga_Bank_Championship
+2014-08-06_kashiwa-reysol-jpn_lanus,kashiwa-reysol-jpn,Leandro Montera da Silva,88,penal,https://en.wikipedia.org/wiki/2014_Suruga_Bank_Championship
+2014-08-06_kashiwa-reysol-jpn_lanus,lanus,Tatsuya Masushima,59,en contra,https://en.wikipedia.org/wiki/2014_Suruga_Bank_Championship
+2015-11-15_los-andes_guillermo-brown,guillermo-brown,Flavio Ciampichetti,46,gol,promiedos:jbecfg
+2015-11-15_los-andes_guillermo-brown,guillermo-brown,L. Nieto,85,gol,promiedos:jbecfg
+2015-11-15_los-andes_guillermo-brown,los-andes,D. Galeano,45,gol,promiedos:jbecfg
+2015-11-15_los-andes_guillermo-brown,los-andes,A. Noriega,68,gol,promiedos:jbecfg
+2017-07-09_chacarita-juniors_juventud-unida-gualeguaychu,chacarita-juniors,Rodolfo Salinas,24,gol,promiedos:bbghjgg
+2017-07-09_chacarita-juniors_juventud-unida-gualeguaychu,chacarita-juniors,N. Oroz,30,gol,promiedos:bbghjgg
+2017-07-09_chacarita-juniors_juventud-unida-gualeguaychu,juventud-unida-gualeguaychu,Álex Blanco,74,gol,promiedos:bbghjgg
+2018-10-04_colon_junior-col,colon,Matías Fritzler,74,gol,https://en.wikipedia.org/wiki/2018_Copa_Sudamericana_final_stages
+2018-10-04_colon_junior-col,junior-col,Daniel Moreno Mosquera,81,gol,https://en.wikipedia.org/wiki/2018_Copa_Sudamericana_final_stages
+2018-10-24_estudiantes-de-la-plata_newells-old-boys,estudiantes-de-la-plata,Mariano Pavone,71,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2020-12-12_sarmiento-junin_defensores-de-belgrano,sarmiento-junin,Mauro Albertengo,70,gol,promiedos:cejacah
+2021-03-01_atletico-tucuman_huracan,atletico-tucuman,Augusto Lotti,18,gol,promiedos:cgefcfe
+2021-03-01_atletico-tucuman_huracan,huracan,Lucas Merolla,32,gol,promiedos:cgefcfe
+2022-04-30_instituto_tristan-suarez,instituto,Santiago Rodríguez,45,gol,promiedos:dffjjgh
+2022-04-30_instituto_tristan-suarez,instituto,Santiago Rodríguez,45+8,gol,promiedos:dffjjgh
+2022-04-30_instituto_tristan-suarez,instituto,Jonathan Dellarossa,64,gol,promiedos:dffjjgh
+2022-08-03_velez-sarsfield_talleres,talleres,Michael Santos,81,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-03_velez-sarsfield_talleres,talleres,Rodrigo Garro,87,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2022-08-11_estudiantes-de-la-plata_athletico-paranaense-bra,athletico-paranaense-bra,Vitor Roque,90+6,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2024-02-17_nueva-chicago_chaco-for-ever,nueva-chicago,Facundo Castro,39,gol,promiedos:eaedjdb
+2024-02-17_nueva-chicago_chaco-for-ever,nueva-chicago,Agustin Paz,62,gol,promiedos:eaedjdb
+2024-03-17_estudiantes-de-la-plata_boca-juniors,estudiantes-de-la-plata,Marcelo Javier Correa,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
+2024-04-14_patronato_san-miguel,san-miguel,Diego Sosa,89,gol,promiedos:eaeibdd
+2026-08-05_almagro_gimnasia-y-tiro,gimnasia-y-tiro,Lautaro Gordillo,34,gol,promiedos:egedjga
+2026-08-05_almagro_gimnasia-y-tiro,gimnasia-y-tiro,Lautaro Gordillo,72,gol,promiedos:egedjga

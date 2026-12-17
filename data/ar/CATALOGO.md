@@ -185,6 +185,20 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Arsenal–Olimpo del Transición 2014 fue el 22-08-2014 (ESPN, rhinoah); el anexo dice 22 de octubre por error.
   `goals/1c-wikipedia-extra.csv`: el mismo script sobre artículos bajados el 15-12-2026 (anexos de las liguillas
   pre-Libertadores y pre-Sudamericana 2015, versiones actuales de temporadas 2019-20 de clubes en en.wiki).
+  `wiki_goals.py` lee también `{{goal|22, 45}}` (varios minutos en un argumento) y `{{#invoke:football box|main`.
+  `goals/4-otros.csv` (17-12-2026): 94 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
+  marcador de la base. Promiedos (`promiedos:<id>`): B Nacional 2010-12, donde Promiedos llama «San Martín
+  Tucumán» a Atlético Tucumán y usa `cai-comodoro`, `san-martin` (San Juan), `desamparados-(san-juan)`; partidos
+  de la B 2012-2026 que Promiedos tiene con la fecha de la reprogramación (la base guarda la original);
+  Atlético Tucumán–Huracán de la Copa de la Liga 2021. Wikipedia: tablas de artículos de clásicos (Apertura 2009,
+  B 2007-08, sin minutos), temporada 2009-10 de River en en.wiki, Copa Argentina 2012-13, Promoción 2011
+  (artículo de San Martín de San Juan), Suruga 2014 y copas internacionales.
+  Sin goleadores posibles: Lanús–Chapecoense 2017, Independiente–Santos 2018 y San Lorenzo–Temuco 2018 (ganados
+  en mesa), Godoy Cruz–San Lorenzo 2024 (abandonado). Para revisar en la base (Promiedos difiere): Independiente
+  Rivadavia–Atlanta 2020-02-09 (0-0 en Promiedos), Chacarita–Gimnasia de Jujuy 2018-10-29 (0-0) y 21 partidos de
+  la B 2016 con `juventud-unida-universitario` que Promiedos da como Juventud Unida de Gualeguaychú.
+  B Nacional 2007-08 a 2009-10 y ago-oct 2010: sin fuente permitida con goleadores (RSSSF y los artículos de
+  temporada de es/en.wiki, revisadas todas sus versiones, solo traen resultados; Promiedos empieza en nov 2010).
   Primera desde 2011: faltan 22 lados de 11 910. Colón–Rafaela del Inicial 2013 no se jugó (resultado de
   escritorio, sin goles). Sin fuente permitida: la fecha 14 de la Superliga 2019-20 y algunos partidos
   reprogramados de 2018-2020 (Promiedos los tiene sin resultado y los artículos de temporada de en.wiki se

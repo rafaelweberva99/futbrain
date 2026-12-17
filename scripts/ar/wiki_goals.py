@@ -195,7 +195,9 @@ def parse_goals(field):
                 minute = args[k]
                 note = args[k + 1] if k + 1 < len(args) else ''
                 if minute or note:
-                    pairs.append((minute, note))
+                    # {{goal|22, 45}}: varios minutos en un mismo argumento
+                    parts = [x for x in re.split(r'\s*,\s*', minute) if x] if re.fullmatch(r"[\d+'\s,]+", minute or '-') else [minute]
+                    pairs += [(x, '') for x in parts[:-1]] + [(parts[-1] if parts else '', note)]
             if not pairs:
                 pairs = [('', '')]
             for minute, note in pairs:
@@ -219,7 +221,8 @@ def parse_score(s):
 
 
 def boxes(text, years=()):
-    for body in templates(text, ['football box collapsible', 'footballbox collapsible', 'football box', 'footballbox', 'partido']):
+    for body in templates(text, ['football box collapsible', 'footballbox collapsible', 'football box', 'footballbox', 'partido',
+                                '#invoke:football box']):
         p = split_params(body)
         if 'score' not in p and 'score1' in p and 'score2' in p:
             p['score'] = f"{p['score1']}–{p['score2']}"
