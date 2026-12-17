@@ -48,7 +48,7 @@ export default async function Home() {
               {[0, 1].flatMap((k) =>
                 [
                   `${summary.matches.toLocaleString(cfg.locale)} partidos`,
-                  "Primera desde 1990",
+                  `Primera desde ${summary.firstSeason ?? 1990}`,
                   "El Ascenso también cuenta",
                   "Copa Argentina",
                   "Libertadores",

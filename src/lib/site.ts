@@ -128,7 +128,7 @@ const AR_COPY: Copy = {
     },
     {
       title: "En las buenas y en las malas",
-      text: "La B también cuenta: Primera Nacional y B Nacional desde 1990. Si estuviste en el descenso y en la vuelta a Primera, queda en tu carnet.",
+      text: "La B también cuenta: Primera Nacional y B Nacional. Si estuviste en el descenso y en la vuelta a Primera, queda en tu carnet.",
     },
     {
       title: "Clásicos",
