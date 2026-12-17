@@ -194,8 +194,9 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   B 2007-08, sin minutos), temporada 2009-10 de River en en.wiki, Copa Argentina 2012-13, Promoción 2011
   (artículo de San Martín de San Juan), Suruga 2014 y copas internacionales.
   Sin goleadores posibles: Lanús–Chapecoense 2017, Independiente–Santos 2018 y San Lorenzo–Temuco 2018 (ganados
-  en mesa), Godoy Cruz–San Lorenzo 2024 (abandonado). Para revisar en la base (Promiedos difiere): Independiente
-  Rivadavia–Atlanta 2020-02-09 (0-0 en Promiedos), Chacarita–Gimnasia de Jujuy 2018-10-29 (0-0) y 21 partidos de
+  en mesa), Godoy Cruz–San Lorenzo 2024 (abandonado). Corregidos en `data/ar/corrections.csv` (confirmados por el usuario y
+  Promiedos): Independiente Rivadavia–Atlanta 2020-02-09 y Chacarita–Gimnasia de Jujuy 2018-10-29 fueron 0-0.
+  Para revisar en la base: 21 partidos de
   la B 2016 con `juventud-unida-universitario` que Promiedos da como Juventud Unida de Gualeguaychú.
   B Nacional 2007-08 a 2009-10 y ago-oct 2010: sin fuente permitida con goleadores (RSSSF y los artículos de
   temporada de es/en.wiki, revisadas todas sus versiones, solo traen resultados; Promiedos empieza en nov 2010).
