@@ -17,12 +17,28 @@ match_id,team_id,player,minute,kind,source_ref
 2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,4,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-11-07_newells-old-boys_river-plate,newells-old-boys,Joaquín Boghossian,79,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2010-08-28_rosario-central_san-martin-tucuman,san-martin-tucuman,Facundo Oreja,21,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2010-11_del_Club_Atl%C3%A9tico_Rosario_Central
+2010-11-25_instituto_ferro-carril-oeste,ferro-carril-oeste,Ezequiel Carballo,33,gol,promiedos:bddgha
 2010-12-13_atletico-tucuman_deportivo-merlo,atletico-tucuman,Cristian Chavez,11,gol,promiedos:beadia
 2010-12-13_atletico-tucuman_deportivo-merlo,atletico-tucuman,Daniel Delgado,27,en contra,promiedos:beadia
 2010-12-13_atletico-tucuman_deportivo-merlo,deportivo-merlo,Daniel Delgado,39,gol,promiedos:beadia
 2011-02-05_chacarita-juniors_atletico-tucuman,chacarita-juniors,Jorge Torres Nilo,24,penal,promiedos:bfddbg
 2011-02-11_independiente-rivadavia_atletico-tucuman,atletico-tucuman,Battaglia,61,gol,promiedos:bffaci
 2011-02-11_independiente-rivadavia_atletico-tucuman,independiente-rivadavia,Ferradas,80,gol,promiedos:bffaci
+2011-02-13_boca-unidos_instituto,boca-unidos,Aldo Visconti,90,gol,promiedos:bffbhd
+2011-02-13_boca-unidos_instituto,instituto,Osvaldo Basottini,37,gol,promiedos:bffbhd
+2011-02-13_boca-unidos_instituto,instituto,Juan Casado,46,gol,promiedos:bffbhd
+2011-02-13_boca-unidos_instituto,instituto,Leandro Lazaro,67,gol,promiedos:bffbhd
+2011-02-13_san-martin-tucuman_san-martin-san-juan,san-martin-san-juan,Sebastian Penco,63,gol,promiedos:bffbhe
+2011-02-13_san-martin-tucuman_san-martin-san-juan,san-martin-tucuman,Emanuel Centurion,20,gol,promiedos:bffbhe
+2011-02-13_san-martin-tucuman_san-martin-san-juan,san-martin-tucuman,Cristian Bustos,54,gol,promiedos:bffbhe
+2011-02-19_aldosivi_ferro-carril-oeste,aldosivi,Briones,11,gol,promiedos:bfghgb
+2011-02-19_aldosivi_ferro-carril-oeste,aldosivi,Cajaravilla,35,gol,promiedos:bfghgb
+2011-02-19_aldosivi_ferro-carril-oeste,aldosivi,Gigli,39,gol,promiedos:bfghgb
+2011-02-19_aldosivi_ferro-carril-oeste,aldosivi,Felipe Caicedo,54,gol,promiedos:bfghgb
+2011-02-19_aldosivi_ferro-carril-oeste,aldosivi,Barinaga,85,gol,promiedos:bfghgb
+2011-02-19_aldosivi_ferro-carril-oeste,ferro-carril-oeste,Aban,7,gol,promiedos:bfghgb
+2011-02-20_atletico-tucuman_boca-unidos,atletico-tucuman,Hector Alvarez,39,gol,promiedos:bfghgc
+2011-02-20_atletico-tucuman_boca-unidos,boca-unidos,Cristian Nunez,47,gol,promiedos:bfghgc
 2011-02-28_instituto_atletico-tucuman,atletico-tucuman,Cristian Gabriel Chavez,60,gol,promiedos:bfibjc
 2011-03-03_almirante-brown_ferro-carril-oeste,almirante-brown,Jose Luis Garcia,28,gol,promiedos:bfjfch
 2011-03-03_almirante-brown_ferro-carril-oeste,ferro-carril-oeste,Oscar Altamirano,82,gol,promiedos:bfjfch
@@ -32,6 +48,11 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-06_patronato_atletico-tucuman,atletico-tucuman,Enzo D. Maidana,22,gol,promiedos:bfjifj
 2011-03-06_patronato_atletico-tucuman,patronato,Leonardo Roda,8,gol,promiedos:bfjifj
 2011-03-06_patronato_atletico-tucuman,patronato,Franco Miranda,62,gol,promiedos:bfjifj
+2011-03-10_independiente-rivadavia_aldosivi,aldosivi,Dario Cajaravilla,13,gol,promiedos:bgaihb
+2011-03-10_independiente-rivadavia_aldosivi,aldosivi,Felipe Caicedo,53,gol,promiedos:bgaihb
+2011-03-10_independiente-rivadavia_aldosivi,aldosivi,Gigli,84,gol,promiedos:bgaihb
+2011-03-10_independiente-rivadavia_aldosivi,independiente-rivadavia,Mauricio Ferradas,28,gol,promiedos:bgaihb
+2011-03-10_independiente-rivadavia_aldosivi,independiente-rivadavia,Diego Caballero,43,gol,promiedos:bgaihb
 2011-03-12_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Lucas Bovaglio,76,gol,promiedos:bgbabh
 2011-03-12_atletico-rafaela_san-martin-tucuman,atletico-rafaela,Cesar Carignano,87,gol,promiedos:bgbabh
 2011-03-12_atletico-rafaela_san-martin-tucuman,san-martin-tucuman,Miguel Angel Fernandez,54,gol,promiedos:bgbabh
@@ -41,6 +62,7 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-12_deportivo-merlo_almirante-brown,almirante-brown,Facundo Melivilo,16,gol,promiedos:bgbabf
 2011-03-12_deportivo-merlo_almirante-brown,almirante-brown,Daniel Vega,20,gol,promiedos:bgbabf
 2011-03-12_ferro-carril-oeste_san-martin-san-juan,ferro-carril-oeste,Juan Manuel Herbella,64,gol,promiedos:bgbabi
+2011-03-14_instituto_union-santa-fe,union-santa-fe,Montero,28,gol,promiedos:bgbebe
 2011-03-17_almirante-brown_chacarita-juniors,chacarita-juniors,Toledo Damian,58,penal,promiedos:bgbidg
 2011-03-20_gimnasia-jujuy_instituto,gimnasia-jujuy,Balvorin,47,penal,promiedos:bgcdea
 2011-03-20_gimnasia-jujuy_instituto,gimnasia-jujuy,Balvorin,78,gol,promiedos:bgcdea
@@ -65,6 +87,14 @@ match_id,team_id,player,minute,kind,source_ref
 2011-03-27_boca-unidos_defensa-y-justicia,defensa-y-justicia,Victor Piriz,86,gol,promiedos:bgdfhg
 2011-03-27_ferro-carril-oeste_san-martin-tucuman,ferro-carril-oeste,Federico Lertora,38,gol,promiedos:bgdfhh
 2011-04-07_atletico-tucuman_defensa-y-justicia,atletico-tucuman,Alvarez,9,gol,promiedos:bgfhfi
+2011-04-14_atletico-rafaela_deportivo-merlo,atletico-rafaela,Nicolas Castro,30,gol,promiedos:bggjic
+2011-04-14_atletico-rafaela_deportivo-merlo,atletico-rafaela,Federico Gonzalez,60,gol,promiedos:bggjic
+2011-04-18_aldosivi_union-santa-fe,union-santa-fe,Jorge Velazquez,20,gol,promiedos:bghfec
+2011-04-21_tiro-federal_almirante-brown,almirante-brown,Bazan Vera,60,gol,promiedos:bgiefh
+2011-04-21_tiro-federal_almirante-brown,tiro-federal,Aparicio,10,gol,promiedos:bgiefh
+2011-04-22_chacarita-juniors_atletico-rafaela,atletico-rafaela,Cesar Carignano,75,gol,promiedos:bgibhi
+2011-04-22_chacarita-juniors_atletico-rafaela,atletico-rafaela,Oscar Carniello,83,gol,promiedos:bgibhi
+2011-04-22_chacarita-juniors_atletico-rafaela,chacarita-juniors,Damian Toledo,69,gol,promiedos:bgibhi
 2011-04-23_deportivo-merlo_cai,cai,Jose Loncon,12,gol,promiedos:bgiedc
 2011-04-23_deportivo-merlo_cai,deportivo-merlo,Nicolas Minici,40,gol,promiedos:bgiedc
 2011-04-24_atletico-tucuman_san-martin-san-juan,atletico-tucuman,Chevez,88,penal,promiedos:bgifej
@@ -72,6 +102,14 @@ match_id,team_id,player,minute,kind,source_ref
 2011-04-24_atletico-tucuman_san-martin-san-juan,san-martin-san-juan,Penco,39,gol,promiedos:bgifej
 2011-05-02_belgrano_atletico-tucuman,belgrano,Pereyra,57,gol,promiedos:bgjjgf
 2011-05-02_belgrano_atletico-tucuman,belgrano,Pereyra,83,gol,promiedos:bgjjgf
+2011-05-05_aldosivi_defensa-y-justicia,aldosivi,Felipe Caicedo,6,gol,promiedos:bhadhb
+2011-05-05_aldosivi_defensa-y-justicia,aldosivi,Pena,45,penal,promiedos:bhadhb
+2011-05-08_chacarita-juniors_ferro-carril-oeste,ferro-carril-oeste,jorge Pereyra Diaz,21,gol,promiedos:bhaiba
+2011-05-08_chacarita-juniors_ferro-carril-oeste,ferro-carril-oeste,Matias Garcia,61,gol,promiedos:bhaiba
+2011-05-08_chacarita-juniors_ferro-carril-oeste,ferro-carril-oeste,Jonathan Philippe,75,penal,promiedos:bhaiba
+2011-05-08_gimnasia-jujuy_almirante-brown,almirante-brown,Daniel Bazan Vera,90,gol,promiedos:bhaibb
+2011-05-08_gimnasia-jujuy_almirante-brown,gimnasia-jujuy,Fernando Machado,50,gol,promiedos:bhaibb
+2011-05-08_gimnasia-jujuy_almirante-brown,gimnasia-jujuy,Dario Benedetto,52,gol,promiedos:bhaibb
 2011-05-12_belgrano_union-santa-fe,belgrano,Cesar Pereyra,12,gol,promiedos:bhbfcd
 2011-05-12_belgrano_union-santa-fe,belgrano,Martin Andrizzi,74,gol,promiedos:bhbfcd
 2011-05-12_belgrano_union-santa-fe,belgrano,Cesar Pereyra,86,gol,promiedos:bhbfcd
@@ -79,6 +117,10 @@ match_id,team_id,player,minute,kind,source_ref
 2011-05-12_belgrano_union-santa-fe,union-santa-fe,Jorge Velazquez,80,gol,promiedos:bhbfcd
 2011-05-13_patronato_defensa-y-justicia,defensa-y-justicia,Piriz,69,gol,promiedos:bhbfce
 2011-05-13_patronato_defensa-y-justicia,defensa-y-justicia,Leandro Fernandez (DE),78,gol,promiedos:bhbfce
+2011-05-14_atletico-rafaela_instituto,atletico-rafaela,Ivan Furios,13,en contra,promiedos:bhbhbi
+2011-05-14_atletico-rafaela_instituto,atletico-rafaela,Federico Gonzalez,35,gol,promiedos:bhbhbi
+2011-05-14_atletico-rafaela_instituto,atletico-rafaela,Cesar Carignano,43,penal,promiedos:bhbhbi
+2011-05-14_atletico-rafaela_instituto,atletico-rafaela,Walter Serrano,54,gol,promiedos:bhbhbi
 2011-05-16_san-martin-san-juan_gimnasia-jujuy,gimnasia-jujuy,Jorge Luis Luna,8,gol,promiedos:bhbjdc
 2011-05-16_san-martin-san-juan_gimnasia-jujuy,san-martin-san-juan,Mariano Messera,11,gol,promiedos:bhbjdc
 2011-05-16_san-martin-san-juan_gimnasia-jujuy,san-martin-san-juan,Poggi,81,gol,promiedos:bhbjdc
@@ -113,9 +155,15 @@ match_id,team_id,player,minute,kind,source_ref
 2011-08-26_instituto_atletico-tucuman,instituto,Osvaldo Barsottini,17,gol,promiedos:bifbff
 2011-08-26_instituto_atletico-tucuman,instituto,Paulo Dybala,37,gol,promiedos:bifbff
 2011-08-27_independiente-rivadavia_quilmes,quilmes,Telechea,89,gol,promiedos:bifbfg
+2011-09-04_atletico-tucuman_gimnasia-jujuy,gimnasia-jujuy,Marcos Pirchio,1,gol,promiedos:biggdf
+2011-09-04_atletico-tucuman_gimnasia-jujuy,gimnasia-jujuy,Jorge Luis Luna,40,gol,promiedos:biggdf
 2011-09-18_huracan_independiente-rivadavia,huracan,Nahuel Betancourt Oviedo,1,gol,promiedos:bijhie
 2011-09-18_huracan_independiente-rivadavia,huracan,Emiliano Lencina,24,gol,promiedos:bijhie
 2011-09-18_huracan_independiente-rivadavia,huracan,Martin Lopez,26,gol,promiedos:bijhie
+2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Aldo Visconti,22,gol,promiedos:cdhggi
+2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Donatti,45,gol,promiedos:cdhggi
+2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Nunez,80,gol,promiedos:cdhggi
+2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Gonzalo Rios,90,gol,promiedos:cdhggi
 2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,Bustamante,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
 2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,More,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
 2013-03-06_atletico-tucuman_san-martin-tucuman,atletico-tucuman,Pereyra,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_tucumano
