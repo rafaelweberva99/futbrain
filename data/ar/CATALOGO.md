@@ -186,13 +186,16 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   `goals/1c-wikipedia-extra.csv`: el mismo script sobre artículos bajados el 15-12-2026 (anexos de las liguillas
   pre-Libertadores y pre-Sudamericana 2015, versiones actuales de temporadas 2019-20 de clubes en en.wiki).
   `wiki_goals.py` lee también `{{goal|22, 45}}` (varios minutos en un argumento) y `{{#invoke:football box|main`.
-  `goals/4-otros.csv` (17-12-2026): 119 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
+  `goals/4-otros.csv` (17 y 21-12-2026): 140 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
   marcador de la base. Promiedos (`promiedos:<id>`): B Nacional 2010-12, donde Promiedos llama «San Martín
   Tucumán» a Atlético Tucumán y usa `cai-comodoro`, `san-martin` (San Juan), `desamparados-(san-juan)`; partidos
   de la B 2012-2026 que Promiedos tiene con la fecha de la reprogramación (la base guarda la original);
   Atlético Tucumán–Huracán de la Copa de la Liga 2021. Wikipedia: tablas de artículos de clásicos (Apertura 2009,
   B 2007-08, sin minutos), temporada 2009-10 de River en en.wiki, Copa Argentina 2012-13, Promoción 2011
   (artículo de San Martín de San Juan), Suruga 2014 y copas internacionales.
+  Wikipedia en portugués e italiano (21-12-2026): Copa Diego Maradona 2020 y Copa de la Liga 2021 (pt.wiki),
+  fechas 1 y 2 del Apertura 2009 (pt.wiki, la única con fichas de ese torneo), temporadas de Chacarita 2022-2026
+  (it.wiki, `{{Incontro di club}}`). En pt/it/fr/de no hay goleadores por partido de la B 2007-2010.
   Sin goleadores posibles: Lanús–Chapecoense 2017, Independiente–Santos 2018 y San Lorenzo–Temuco 2018 (ganados
   en mesa), Godoy Cruz–San Lorenzo 2024 (abandonado). Corregidos en `data/ar/corrections.csv` (confirmados por el usuario y
   Promiedos): Independiente Rivadavia–Atlanta 2020-02-09 y Chacarita–Gimnasia de Jujuy 2018-10-29 fueron 0-0.

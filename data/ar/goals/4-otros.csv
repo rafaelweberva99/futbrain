@@ -2,9 +2,16 @@ match_id,team_id,player,minute,kind,source_ref
 2007-11-03_belgrano_talleres,talleres,Iván Borghello,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_cordob%C3%A9s
 2007-11-24_nueva-chicago_almirante-brown,nueva-chicago,Ariel Nahuelpán,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Almirante_Brown-Nueva_Chicago
 2007-11-24_nueva-chicago_almirante-brown,nueva-chicago,Martín Vitali,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Almirante_Brown-Nueva_Chicago
+2009-08-21_gimnasia-la-plata_godoy-cruz,godoy-cruz,Matías Maximiliano Jara,3,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
+2009-08-21_gimnasia-la-plata_godoy-cruz,godoy-cruz,Federico Higuaín,49,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
+2009-08-21_independiente_newells-old-boys,newells-old-boys,Juan Manuel Insaurralde,76,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
 2009-08-22_chacarita-juniors_tigre,chacarita-juniors,Daniel Pereira,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
 2009-08-22_chacarita-juniors_tigre,tigre,Leandro Lazzaro,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
 2009-08-22_chacarita-juniors_tigre,tigre,Leandro Lazzaro,,gol,https://es.wikipedia.org/wiki/Cl%C3%A1sico_Chacarita_Juniors-Tigre
+2009-08-23_boca-juniors_argentinos-juniors,argentinos-juniors,Gabriel Agustín Hauche,30,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
+2009-08-23_boca-juniors_argentinos-juniors,argentinos-juniors,Nicolás Andrés Gianni,46,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
+2009-08-23_boca-juniors_argentinos-juniors,boca-juniors,Guillermo Andrés Marino,46,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
+2009-08-23_boca-juniors_argentinos-juniors,boca-juniors,Guillermo Andrés Marino,51,gol,https://pt.wikipedia.org/wiki/Torneio_Apertura_de_2009_%28Argentina%29
 2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Facundo Parra,53,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,22,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
 2009-08-30_river-plate_chacarita-juniors,chacarita-juniors,Gustavo Alustiza,45,gol,https://en.wikipedia.org/wiki/2009%E2%80%9310_Club_Atl%C3%A9tico_River_Plate_season
@@ -186,9 +193,35 @@ match_id,team_id,player,minute,kind,source_ref
 2018-10-04_colon_junior-col,colon,Matías Fritzler,74,gol,https://en.wikipedia.org/wiki/2018_Copa_Sudamericana_final_stages
 2018-10-04_colon_junior-col,junior-col,Daniel Moreno Mosquera,81,gol,https://en.wikipedia.org/wiki/2018_Copa_Sudamericana_final_stages
 2018-10-24_estudiantes-de-la-plata_newells-old-boys,estudiantes-de-la-plata,Mariano Pavone,71,gol,https://es.wikipedia.org/wiki/Anexo%3ACampeonato_de_Primera_Divisi%C3%B3n_2018-19_%28Argentina%29_-_Resultados
+2020-10-30_gimnasia-la-plata_patronato,gimnasia-la-plata,Johan Carbonero,41,gol,https://it.wikipedia.org/wiki/Copa_Diego_Armando_Maradona
+2020-10-30_gimnasia-la-plata_patronato,gimnasia-la-plata,Maximiliano Coronel,56,gol,https://it.wikipedia.org/wiki/Copa_Diego_Armando_Maradona
+2020-10-30_gimnasia-la-plata_patronato,gimnasia-la-plata,Eric Ramírez,90+2,gol,https://it.wikipedia.org/wiki/Copa_Diego_Armando_Maradona
+2020-11-01_central-cordoba-sde_independiente,independiente,Claudio Riaño,7,en contra,https://it.wikipedia.org/wiki/Copa_Diego_Armando_Maradona
 2020-12-12_sarmiento-junin_defensores-de-belgrano,sarmiento-junin,Mauro Albertengo,70,gol,promiedos:cejacah
+2021-01-10_arsenal-sarandi_huracan,arsenal-sarandi,Bruno Báez,25,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_banfield_san-lorenzo,banfield,Fabián Bordagaray,44,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_banfield_san-lorenzo,banfield,Agustín Fontana,59,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_banfield_san-lorenzo,banfield,Martín Payero,88,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_banfield_san-lorenzo,banfield,Juan Pablo Álvarez,90+1,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_banfield_san-lorenzo,san-lorenzo,Víctor Salazar,63,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-10_gimnasia-la-plata_atletico-tucuman,atletico-tucuman,Marcelo Ortiz,61,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-11_estudiantes-de-la-plata_central-cordoba-sde,central-cordoba-sde,Abel Argañaraz,60,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-11_estudiantes-de-la-plata_central-cordoba-sde,central-cordoba-sde,Cristian Vega,90+2,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-01-11_estudiantes-de-la-plata_central-cordoba-sde,estudiantes-de-la-plata,Martín Cauteruccio,7,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2020
+2021-02-12_banfield_racing-club,banfield,Juan Álvarez,46,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-12_banfield_racing-club,banfield,Giuliano Galoppo,89,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-13_san-lorenzo_arsenal-sarandi,san-lorenzo,Bruno Pittón,5,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-13_san-lorenzo_arsenal-sarandi,san-lorenzo,Franco Di Santo,8,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-14_defensa-y-justicia_huracan,defensa-y-justicia,Walter Bou,25,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-14_defensa-y-justicia_huracan,defensa-y-justicia,Walter Bou,28,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-14_defensa-y-justicia_huracan,defensa-y-justicia,Gabriel Hachen,76,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
+2021-02-15_independiente_lanus,lanus,Guillermo Burdisso,68,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
 2021-03-01_atletico-tucuman_huracan,atletico-tucuman,Augusto Lotti,18,gol,promiedos:cgefcfe
 2021-03-01_atletico-tucuman_huracan,huracan,Lucas Merolla,32,gol,promiedos:cgefcfe
+2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Ricardo Darío Blanco,16,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
+2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Santiago Godoy,88,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
+2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Enzo Hoyos,90+8,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
+2022-04-10_chacarita-juniors_nueva-chicago,nueva-chicago,Tomás González,4,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
 2022-04-30_instituto_tristan-suarez,instituto,Santiago Rodríguez,45,gol,promiedos:dffjjgh
 2022-04-30_instituto_tristan-suarez,instituto,Santiago Rodríguez,45+8,gol,promiedos:dffjjgh
 2022-04-30_instituto_tristan-suarez,instituto,Jonathan Dellarossa,64,gol,promiedos:dffjjgh
@@ -199,5 +232,10 @@ match_id,team_id,player,minute,kind,source_ref
 2024-02-17_nueva-chicago_chaco-for-ever,nueva-chicago,Agustin Paz,62,gol,promiedos:eaedjdb
 2024-03-17_estudiantes-de-la-plata_boca-juniors,estudiantes-de-la-plata,Marcelo Javier Correa,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-04-14_patronato_san-miguel,san-miguel,Diego Sosa,89,gol,promiedos:eaeibdd
+2024-07-07_san-miguel_chacarita-juniors,chacarita-juniors,Sebastián Cocimano,48,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024
+2024-07-07_san-miguel_chacarita-juniors,san-miguel,Santiago Postel,2,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024
+2024-07-07_san-miguel_chacarita-juniors,san-miguel,Santiago Postel,11,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024
+2026-05-17_patronato_chacarita-juniors,patronato,Alvaro Cuello,45+2,en contra,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2026
+2026-05-17_patronato_chacarita-juniors,patronato,Juan Salas,69,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2026
 2026-08-05_almagro_gimnasia-y-tiro,gimnasia-y-tiro,Lautaro Gordillo,34,gol,promiedos:egedjga
 2026-08-05_almagro_gimnasia-y-tiro,gimnasia-y-tiro,Lautaro Gordillo,72,gol,promiedos:egedjga
