@@ -186,7 +186,7 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   `goals/1c-wikipedia-extra.csv`: el mismo script sobre artículos bajados el 15-12-2026 (anexos de las liguillas
   pre-Libertadores y pre-Sudamericana 2015, versiones actuales de temporadas 2019-20 de clubes en en.wiki).
   `wiki_goals.py` lee también `{{goal|22, 45}}` (varios minutos en un argumento) y `{{#invoke:football box|main`.
-  `goals/4-otros.csv` (17 y 21-12-2026): 140 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
+  `goals/4-otros.csv` (17 y 21-12-2026): 143 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
   marcador de la base. Promiedos (`promiedos:<id>`): B Nacional 2010-12, donde Promiedos llama «San Martín
   Tucumán» a Atlético Tucumán y usa `cai-comodoro`, `san-martin` (San Juan), `desamparados-(san-juan)`; partidos
   de la B 2012-2026 que Promiedos tiene con la fecha de la reprogramación (la base guarda la original);

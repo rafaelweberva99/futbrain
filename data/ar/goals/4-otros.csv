@@ -167,6 +167,13 @@ match_id,team_id,player,minute,kind,source_ref
 2011-09-18_huracan_independiente-rivadavia,huracan,Nahuel Betancourt Oviedo,1,gol,promiedos:bijhie
 2011-09-18_huracan_independiente-rivadavia,huracan,Emiliano Lencina,24,gol,promiedos:bijhie
 2011-09-18_huracan_independiente-rivadavia,huracan,Martin Lopez,26,gol,promiedos:bijhie
+2011-10-20_boca-unidos_defensa-y-justicia,boca-unidos,Nunez,26,gol,promiedos:bjdgjd
+2011-10-20_boca-unidos_defensa-y-justicia,boca-unidos,Baroni,43,gol,promiedos:bjdgjd
+2011-10-20_boca-unidos_defensa-y-justicia,boca-unidos,Visconti,65,gol,promiedos:bjdgjd
+2011-10-20_boca-unidos_defensa-y-justicia,boca-unidos,Donatti,73,gol,promiedos:bjdgjd
+2011-10-20_boca-unidos_defensa-y-justicia,defensa-y-justicia,Federico Fernandez,67,gol,promiedos:bjdgjd
+2011-10-29_atletico-tucuman_huracan,atletico-tucuman,Sebastian Longo,16,gol,promiedos:bjfccj
+2011-10-29_atletico-tucuman_huracan,atletico-tucuman,Cesar Montiglio,35,gol,promiedos:bjfccj
 2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Aldo Visconti,22,gol,promiedos:cdhggi
 2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Donatti,45,gol,promiedos:cdhggi
 2012-04-25_chacarita-juniors_boca-unidos,boca-unidos,Nunez,80,gol,promiedos:cdhggi
