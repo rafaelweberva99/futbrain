@@ -4,8 +4,8 @@ Síntesis de la investigación guardada en [`investigacion/`](investigacion/) (u
 fuentes y discrepancias). Este documento fija **cómo se modela** cada competición en el CSV canónico
 (`matches/*.csv`, ver [README](README.md)) y **de dónde se carga** cada tramo.
 
-Fecha de corte: 11-12-2026. Pendientes a esa fecha: final del Clausura 2026 (12-12, Rosario Central–River,
-La Plata) y final del Reducido de la Primera Nacional 2026 (13-12 y 19-12, Colón–Deportivo Madryn).
+Fecha de corte: 23-12-2026. Cargadas la final del Clausura 2026 (12-12, Rosario Central–River) y las dos
+finales del Reducido de la Primera Nacional 2026 (13-12 y 19-12, Colón–Deportivo Madryn; ascendió Madryn, 4-3 global).
 
 ## 1. Competiciones (`catalog/competitions.json`)
 
