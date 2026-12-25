@@ -153,6 +153,13 @@ try {
   throw e;
 }
 
+// Colores de clubes que no están en el catálogo (rivales de copas, clubes de ascenso): catalog/colors.json.
+if (existsSync(path.join(dataDir(), "catalog/colors.json"))) {
+  const colors = readJson<Record<string, [string, string]>>("catalog/colors.json");
+  const upColor = db.prepare("UPDATE teams SET color_primary = ?, color_secondary = ? WHERE id = ?");
+  for (const [id, [primary, secondary]] of Object.entries(colors)) upColor.run(primary, secondary, id);
+}
+
 const corrections = loadCorrections();
 const applied = applyCorrections(db, corrections, (n) => resolver.resolve(n));
 if (older) console.log(`\n${older} partidos anteriores a la temporada ${fromSeason} no se cargan (sources.json → fromSeason).`);

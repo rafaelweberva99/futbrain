@@ -459,6 +459,10 @@
     "name": "Acassuso",
     "short": "Acassuso",
     "city": "Boulogne Sur Mer",
+    "colors": [
+      "#000040",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Acassuso"
     ]
@@ -468,6 +472,10 @@
     "name": "All Boys",
     "short": "All Boys",
     "city": "Buenos Aires",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
     "aliases": [
       "Club Atlético All Boys"
     ]
@@ -477,6 +485,10 @@
     "name": "Almagro",
     "short": "Almagro",
     "city": "Buenos Aires",
+    "colors": [
+      "#002d72",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Almagro"
     ]
@@ -486,6 +498,10 @@
     "name": "Almirante Brown",
     "short": "Alte. Brown",
     "city": "Isidro Casanova",
+    "colors": [
+      "#ffc000",
+      "#000000"
+    ],
     "aliases": [
       "Alte Brown",
       "Almirante Brown (SJ)",
@@ -497,6 +513,10 @@
     "name": "Argentino de Rosario",
     "short": "Argentino (R)",
     "city": "Rosario",
+    "colors": [
+      "#ffffff",
+      "#0033a0"
+    ],
     "aliases": [
       "Argentino (R)",
       "Club Atlético Argentino"
@@ -507,6 +527,10 @@
     "name": "Arsenal de Sarandí",
     "short": "Arsenal",
     "city": "Sarandí",
+    "colors": [
+      "#6cace4",
+      "#d50032"
+    ],
     "aliases": [
       "Arsenal",
       "Arsenal Fútbol Club",
@@ -518,6 +542,10 @@
     "name": "Atlanta",
     "short": "Atlanta",
     "city": "Buenos Aires",
+    "colors": [
+      "#0033a0",
+      "#ffd100"
+    ],
     "aliases": [
       "CA Atlanta",
       "Club Atlético Atlanta"
@@ -528,6 +556,10 @@
     "name": "Brown de Adrogué",
     "short": "Brown (A)",
     "city": "Adrogué",
+    "colors": [
+      "#6cace4",
+      "#d50032"
+    ],
     "aliases": [
       "Brown (A)",
       "Club Atlético Brown"
@@ -538,6 +570,10 @@
     "name": "Central Córdoba (Rosario)",
     "short": "Central Córdoba (R)",
     "city": "Rosario",
+    "colors": [
+      "#0033a0",
+      "#d50032"
+    ],
     "aliases": [
       "Central Córdoba (R)"
     ]
@@ -547,6 +583,10 @@
     "name": "Chacarita Juniors",
     "short": "Chacarita",
     "city": "San Martín",
+    "colors": [
+      "#d50032",
+      "#000000"
+    ],
     "aliases": [
       "Chacarita",
       "Club Atlético Chacarita Juniors"
@@ -557,6 +597,10 @@
     "name": "Colegiales",
     "short": "Colegiales",
     "city": "Munro",
+    "colors": [
+      "#0033a0",
+      "#ffd100"
+    ],
     "aliases": [
       "Club Atlético Colegiales"
     ]
@@ -566,6 +610,10 @@
     "name": "Defensores de Belgrano",
     "short": "Defensores",
     "city": "Buenos Aires",
+    "colors": [
+      "#d50032",
+      "#000000"
+    ],
     "aliases": [
       "Def. Belgrano",
       "Club Atlético Defensores de Belgrano"
@@ -576,6 +624,10 @@
     "name": "Defensores Unidos",
     "short": "CADU",
     "city": "Zárate",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Defensores Unidos de Zárate",
       "CADU",
@@ -587,6 +639,10 @@
     "name": "Deportivo Español",
     "short": "Español",
     "city": "Buenos Aires",
+    "colors": [
+      "#d50032",
+      "#ffd100"
+    ],
     "aliases": [
       "Español",
       "Club Social, Deportivo y Cultural Español de la República Argentina"
@@ -597,6 +653,10 @@
     "name": "Deportivo Laferrere",
     "short": "Laferrere",
     "city": "Gregorio de Laferrère",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
     "aliases": [
       "Laferrere",
       "Club Social y Deportivo Laferrere"
@@ -607,6 +667,10 @@
     "name": "Deportivo Merlo",
     "short": "Merlo",
     "city": "Merlo",
+    "colors": [
+      "#ffffff",
+      "#0033a0"
+    ],
     "aliases": [
       "Merlo",
       "Club Social y Deportivo Merlo"
@@ -617,6 +681,10 @@
     "name": "Deportivo Morón",
     "short": "Morón",
     "city": "Morón",
+    "colors": [
+      "#ffffff",
+      "#d50032"
+    ],
     "aliases": [
       "Morón",
       "Club Deportivo Morón"
@@ -627,6 +695,10 @@
     "name": "El Porvenir",
     "short": "El Porvenir",
     "city": "Gerli",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
     "aliases": [
       "Club El Porvenir"
     ]
@@ -636,6 +708,10 @@
     "name": "Estudiantes de Buenos Aires",
     "short": "Estudiantes (BA)",
     "city": "Caseros",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
     "aliases": [
       "Estudiantes (BA)",
       "Estudiantes de Caseros",
@@ -647,6 +723,10 @@
     "name": "Ferro Carril Oeste",
     "short": "Ferro",
     "city": "Buenos Aires",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
     "aliases": [
       "Ferro",
       "Ferrocarril Oeste",
@@ -658,6 +738,10 @@
     "name": "Flandria",
     "short": "Flandria",
     "city": "Jáuregui",
+    "colors": [
+      "#ffd100",
+      "#000000"
+    ],
     "aliases": [
       "Club Social y Deportivo Flandria"
     ]
@@ -667,6 +751,10 @@
     "name": "Ituzaingó",
     "short": "Ituzaingó",
     "city": "Ituzaingó",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Ituzaingó"
     ]
@@ -676,6 +764,10 @@
     "name": "Los Andes",
     "short": "Los Andes",
     "city": "Lomas de Zamora",
+    "colors": [
+      "#d50032",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Los Andes"
     ]
@@ -685,6 +777,10 @@
     "name": "Nueva Chicago",
     "short": "Chicago",
     "city": "Buenos Aires",
+    "colors": [
+      "#00843d",
+      "#000000"
+    ],
     "aliases": [
       "Club Atlético Nueva Chicago"
     ]
@@ -694,6 +790,10 @@
     "name": "Quilmes",
     "short": "Quilmes",
     "city": "Quilmes",
+    "colors": [
+      "#ffffff",
+      "#002d72"
+    ],
     "aliases": [
       "Quilmes Atlético Club",
       "Quilmes AC"
@@ -704,6 +804,10 @@
     "name": "Sacachispas",
     "short": "Sacachispas",
     "city": "Buenos Aires",
+    "colors": [
+      "#5b2c83",
+      "#ffffff"
+    ],
     "aliases": [
       "Sacachispas Fútbol Club"
     ]
@@ -713,6 +817,10 @@
     "name": "San Miguel",
     "short": "San Miguel",
     "city": "Los Polvorines",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético San Miguel"
     ]
@@ -722,6 +830,10 @@
     "name": "San Telmo",
     "short": "San Telmo",
     "city": "Dock Sud",
+    "colors": [
+      "#000066",
+      "#00bfff"
+    ],
     "aliases": [
       "Club Atlético San Telmo"
     ]
@@ -731,6 +843,10 @@
     "name": "Sportivo Italiano",
     "short": "Italiano",
     "city": "Ciudad Evita",
+    "colors": [
+      "#0033a0",
+      "#ffffff"
+    ],
     "aliases": [
       "Deportivo Italiano",
       "Club Sportivo Italiano"
@@ -741,6 +857,10 @@
     "name": "Talleres (Remedios de Escalada)",
     "short": "Talleres (RdE)",
     "city": "Remedios de Escalada",
+    "colors": [
+      "#d50032",
+      "#ffffff"
+    ],
     "aliases": [
       "Talleres (RdE)",
       "Talleres de Remedios de Escalada"
@@ -751,6 +871,10 @@
     "name": "Temperley",
     "short": "Temperley",
     "city": "Temperley",
+    "colors": [
+      "#009df3",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Temperley"
     ]
@@ -760,6 +884,10 @@
     "name": "Tristán Suárez",
     "short": "T. Suárez",
     "city": "Tristán Suárez",
+    "colors": [
+      "#2c3790",
+      "#ffffff"
+    ],
     "aliases": [
       "T. Suárez",
       "Club Social y Deportivo Tristán Suárez"
@@ -770,6 +898,10 @@
     "name": "Villa Dálmine",
     "short": "Villa Dálmine",
     "city": "Campana",
+    "colors": [
+      "#5b2c83",
+      "#ffffff"
+    ],
     "aliases": [
       "Atlético Campana",
       "Club Villa Dálmine"
@@ -780,6 +912,10 @@
     "name": "Villa San Carlos",
     "short": "Villa San Carlos",
     "city": "Berisso",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Social y Deportivo Villa San Carlos"
     ]
@@ -789,6 +925,10 @@
     "name": "Agropecuario",
     "short": "Agropecuario",
     "city": "Carlos Casares",
+    "colors": [
+      "#d50032",
+      "#00843d"
+    ],
     "aliases": [
       "Agropecuario Argentino",
       "Club Agropecuario Argentino"
@@ -799,6 +939,10 @@
     "name": "Almirante Brown (Arrecifes)",
     "short": "Alte. Brown (Arr)",
     "city": "Arrecifes",
+    "colors": [
+      "#000000",
+      "#ffffff"
+    ],
     "aliases": [
       "Almirante Brown (Arr)",
       "Almirante Brown de Arrecifes",
@@ -811,6 +955,10 @@
     "name": "Alvarado",
     "short": "Alvarado",
     "city": "Mar del Plata",
+    "colors": [
+      "#172442",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Alvarado"
     ]
@@ -820,6 +968,10 @@
     "name": "Atlético de Rafaela",
     "short": "Rafaela",
     "city": "Rafaela",
+    "colors": [
+      "#009df3",
+      "#ffffff"
+    ],
     "aliases": [
       "Rafaela",
       "Atl. Rafaela",
@@ -831,6 +983,10 @@
     "name": "Atlético Paraná",
     "short": "Atl. Paraná",
     "city": "Paraná",
+    "colors": [
+      "#d50032",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Paraná"
     ]
@@ -840,6 +996,10 @@
     "name": "Ben Hur",
     "short": "Ben Hur",
     "city": "Rafaela",
+    "colors": [
+      "#172983",
+      "#ffffff"
+    ],
     "aliases": [
       "Sportivo Ben Hur",
       "Club Sportivo Ben Hur"
@@ -850,6 +1010,10 @@
     "name": "Boca Unidos",
     "short": "Boca Unidos",
     "city": "Corrientes",
+    "colors": [
+      "#d50032",
+      "#ffd100"
+    ],
     "aliases": [
       "Club Atlético Boca Unidos"
     ]
@@ -859,6 +1023,10 @@
     "name": "Central Norte",
     "short": "Central Norte",
     "city": "Salta",
+    "colors": [
+      "#000000",
+      "#ffffff"
+    ],
     "aliases": [
       "Central Norte (S)",
       "Club Atlético Central Norte"
@@ -869,6 +1037,10 @@
     "name": "Chaco For Ever",
     "short": "For Ever",
     "city": "Resistencia",
+    "colors": [
+      "#000000",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Atlético Chaco For Ever"
     ]
@@ -878,6 +1050,10 @@
     "name": "Cipolletti",
     "short": "Cipolletti",
     "city": "Cipolletti",
+    "colors": [
+      "#ffffff",
+      "#000000"
+    ],
     "aliases": [
       "Club Atlético Cipolletti"
     ]
@@ -887,6 +1063,10 @@
     "name": "Ciudad de Bolívar",
     "short": "Bolívar",
     "city": "San Carlos de Bolívar",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Ciudad Bolívar",
       "Club Círculo Italiano"
@@ -897,6 +1077,10 @@
     "name": "CAI",
     "short": "CAI",
     "city": "Comodoro Rivadavia",
+    "colors": [
+      "#0033a0",
+      "#ffffff"
+    ],
     "aliases": [
       "Comisión de Actividades Infantiles"
     ]
@@ -906,6 +1090,10 @@
     "name": "Crucero del Norte",
     "short": "Crucero",
     "city": "Garupá",
+    "colors": [
+      "#ffe600",
+      "#ff9933"
+    ],
     "aliases": [
       "Club Crucero del Norte"
     ]
@@ -915,6 +1103,10 @@
     "name": "Deportivo Madryn",
     "short": "Madryn",
     "city": "Puerto Madryn",
+    "colors": [
+      "#ffd100",
+      "#000000"
+    ],
     "aliases": [
       "Dep. Madryn",
       "Madryn",
@@ -926,6 +1118,10 @@
     "name": "Deportivo Maipú",
     "short": "Maipú",
     "city": "Maipú",
+    "colors": [
+      "#d50032",
+      "#ffffff"
+    ],
     "aliases": [
       "Maipú",
       "Club Deportivo Maipú"
@@ -936,6 +1132,10 @@
     "name": "Deportivo Mandiyú",
     "short": "Mandiyú",
     "city": "Corrientes",
+    "colors": [
+      "#ffffff",
+      "#00843d"
+    ],
     "aliases": [
       "Mandiyú",
       "Club Deportivo Mandiyú"
@@ -946,6 +1146,10 @@
     "name": "Douglas Haig",
     "short": "Douglas Haig",
     "city": "Pergamino",
+    "colors": [
+      "#d50032",
+      "#000000"
+    ],
     "aliases": [
       "Club Atlético Douglas Haig"
     ]
@@ -955,6 +1159,10 @@
     "name": "Sportivo Estudiantes (San Luis)",
     "short": "Sp. Estudiantes",
     "city": "San Luis",
+    "colors": [
+      "#008000",
+      "#ffffff"
+    ],
     "aliases": [
       "Estudiantes (SL)",
       "Club Sportivo Estudiantes",
@@ -966,6 +1174,10 @@
     "name": "General Paz Juniors",
     "short": "Gral. Paz Jrs.",
     "city": "Córdoba",
+    "colors": [
+      "#ffffff",
+      "#0033a0"
+    ],
     "aliases": [
       "Club Atlético General Paz Juniors"
     ]
@@ -975,6 +1187,10 @@
     "name": "Gimnasia y Esgrima (Concepción del Uruguay)",
     "short": "Gimnasia (CdU)",
     "city": "Concepción del Uruguay",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Gimnasia (CdU)",
       "Gimnasia (ER)",
@@ -987,6 +1203,10 @@
     "name": "Gimnasia y Esgrima de Jujuy",
     "short": "Gimnasia (J)",
     "city": "San Salvador de Jujuy",
+    "colors": [
+      "#00bfff",
+      "#ffffff"
+    ],
     "aliases": [
       "Gimnasia (J)",
       "Gimnasia y Esgrima (Jujuy)",
@@ -1000,6 +1220,10 @@
     "name": "Gimnasia y Tiro",
     "short": "Gimnasia y Tiro",
     "city": "Salta",
+    "colors": [
+      "#ffffff",
+      "#6cace4"
+    ],
     "aliases": [
       "Gimnasia y Tiro (Salta)",
       "Gimnasia y Tiro (S)",
@@ -1011,6 +1235,10 @@
     "name": "Guaraní Antonio Franco",
     "short": "Guaraní A. F.",
     "city": "Posadas",
+    "colors": [
+      "#ff0000",
+      "#003fbe"
+    ],
     "aliases": [
       "Club Deportivo Guaraní Antonio Franco"
     ]
@@ -1020,6 +1248,10 @@
     "name": "Güemes (Santiago del Estero)",
     "short": "Güemes",
     "city": "Santiago del Estero",
+    "colors": [
+      "#0033a0",
+      "#d50032"
+    ],
     "aliases": [
       "Güemes (SdE)",
       "Club Atlético Güemes"
@@ -1030,6 +1262,10 @@
     "name": "Guillermo Brown (Puerto Madryn)",
     "short": "G. Brown",
     "city": "Puerto Madryn",
+    "colors": [
+      "#ffffff",
+      "#000040"
+    ],
     "aliases": [
       "Almirante Guillermo Brown",
       "Club Atlético Almirante Guillermo Brown"
@@ -1040,6 +1276,10 @@
     "name": "Huracán (Tres Arroyos)",
     "short": "Huracán (TA)",
     "city": "Tres Arroyos",
+    "colors": [
+      "#ffffff",
+      "#d50032"
+    ],
     "aliases": [
       "Huracán (TA)",
       "Huracán de Tres Arroyos"
@@ -1050,6 +1290,10 @@
     "name": "Huracán Corrientes",
     "short": "Huracán Corrientes",
     "city": "Corrientes",
+    "colors": [
+      "#0033a0",
+      "#800000"
+    ],
     "aliases": [
       "Club Atlético Huracán Corrientes"
     ]
@@ -1059,6 +1303,10 @@
     "name": "Juventud Antoniana",
     "short": "Juventud Antoniana",
     "city": "Salta",
+    "colors": [
+      "#00008b",
+      "#ffffff"
+    ],
     "aliases": [
       "Centro Juventud Antoniana"
     ]
@@ -1068,6 +1316,10 @@
     "name": "Juventud Unida (Gualeguaychú)",
     "short": "Juventud Unida",
     "city": "Gualeguaychú",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Juventud Unida (G)",
       "Juventud Unida",
@@ -1079,6 +1331,10 @@
     "name": "Juventud Unida Universitario",
     "short": "JUU",
     "city": "San Luis",
+    "colors": [
+      "#ffd100",
+      "#0000ff"
+    ],
     "aliases": [
       "JUU",
       "Club Atlético Juventud Unida Universitario"
@@ -1089,6 +1345,10 @@
     "name": "Mitre (Santiago del Estero)",
     "short": "Mitre",
     "city": "Santiago del Estero",
+    "colors": [
+      "#ffd100",
+      "#000000"
+    ],
     "aliases": [
       "Mitre (SdE)",
       "Mitre (SE)",
@@ -1101,6 +1361,10 @@
     "name": "Olimpo",
     "short": "Olimpo",
     "city": "Bahía Blanca",
+    "colors": [
+      "#ffd100",
+      "#000000"
+    ],
     "aliases": [
       "Club Olimpo"
     ]
@@ -1110,6 +1374,10 @@
     "name": "Patronato",
     "short": "Patronato",
     "city": "Paraná",
+    "colors": [
+      "#d50032",
+      "#000000"
+    ],
     "aliases": [
       "Patronato de Paraná",
       "Club Atlético Patronato de la Juventud Católica"
@@ -1120,6 +1388,10 @@
     "name": "Racing de Córdoba",
     "short": "Racing (C)",
     "city": "Córdoba",
+    "colors": [
+      "#6cace4",
+      "#ffffff"
+    ],
     "aliases": [
       "Racing (C)",
       "Club Atlético Racing"
@@ -1130,6 +1402,10 @@
     "name": "Ramón Santamarina",
     "short": "Santamarina",
     "city": "Tandil",
+    "colors": [
+      "#ffd100",
+      "#000000"
+    ],
     "aliases": [
       "Santamarina",
       "Deportivo Santamarina",
@@ -1141,6 +1417,10 @@
     "name": "San Martín (San Juan)",
     "short": "San Martín (SJ)",
     "city": "San Juan",
+    "colors": [
+      "#00843d",
+      "#000000"
+    ],
     "aliases": [
       "San Martín (SJ)",
       "San Martín de San Juan"
@@ -1151,6 +1431,10 @@
     "name": "San Martín (Mendoza)",
     "short": "San Martín (M)",
     "city": "San Martín",
+    "colors": [
+      "#d50032",
+      "#ffffff"
+    ],
     "aliases": [
       "San Martín (M)",
       "San Martín de Mendoza"
@@ -1161,6 +1445,10 @@
     "name": "San Martín (Tucumán)",
     "short": "San Martín (T)",
     "city": "San Miguel de Tucumán",
+    "colors": [
+      "#e2211c",
+      "#ffffff"
+    ],
     "aliases": [
       "San Martín (T)",
       "San Martín de Tucumán"
@@ -1171,6 +1459,10 @@
     "name": "Sportivo Belgrano",
     "short": "Sp. Belgrano",
     "city": "San Francisco",
+    "colors": [
+      "#00843d",
+      "#ffffff"
+    ],
     "aliases": [
       "Club Sportivo Belgrano"
     ]
@@ -1180,6 +1472,10 @@
     "name": "Sportivo Desamparados",
     "short": "Desamparados",
     "city": "San Juan",
+    "colors": [
+      "#ffffff",
+      "#00843d"
+    ],
     "aliases": [
       "Club Sportivo Desamparados"
     ]
@@ -1189,6 +1485,10 @@
     "name": "Tiro Federal",
     "short": "Tiro Federal",
     "city": "Rosario",
+    "colors": [
+      "#ffffff",
+      "#ffd100"
+    ],
     "aliases": [
       "Tiro Federal (R)",
       "Tiro Federal Argentino",
@@ -1200,6 +1500,10 @@
     "name": "Unión (Mar del Plata)",
     "short": "Unión (MdP)",
     "city": "Mar del Plata",
+    "colors": [
+      "#ffffff",
+      "#6cace4"
+    ],
     "aliases": [
       "Unión (MdP)",
       "Unión de Mar del Plata"
@@ -1210,6 +1514,10 @@
     "name": "Villa Mitre",
     "short": "Villa Mitre",
     "city": "Bahía Blanca",
+    "colors": [
+      "#ffffff",
+      "#00843d"
+    ],
     "aliases": [
       "Club Villa Mitre"
     ]
@@ -1219,6 +1527,10 @@
     "name": "Ferrocarril Midland",
     "short": "Midland",
     "city": "Libertad",
+    "colors": [
+      "#ffffff",
+      "#0033a0"
+    ],
     "aliases": [
       "Midland"
     ]

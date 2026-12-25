@@ -402,3 +402,12 @@ del club ese año, con el mismo resultado, reconoce el rival aunque venga abrevi
 vuelta por localía y saltea amistosos (la base no los tiene). Con las 31 filas visibles en la captura:
 30 encontradas y 1 amistosa salteada. Lo que el sitio todavía no tiene del Excel: los **goleadores
 vistos**, porque la base no guarda goles por jugador.
+
+## Colores de los clubes
+
+- Clubes del catálogo: campo `colors` de `catalog/teams.json`. Clubes creados automáticamente (rivales de copas,
+  clubes de ascenso de la Copa Argentina): `catalog/colors.json` (`id` → `[principal, secundario]`), que
+  `scripts/ingest-csv.ts` aplica al final de la carga.
+- Para los clubes argentinos se tomaron del campo «Colores» o de la sección de uniforme de su artículo en la Wikipedia
+  en español; donde el artículo no los da, y para los extranjeros, son los colores tradicionales del club.
+  Son aproximados: corregir aquí si alguno está mal.
