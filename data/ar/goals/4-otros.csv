@@ -225,6 +225,10 @@ match_id,team_id,player,minute,kind,source_ref
 2021-02-15_independiente_lanus,lanus,Guillermo Burdisso,68,gol,https://pt.wikipedia.org/wiki/Copa_da_Liga_Profissional_de_Futebol_de_2021
 2021-03-01_atletico-tucuman_huracan,atletico-tucuman,Augusto Lotti,18,gol,promiedos:cgefcfe
 2021-03-01_atletico-tucuman_huracan,huracan,Lucas Merolla,32,gol,promiedos:cgefcfe
+2021-05-09_huracan_independiente,huracan,Franco Cristaldo,45+1,gol,promiedos:cgeegbj
+2021-05-09_huracan_independiente,independiente,José Moya,26,en contra,promiedos:cgeegbj
+2021-05-09_huracan_independiente,independiente,Silvio Romero,63,gol,promiedos:cgeegbj
+2021-05-09_huracan_independiente,independiente,Domingo Blanco,81,gol,promiedos:cgeegbj
 2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Ricardo Darío Blanco,16,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
 2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Santiago Godoy,88,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
 2022-04-10_chacarita-juniors_nueva-chicago,chacarita-juniors,Enzo Hoyos,90+8,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2022
@@ -235,10 +239,15 @@ match_id,team_id,player,minute,kind,source_ref
 2022-08-03_velez-sarsfield_talleres,talleres,Michael Santos,81,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-08-03_velez-sarsfield_talleres,talleres,Rodrigo Garro,87,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
 2022-08-11_estudiantes-de-la-plata_athletico-paranaense-bra,athletico-paranaense-bra,Vitor Roque,90+6,gol,https://en.wikipedia.org/wiki/2022_Copa_Libertadores_final_stages
+2023-04-08_atletico-tucuman_san-lorenzo,san-lorenzo,Iván Leguizamón,7,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2023_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
+2023-04-08_atletico-tucuman_san-lorenzo,san-lorenzo,Cristian Barrios,19,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2023_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
+2023-04-08_atletico-tucuman_san-lorenzo,san-lorenzo,Iván Leguizamón,58,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2023_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2024-02-17_nueva-chicago_chaco-for-ever,nueva-chicago,Facundo Castro,39,gol,promiedos:eaedjdb
 2024-02-17_nueva-chicago_chaco-for-ever,nueva-chicago,Agustin Paz,62,gol,promiedos:eaedjdb
 2024-03-17_estudiantes-de-la-plata_boca-juniors,estudiantes-de-la-plata,Marcelo Javier Correa,54,gol,https://es.wikipedia.org/wiki/Anexo%3ATemporada_2024_del_Club_Atl%C3%A9tico_Boca_Juniors
 2024-04-14_patronato_san-miguel,san-miguel,Diego Sosa,89,gol,promiedos:eaeibdd
+2024-05-25_godoy-cruz_san-lorenzo,godoy-cruz,Nahuel Ulariaga,35,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2024_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
+2024-05-25_godoy-cruz_san-lorenzo,san-lorenzo,Agustín Giay,45+14,gol,https://es.wikipedia.org/wiki/Anexo:Temporada_2024_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro
 2024-07-07_san-miguel_chacarita-juniors,chacarita-juniors,Sebastián Cocimano,48,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024
 2024-07-07_san-miguel_chacarita-juniors,san-miguel,Santiago Postel,2,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024
 2024-07-07_san-miguel_chacarita-juniors,san-miguel,Santiago Postel,11,gol,https://it.wikipedia.org/wiki/Club_Atl%C3%A9tico_Chacarita_Juniors_2024

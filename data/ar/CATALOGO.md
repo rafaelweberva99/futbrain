@@ -186,7 +186,7 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   `goals/1c-wikipedia-extra.csv`: el mismo script sobre artículos bajados el 15-12-2026 (anexos de las liguillas
   pre-Libertadores y pre-Sudamericana 2015, versiones actuales de temporadas 2019-20 de clubes en en.wiki).
   `wiki_goals.py` lee también `{{goal|22, 45}}` (varios minutos en un argumento) y `{{#invoke:football box|main`.
-  `goals/4-otros.csv` (17 y 21-12-2026): 143 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
+  `goals/4-otros.csv` (17, 21 y 26-12-2026): 148 lados buscados a mano, uno por uno, con todos sus goles verificados contra el
   marcador de la base. Promiedos (`promiedos:<id>`): B Nacional 2010-12, donde Promiedos llama «San Martín
   Tucumán» a Atlético Tucumán y usa `cai-comodoro`, `san-martin` (San Juan), `desamparados-(san-juan)`; partidos
   de la B 2012-2026 que Promiedos tiene con la fecha de la reprogramación (la base guarda la original);
@@ -197,18 +197,21 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   fechas 1 y 2 del Apertura 2009 (pt.wiki, la única con fichas de ese torneo), temporadas de Chacarita 2022-2026
   (it.wiki, `{{Incontro di club}}`). En pt/it/fr/de no hay goleadores por partido de la B 2007-2010.
   Sin goleadores posibles: Lanús–Chapecoense 2017, Independiente–Santos 2018 y San Lorenzo–Temuco 2018 (ganados
-  en mesa), Godoy Cruz–San Lorenzo 2024 (abandonado). Corregidos en `data/ar/corrections.csv` (confirmados por el usuario y
+  en mesa). Corregidos en `data/ar/corrections.csv` (confirmados por el usuario y
   Promiedos): Independiente Rivadavia–Atlanta 2020-02-09 y Chacarita–Gimnasia de Jujuy 2018-10-29 fueron 0-0.
   Para revisar en la base: 21 partidos de
-  la B 2016 con `juventud-unida-universitario` que Promiedos da como Juventud Unida de Gualeguaychú.
+  la B 2016 con `juventud-unida-universitario` que Promiedos da como Juventud Unida de Gualeguaychú (revisado el
+  23-12-2026: en la fecha 9 se enfrentan los dos clubes, así que los dos jugaron la B 2016; queda como está).
   B Nacional 2007-08 a 2009-10 y ago-oct 2010: sin fuente permitida con goleadores (RSSSF y los artículos de
   temporada de es/en.wiki, revisadas todas sus versiones, solo traen resultados; Promiedos empieza en nov 2010).
   Primera desde 2011: faltan 22 lados de 11 910. Colón–Rafaela del Inicial 2013 no se jugó (resultado de
   escritorio, sin goles). Sin fuente permitida: la fecha 14 de la Superliga 2019-20 y algunos partidos
   reprogramados de 2018-2020 (Promiedos los tiene sin resultado y los artículos de temporada de en.wiki se
   cortan en septiembre de 2019), Godoy Cruz–Vélez y Barracas–Gimnasia 2022 (no están en Promiedos),
-  Godoy Cruz–San Lorenzo 2024 (suspendido con 1-1) y un gol de San Lorenzo en Atlético Tucumán 1-3 San Lorenzo
-  (8-04-2023), que Promiedos no trae.
+  Huracán–Independiente (Copa de la Liga 2021, Promiedos), Atlético Tucumán 1-3 San Lorenzo (8-04-2023) y
+  Godoy Cruz–San Lorenzo 2024 (suspendido con 1-1, completado el 12-10-2024 sin más goles; la base guarda la fecha
+  original), estos dos con los anexos de temporada de San Lorenzo en es.wiki, se cargaron el 26-12-2026.
+  Atlético Tucumán–San Lorenzo (Superliga 2019-20, 23-11-2019) se jugó, pero Promiedos lo tiene como «Prog.» y no hay otra fuente permitida con sus goleadores.
   El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
   que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
 - Temporadas 2008-2010 (el sitio carga desde 2007, `fromSeason`; Primera 2007-08 al 99 %, 5 lados sin goleadores). Primera: completa salvo el Apertura 2009
