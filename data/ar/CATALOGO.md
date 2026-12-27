@@ -214,8 +214,9 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Boca en el Apertura 2009 (11 partidos, 22 goles): goleadores y minutos aportados por el usuario el 27-12-2026
   (referencia: historiadeboca.com.ar) y verificados uno por uno con ESPN como testigo; van en `4-otros.csv`.
   Para revisar: Boca 2-3 Godoy Cruz (20-09-2009), la segunda lista del usuario da un gol en contra de Sebastián
-  Salomón (37') donde su primera lista y ESPN dan a Battaglia (36'): queda Battaglia, sin minuto. Boca 4-0 Gimnasia
-  (22-11-2009), segundo gol de Insúa: 57' según el usuario, 67' según ESPN: queda sin minuto.
+  Salomón (37') donde su primera lista y ESPN dan a Battaglia (36'): queda Battaglia, con el minuto del usuario (37').
+  Boca 4-0 Gimnasia (22-11-2009), segundo gol de Insúa: 57' según el usuario, 67' según ESPN: queda 57' (el usuario
+  indicó que el minuto da lo mismo).
   Atlético Tucumán–San Lorenzo (Superliga 2019-20, 23-11-2019) se jugó, pero Promiedos lo tiene como «Prog.» y no hay otra fuente permitida con sus goleadores.
   El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
   que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
