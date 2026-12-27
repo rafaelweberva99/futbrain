@@ -211,8 +211,11 @@ Grilla completa club × temporada en `investigacion/11-clubes-categorias.md`.
   Huracán–Independiente (Copa de la Liga 2021, Promiedos), Atlético Tucumán 1-3 San Lorenzo (8-04-2023) y
   Godoy Cruz–San Lorenzo 2024 (suspendido con 1-1, completado el 12-10-2024 sin más goles; la base guarda la fecha
   original), estos dos con los anexos de temporada de San Lorenzo en es.wiki, se cargaron el 26-12-2026.
-  Boca en el Apertura 2009 (11 partidos, 22 goles, sin minutos): goleadores aportados por el usuario el 27-12-2026 y
-  verificados uno por uno con ESPN como testigo (coinciden los 22); van en `4-otros.csv` con esa nota como fuente.
+  Boca en el Apertura 2009 (11 partidos, 22 goles): goleadores y minutos aportados por el usuario el 27-12-2026
+  (referencia: historiadeboca.com.ar) y verificados uno por uno con ESPN como testigo; van en `4-otros.csv`.
+  Para revisar: Boca 2-3 Godoy Cruz (20-09-2009), la segunda lista del usuario da un gol en contra de Sebastián
+  Salomón (37') donde su primera lista y ESPN dan a Battaglia (36'): queda Battaglia, sin minuto. Boca 4-0 Gimnasia
+  (22-11-2009), segundo gol de Insúa: 57' según el usuario, 67' según ESPN: queda sin minuto.
   Atlético Tucumán–San Lorenzo (Superliga 2019-20, 23-11-2019) se jugó, pero Promiedos lo tiene como «Prog.» y no hay otra fuente permitida con sus goleadores.
   El 15-12-2026 se reintentaron los ids del rastreo que habían fallado por tiempo de espera o error 502 (no los 500,
   que son ids vacíos) y se siguieron sus vecinos: 17 077 partidos terminados, 19 671 lados completos.
